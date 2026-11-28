@@ -1,0 +1,10 @@
+{
+  "idf.espIdfPath": "D:\\ESP-IDF\\.espressif\\v5.4.4\\esp-idf",
+  "idf.toolsPath": "D:\\DevTools\\.espressif",
+  "idf.pythonBinPath": "D:\\DevTools\\.espressif\\python_env\\idf5.4_py3.13_env\\Scripts\\python.exe",
+  "idf.adapterTargetName": "esp32s3",
+  "idf.portWin": "COM18",
+  "idf.flashType": "UART",
+  "idf.monitorBaudRate": "115200"
+}
+

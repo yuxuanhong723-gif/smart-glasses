@@ -1,0 +1,10 @@
+# Name,     Type, SubType, Offset,   Size,     Flags
+# XIAO ESP32-S3 Sense — 8MB Flash
+# factory=6MB (业务固件 — 无嵌入式模型)
+# storage=~1.9MB 保留 SPIFFS（暂未使用）
+# 注意：Grove Vision AI V2 的模型通过 SenseCraft Web Toolkit 独立部署到 V2 闪存，
+# 不从 XIAO factory 分区加载。XIAO 固件不嵌入任何 .espdl 或 TFLite 模型。
+nvs,        data, nvs,     0x9000,   0x6000,
+phy_init,   data, phy,     0xf000,   0x1000,
+factory,    app,  factory, 0x10000,  0x600000,
+storage,    data, spiffs,  0x610000, 0x1f0000,

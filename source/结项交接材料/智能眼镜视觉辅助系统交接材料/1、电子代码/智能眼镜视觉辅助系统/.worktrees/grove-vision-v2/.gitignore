@@ -1,0 +1,57 @@
+# ESP-IDF 构建输出
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+
+# 编译产物
+*.bin
+*.elf
+*.hex
+*.map
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+*.egg
+
+# 构建日志（生成在 firmware/ 根）
+firmware/build_log.txt
+firmware/build_output.txt
+
+# 模型文件（大文件不提交；小型 .espdl < 1MB 可以提交）
+*.tflite
+*.onnx
+*.pt
+*.pth
+
+# 同步编译目录
+D:\esp32_yolo_fw/
+D:\esp_build\
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 模型文件（大文件不提交）
+*.tflite
+*.onnx
+*.pt
+*.pth
+model_training/dataset/images/*
+model_training/dataset/labels/*
+
+# 保留数据集划分说明
+!model_training/dataset/.gitkeep
+
+.worktrees/

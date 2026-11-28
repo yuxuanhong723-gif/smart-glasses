@@ -1,0 +1,42 @@
+{
+  "source": "D:\\codex\\projects\\智能眼镜\\mechanical\\reference-models\\aesthetic-editable-frames\\PrintableGlasses-parametric\\Arms\\GlassesArm_115mm.stl",
+  "source_size_bytes": 37866,
+  "geometry_count": 1,
+  "total_vertices": 120,
+  "total_faces": 244,
+  "bounds_min": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "bounds_max": [
+    149.0,
+    36.0,
+    7.0
+  ],
+  "overall_extents_obj_units": [
+    149.0,
+    36.0,
+    7.0
+  ],
+  "watertight_geometry_count": 1,
+  "non_watertight_geometry_count": 0,
+  "geometries": [
+    {
+      "name": "OpenSCAD_Model",
+      "vertices": 120,
+      "faces": 244,
+      "extents": [
+        149.0,
+        36.0,
+        7.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "euler_number": -2,
+      "volume_if_watertight": 7528.6069
+    }
+  ]
+}

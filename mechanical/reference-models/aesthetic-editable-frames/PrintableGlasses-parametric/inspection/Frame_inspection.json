@@ -1,0 +1,42 @@
+{
+  "source": "D:\\codex\\projects\\智能眼镜\\mechanical\\reference-models\\aesthetic-editable-frames\\PrintableGlasses-parametric\\Frames\\Frame.stl",
+  "source_size_bytes": 192784,
+  "geometry_count": 1,
+  "total_vertices": 1921,
+  "total_faces": 3854,
+  "bounds_min": [
+    -70.72,
+    -27.2251,
+    0.0
+  ],
+  "bounds_max": [
+    70.72,
+    12.9503,
+    15.0
+  ],
+  "overall_extents_obj_units": [
+    141.44,
+    40.1754,
+    15.0
+  ],
+  "watertight_geometry_count": 1,
+  "non_watertight_geometry_count": 0,
+  "geometries": [
+    {
+      "name": "Frame.stl",
+      "vertices": 1921,
+      "faces": 3854,
+      "extents": [
+        141.44,
+        40.1754,
+        15.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "euler_number": -6,
+      "volume_if_watertight": 7856.1484
+    }
+  ]
+}

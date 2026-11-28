@@ -1,0 +1,106 @@
+menu "Alert Hardware Configuration"
+
+config AUDIO_HARDWARE_VERIFIED
+    bool "Audio hardware verified (实机音频已验证)"
+    default n
+    help
+        到货并完成 SYN6288 供电、电平、帧格式和蜂鸣器 MOSFET 接线
+        验证后启用。启用前语音和蜂鸣输出均处于 audio_unverified 状态，
+        系统可正常启动但不会实际驱动音频外设。
+
+        警告：未实机验证时不要启用，否则可能因引脚/电平等问题损坏硬件。
+
+config SYN6288_UART_PORT_NUM
+    int "SYN6288 UART port number"
+    range 0 2
+    default 1
+    depends on AUDIO_HARDWARE_VERIFIED
+    help
+        ESP32-S3 UART 端口号。XIAO 通常使用 UART1。
+        具体端口需根据实际接线确认。
+
+config SYN6288_TX_GPIO
+    int "SYN6288 UART TX GPIO"
+    range 0 48
+    default 2
+    depends on AUDIO_HARDWARE_VERIFIED
+    help
+        XIAO ESP32-S3 与 SYN6288 的 TX 连接脚。
+        候选：D6/GPIO43。
+        注意电源用 5V(USB 或 VBUS)，UART 电平需匹配（3.3V/5V 电平转换）。
+
+config SYN6288_BAUD_RATE
+    int "SYN6288 baud rate"
+    default 9600
+    depends on AUDIO_HARDWARE_VERIFIED
+    help
+        SYN6288 默认 9600 bps。以模块实物手册为准。
+
+config BUZZER_GPIO
+    int "Buzzer control GPIO (MOSFET/transistor gate)"
+    range 0 48
+    default 1
+    depends on AUDIO_HARDWARE_VERIFIED
+    help
+        控制有源蜂鸣器的 GPIO 脚。候选：D0/GPIO1。
+        必须通过 MOSFET（N沟道，如 2N7000）或 NPN 三极管（如 S8050）
+        驱动蜂鸣器，GPIO → 栅极/基极 → 蜂鸣器 → VCC。
+        禁止 GPIO 直接驱动蜂鸣器负载！
+
+endmenu  # Alert Hardware Configuration
+
+menu "Vision V2 Hardware Configuration"
+
+config V2_HARDWARE_VERIFIED
+    bool "Vision V2 hardware verified (实机 I2C 已验证)"
+    default n
+    help
+        Grove Vision AI V2 到货并完成 I2C 通信验证后启用。
+        启用前使用 VisionV2UnverifiedTransport，所有轮询返回离线状态。
+        启用后使用 VisionV2I2cTransport（真实 I2C 读写）。
+
+        到货前强制保持 n，否则 I2C 引脚冲突或电平不匹配可能损坏硬件。
+
+        启用前必须确认:
+        1. I2C 地址 0x62 扫描成功
+        2. 总线高电平为安全 3.3V（否则需双向 I2C 电平转换器）
+        3. SenseCraft 预览 OV5647 全彩画面正常
+        4. 连续 100 次 INVOKE→读取成功率 100%
+
+config V2_I2C_SDA_GPIO
+    int "V2 I2C SDA GPIO"
+    range 0 48
+    default 5
+    depends on V2_HARDWARE_VERIFIED
+    help
+        XIAO ESP32-S3 Sense 与 V2 的 I2C SDA 引脚。
+        固定为 GPIO5 (D4)，对应官方 Grove I2C 端口。
+        修改可能导致通信失败。
+
+config V2_I2C_SCL_GPIO
+    int "V2 I2C SCL GPIO"
+    range 0 48
+    default 6
+    depends on V2_HARDWARE_VERIFIED
+    help
+        XIAO ESP32-S3 Sense 与 V2 的 I2C SCL 引脚。
+        固定为 GPIO6 (D5)，对应官方 Grove I2C 端口。
+
+config V2_I2C_ADDRESS
+    hex "V2 I2C device address"
+    default 0x62
+    depends on V2_HARDWARE_VERIFIED
+    help
+        Grove Vision AI V2 的 I2C 7-bit 地址 0x62。
+        依据 Seeed 官方 SSCMA 库和文档。
+
+config V2_I2C_FREQ_HZ
+    int "V2 I2C bus frequency (Hz)"
+    range 10000 400000
+    default 100000
+    depends on V2_HARDWARE_VERIFIED
+    help
+        I2C 总线时钟频率。默认 100 kHz (标准模式)。
+        Grove Vision AI V2 支持 400 kHz (快速模式)，到货后可测试。
+
+endmenu  # Vision V2 Hardware Configuration

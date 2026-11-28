@@ -1,0 +1,28 @@
+idf_component_register(
+    SRCS
+        "main.cpp"
+        "wifi_ap_service.c"
+        "vision_result_cache.cpp"
+        "vision_v2_protocol.cpp"
+        "vision_ai_v2_service.cpp"
+        "vision_v2_i2c_transport.cpp"
+        "vision_v2_uart_transport.cpp"
+        "risk_engine.cpp"
+        "relative_proximity.cpp"
+        "alert_manager.cpp"
+        "alert_hardware_dispatcher.cpp"
+        "syn6288_voice.cpp"
+        "buzzer_output.cpp"
+        "status_web_service.cpp"
+    INCLUDE_DIRS "."
+    PRIV_REQUIRES
+        esp_psram
+        spi_flash
+        esp_wifi
+        esp_netif
+        esp_event
+        nvs_flash
+        esp_http_server
+        esp_timer
+        driver
+)
