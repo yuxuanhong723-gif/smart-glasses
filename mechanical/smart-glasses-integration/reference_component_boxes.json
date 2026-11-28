@@ -1,0 +1,264 @@
+{
+  "components": [
+    {
+      "name": "Speaker chamber-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\ar-glass-smart-glass SW\\Speaker chamber.SLDPRT",
+      "box": {
+        "min_mm": [
+          -52.224502,
+          9.208599,
+          20.278122
+        ],
+        "max_mm": [
+          -38.224502,
+          15.208599,
+          24.278122
+        ],
+        "size_mm": [
+          14.0,
+          6.0,
+          4.0
+        ],
+        "center_mm": [
+          -45.224502,
+          12.208599,
+          22.278122
+        ]
+      }
+    },
+    {
+      "name": "frame-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\ar-glass-smart-glass SW\\frame.SLDPRT",
+      "box": {
+        "min_mm": [
+          -130.976133,
+          -24.206875,
+          -117.102526
+        ],
+        "max_mm": [
+          -103.489326,
+          29.208379,
+          26.363104
+        ],
+        "size_mm": [
+          27.486808,
+          53.415253,
+          143.465631
+        ],
+        "center_mm": [
+          -117.232729,
+          2.500752,
+          -45.369711
+        ]
+      }
+    },
+    {
+      "name": "cmm-3",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\ar-glass-smart-glass SW\\cmm.SLDPRT",
+      "box": {
+        "min_mm": [
+          -120.461185,
+          9.033501,
+          -114.706711
+        ],
+        "max_mm": [
+          -111.787478,
+          19.033501,
+          -103.617142
+        ],
+        "size_mm": [
+          8.673708,
+          10.0,
+          11.089569
+        ],
+        "center_mm": [
+          -116.124331,
+          14.033501,
+          -109.161927
+        ]
+      }
+    },
+    {
+      "name": "Part1-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\ar-glass-smart-glass SW\\Part1.SLDPRT",
+      "box": {
+        "min_mm": [
+          -106.450817,
+          -10.72785,
+          7.64807
+        ],
+        "max_mm": [
+          26.197266,
+          22.014741,
+          28.000007
+        ],
+        "size_mm": [
+          132.648084,
+          32.742591,
+          20.351937
+        ],
+        "center_mm": [
+          -40.126776,
+          5.643445,
+          17.824038
+        ]
+      }
+    },
+    {
+      "name": "PCB-4",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\ar-glass-smart-glass SW\\PCB.SLDPRT",
+      "box": {
+        "min_mm": [
+          -100.282884,
+          8.933501,
+          20.278122
+        ],
+        "max_mm": [
+          -55.282884,
+          18.933501,
+          23.278122
+        ],
+        "size_mm": [
+          45.0,
+          10.0,
+          3.0
+        ],
+        "center_mm": [
+          -77.782884,
+          13.933501,
+          21.778122
+        ]
+      }
+    },
+    {
+      "name": "Right Arm-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\ar-glass-smart-glass SW\\Right Arm.SLDPRT",
+      "box": {
+        "min_mm": [
+          -106.450817,
+          -10.73462,
+          -118.267758
+        ],
+        "max_mm": [
+          26.187174,
+          22.054282,
+          -96.226718
+        ],
+        "size_mm": [
+          132.637992,
+          32.788902,
+          22.041039
+        ],
+        "center_mm": [
+          -40.131822,
+          5.659831,
+          -107.247238
+        ]
+      }
+    },
+    {
+      "name": "Speaker chamber-3",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\ar-glass-smart-glass SW\\Speaker chamber.SLDPRT",
+      "box": {
+        "min_mm": [
+          -53.504435,
+          9.71169,
+          -115.017545
+        ],
+        "max_mm": [
+          -39.504435,
+          15.71169,
+          -111.017545
+        ],
+        "size_mm": [
+          14.0,
+          6.0,
+          4.0
+        ],
+        "center_mm": [
+          -46.504435,
+          12.71169,
+          -113.017545
+        ]
+      }
+    },
+    {
+      "name": "cmm-4",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\ar-glass-smart-glass SW\\cmm.SLDPRT",
+      "box": {
+        "min_mm": [
+          -126.38559,
+          5.331486,
+          -50.429696
+        ],
+        "max_mm": [
+          -119.234687,
+          15.331486,
+          -40.324651
+        ],
+        "size_mm": [
+          7.150903,
+          10.0,
+          10.105045
+        ],
+        "center_mm": [
+          -122.810138,
+          10.331486,
+          -45.377174
+        ]
+      }
+    },
+    {
+      "name": "cmm-6",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\ar-glass-smart-glass SW\\cmm.SLDPRT",
+      "box": {
+        "min_mm": [
+          -120.461185,
+          9.033501,
+          12.87772
+        ],
+        "max_mm": [
+          -111.787478,
+          19.033501,
+          23.967289
+        ],
+        "size_mm": [
+          8.673708,
+          10.0,
+          11.089569
+        ],
+        "center_mm": [
+          -116.124331,
+          14.033501,
+          18.422504
+        ]
+      }
+    },
+    {
+      "name": "wire-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\ar-glass-smart-glass SW\\wire.SLDPRT",
+      "box": {
+        "min_mm": [
+          11.429957,
+          -78.57618,
+          -49.883703
+        ],
+        "max_mm": [
+          91.680956,
+          -4.432323,
+          19.925756
+        ],
+        "size_mm": [
+          80.250999,
+          74.143857,
+          69.809459
+        ],
+        "center_mm": [
+          51.555456,
+          -41.504251,
+          -14.978974
+        ]
+      }
+    }
+  ]
+}

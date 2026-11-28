@@ -1,0 +1,979 @@
+{
+  "model": {
+    "title": "G11_Left_Arm_Base",
+    "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\source-base\\G11_Left_Arm_Base.SLDPRT",
+    "type": 1,
+    "feature_count": 97,
+    "features": [
+      {
+        "name": "Comments",
+        "type": "CommentsFolder"
+      },
+      {
+        "name": "Favorites",
+        "type": "FavoriteFolder"
+      },
+      {
+        "name": "History",
+        "type": "HistoryFolder"
+      },
+      {
+        "name": "Selection Sets",
+        "type": "SelectionSetFolder"
+      },
+      {
+        "name": "Sensors",
+        "type": "SensorFolder"
+      },
+      {
+        "name": "设计活页夹",
+        "type": "DocsFolder"
+      },
+      {
+        "name": "Annotations",
+        "type": "DetailCabinet"
+      },
+      {
+        "name": "标注",
+        "type": "InkMarkupFolder"
+      },
+      {
+        "name": "Surface Bodies",
+        "type": "SurfaceBodyFolder"
+      },
+      {
+        "name": "Solid Bodies",
+        "type": "SolidBodyFolder"
+      },
+      {
+        "name": "Lights, Cameras and Scene",
+        "type": "EnvFolder"
+      },
+      {
+        "name": "Equations",
+        "type": "EqnFolder"
+      },
+      {
+        "name": "CA",
+        "type": "MaterialFolder"
+      },
+      {
+        "name": "Front Plane",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Top Plane",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Right Plane",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Origin",
+        "type": "OriginProfileFeature"
+      },
+      {
+        "name": "Sketch1",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Surface-Extrude1",
+        "type": "ExtruRefSurface"
+      },
+      {
+        "name": "Sketch4",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Surface-Trim1",
+        "type": "TrimRefSurface"
+      },
+      {
+        "name": "Thicken1",
+        "type": "Thicken"
+      },
+      {
+        "name": "Sketch6",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude1",
+        "type": "ICE"
+      },
+      {
+        "name": "Curve1",
+        "type": "RefCurve"
+      },
+      {
+        "name": "Sketch8",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Surface-Extrude2",
+        "type": "ExtruRefSurface"
+      },
+      {
+        "name": "Split1",
+        "type": "Split"
+      },
+      {
+        "name": "Fillet1",
+        "type": "Fillet"
+      },
+      {
+        "name": "DeleteFace1",
+        "type": "DelFace"
+      },
+      {
+        "name": "Shell1",
+        "type": "Shell"
+      },
+      {
+        "name": "DeleteFace2",
+        "type": "DelFace"
+      },
+      {
+        "name": "Sketch12",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Split Line2",
+        "type": "PLine"
+      },
+      {
+        "name": "Sketch13",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Plane1",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Sketch15",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Boss-Extrude1",
+        "type": "ICE"
+      },
+      {
+        "name": "Sketch16",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Boss-Extrude2",
+        "type": "ICE"
+      },
+      {
+        "name": "Chamfer1",
+        "type": "Chamfer"
+      },
+      {
+        "name": "Sketch17",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Boss-Extrude3",
+        "type": "ICE"
+      },
+      {
+        "name": "Chamfer2",
+        "type": "Chamfer"
+      },
+      {
+        "name": "Sketch18",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Boss-Extrude4",
+        "type": "ICE"
+      },
+      {
+        "name": "Sketch19",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude2",
+        "type": "ICE"
+      },
+      {
+        "name": "Sketch20",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Sketch21",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude4",
+        "type": "ICE"
+      },
+      {
+        "name": "Sketch22",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Boss-Extrude5",
+        "type": "ICE"
+      },
+      {
+        "name": "Sketch23",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Split Line3",
+        "type": "PLine"
+      },
+      {
+        "name": "Sketch24",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Split Line4",
+        "type": "PLine"
+      },
+      {
+        "name": "Plane2",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Sketch28",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Split Line7",
+        "type": "PLine"
+      },
+      {
+        "name": "Plane3",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Sketch29",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude7",
+        "type": "ICE"
+      },
+      {
+        "name": "Sketch30",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude8",
+        "type": "ICE"
+      },
+      {
+        "name": "Fillet2",
+        "type": "Fillet"
+      },
+      {
+        "name": "Cut-Extrude9",
+        "type": "ICE"
+      },
+      {
+        "name": "Sketch33",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude10",
+        "type": "ICE"
+      },
+      {
+        "name": "Plane4",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Sketch35",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Sketch37",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Sketch38",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Curve3",
+        "type": "RefCurve"
+      },
+      {
+        "name": "草图1",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "草图2",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "切除-拉伸2",
+        "type": "ICE"
+      },
+      {
+        "name": "切除-拉伸3",
+        "type": "ICE"
+      },
+      {
+        "name": "草图3",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "切除-拉伸4",
+        "type": "ICE"
+      },
+      {
+        "name": "草图4",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "凸台-拉伸3",
+        "type": "ICE"
+      },
+      {
+        "name": "圆角1",
+        "type": "Fillet"
+      },
+      {
+        "name": "草图5",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "切除-拉伸5",
+        "type": "ICE"
+      },
+      {
+        "name": "基准面1",
+        "type": "RefPlane"
+      },
+      {
+        "name": "草图6",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "草图8",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "凸台-拉伸6",
+        "type": "ICE"
+      },
+      {
+        "name": "凸台-拉伸7",
+        "type": "ICE"
+      },
+      {
+        "name": "草图9",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "切除-拉伸6",
+        "type": "ICE"
+      },
+      {
+        "name": "草图10",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "草图13",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "切除-拉伸8",
+        "type": "ICE"
+      },
+      {
+        "name": "草图15",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "凸台-拉伸10",
+        "type": "ICE"
+      }
+    ]
+  },
+  "cad_spec": {
+    "units": "mm",
+    "measurement_source": "SolidWorks API GetPartBox(True) + B-Rep cylindrical faces",
+    "envelope_mm": {
+      "length": 132.648084,
+      "width": 39.261351,
+      "height": 53.0,
+      "axis_order": "model_xyz"
+    },
+    "holes": [
+      {
+        "diameter_mm": 1.5,
+        "position_mm": [
+          -71.5,
+          -44.290698,
+          -2.0
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "axial_length_mm": 9.0,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      }
+    ],
+    "compound_holes": [],
+    "slot_arc_candidates": [
+      {
+        "diameter_mm": 92.201462,
+        "position_mm": [
+          13.696818,
+          -69.368407,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "axial_length_mm": 0.06244,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 92.201462,
+        "position_mm": [
+          13.696818,
+          -69.368407,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "axial_length_mm": 0.026128,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 318.257058,
+        "position_mm": [
+          0.0,
+          0.0,
+          -156.628529
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.099978,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 400.898258,
+        "position_mm": [
+          -25.463912,
+          -58.0,
+          -194.982245
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.249336,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 306.257058,
+        "position_mm": [
+          0.0,
+          0.0,
+          -156.628529
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.557642,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      }
+    ],
+    "cylindrical_faces": [
+      {
+        "diameter_mm": 4.0,
+        "origin_mm": [
+          -71.0,
+          0.0,
+          -2.5
+        ],
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "area_mm2": 23.726089,
+        "axial_length_mm": 1.888062,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 0,
+        "face_index": 4
+      },
+      {
+        "diameter_mm": 4.0,
+        "origin_mm": [
+          -71.0,
+          -15.029347,
+          -1.5
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 23.726089,
+        "axial_length_mm": 1.888062,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 0,
+        "face_index": 5
+      },
+      {
+        "diameter_mm": 1.5,
+        "origin_mm": [
+          -71.5,
+          -44.290698,
+          -2.0
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "area_mm2": 42.411501,
+        "axial_length_mm": 9.0,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 6
+      },
+      {
+        "diameter_mm": 0.4,
+        "origin_mm": [
+          -69.8,
+          2.250763,
+          3.3
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 8.168141,
+        "axial_length_mm": 6.5,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 0,
+        "face_index": 10
+      },
+      {
+        "diameter_mm": 0.4,
+        "origin_mm": [
+          0.0,
+          -13.229347,
+          3.3
+        ],
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "area_mm2": 6.911504,
+        "axial_length_mm": 5.5,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 0,
+        "face_index": 20
+      },
+      {
+        "diameter_mm": 0.4,
+        "origin_mm": [
+          -70.476658,
+          -25.820514,
+          3.3
+        ],
+        "axis": [
+          0.99982965,
+          -0.018457296,
+          0.0
+        ],
+        "area_mm2": 5.335969,
+        "axial_length_mm": 4.246229,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 0,
+        "face_index": 24
+      },
+      {
+        "diameter_mm": 92.201462,
+        "origin_mm": [
+          13.696818,
+          -69.368407,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "area_mm2": 18.086307,
+        "axial_length_mm": 0.06244,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 8,
+        "body_index": 0,
+        "face_index": 25
+      },
+      {
+        "diameter_mm": 94.201462,
+        "origin_mm": [
+          13.696818,
+          -69.368407,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "area_mm2": 20.951886,
+        "axial_length_mm": 0.070797,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 5,
+        "body_index": 0,
+        "face_index": 26
+      },
+      {
+        "diameter_mm": 92.201462,
+        "origin_mm": [
+          13.696818,
+          -69.368407,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "area_mm2": 7.568326,
+        "axial_length_mm": 0.026128,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 12,
+        "body_index": 0,
+        "face_index": 27
+      },
+      {
+        "diameter_mm": 320.257058,
+        "origin_mm": [
+          0.0,
+          0.0,
+          -156.628529
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 119.206245,
+        "axial_length_mm": 0.118481,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 5,
+        "body_index": 0,
+        "face_index": 35
+      },
+      {
+        "diameter_mm": 402.898258,
+        "origin_mm": [
+          -25.463912,
+          -58.0,
+          -194.982245
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "area_mm2": 425.409163,
+        "axial_length_mm": 0.336095,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 8,
+        "body_index": 0,
+        "face_index": 36
+      },
+      {
+        "diameter_mm": 0.4,
+        "origin_mm": [
+          11.127138,
+          -58.0,
+          2.912441
+        ],
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "area_mm2": 0.224493,
+        "axial_length_mm": 0.178646,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 0,
+        "face_index": 39
+      },
+      {
+        "diameter_mm": 318.257058,
+        "origin_mm": [
+          0.0,
+          0.0,
+          -156.628529
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 99.961859,
+        "axial_length_mm": 0.099978,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 6,
+        "body_index": 0,
+        "face_index": 53
+      },
+      {
+        "diameter_mm": 400.898258,
+        "origin_mm": [
+          -25.463912,
+          -58.0,
+          -194.982245
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "area_mm2": 314.028741,
+        "axial_length_mm": 0.249336,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 8,
+        "body_index": 0,
+        "face_index": 54
+      },
+      {
+        "diameter_mm": 92.81766,
+        "origin_mm": [
+          13.610069,
+          -68.6706,
+          71.599845
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "area_mm2": 1.249226,
+        "axial_length_mm": 0.004284,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 6,
+        "body_index": 0,
+        "face_index": 56
+      },
+      {
+        "diameter_mm": 308.257058,
+        "origin_mm": [
+          0.0,
+          0.0,
+          -156.628529
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 78.032153,
+        "axial_length_mm": 0.080577,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 7,
+        "body_index": 0,
+        "face_index": 59
+      },
+      {
+        "diameter_mm": 306.257058,
+        "origin_mm": [
+          0.0,
+          0.0,
+          -156.628529
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 536.526641,
+        "axial_length_mm": 0.557642,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 9,
+        "body_index": 0,
+        "face_index": 64
+      }
+    ],
+    "errors": [],
+    "hole_count": 1,
+    "hole_groups": [
+      {
+        "position_mm": [
+          -71.5,
+          -44.290698,
+          -2.0
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          1.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 1.5,
+            "position_mm": [
+              -71.5,
+              -44.290698,
+              -2.0
+            ],
+            "axis": [
+              -0.0,
+              1.0,
+              -0.0
+            ],
+            "axial_length_mm": 9.0,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      }
+    ]
+  },
+  "previews": [
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\user-integrated-source\\G11_Left_Arm_Base\\G11_Left_Arm_Base_isometric.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 11,
+      "likely_blank": false
+    },
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\user-integrated-source\\G11_Left_Arm_Base\\G11_Left_Arm_Base_front.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 11,
+      "likely_blank": false
+    },
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\user-integrated-source\\G11_Left_Arm_Base\\G11_Left_Arm_Base_back.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 11,
+      "likely_blank": false
+    },
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\user-integrated-source\\G11_Left_Arm_Base\\G11_Left_Arm_Base_top.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 11,
+      "likely_blank": false
+    },
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\user-integrated-source\\G11_Left_Arm_Base\\G11_Left_Arm_Base_right.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 11,
+      "likely_blank": false
+    }
+  ],
+  "expected_outputs": [
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\source-base\\G11_Left_Arm_Base.SLDPRT",
+      "exists": true,
+      "size_bytes": 977879
+    }
+  ],
+  "checks": {
+    "model_available": true,
+    "previews_created": true,
+    "previews_not_blank": true,
+    "expected_outputs_exist": true,
+    "feature_summary_available": true,
+    "geometry_measurements_available": true,
+    "geometry_measurements_error_free": true
+  },
+  "review_notes": [
+    "人工或视觉模型仍需检查预览图中的主体、比例、方向、关键部件、重叠/悬空问题。",
+    "若 previews_not_blank 为 false，优先检查视图缩放、模型是否为空、SaveBMP 是否成功。",
+    "若 expected_outputs_exist 为 false，优先检查保存/导出路径和 COM 错误码。"
+  ],
+  "evaluation": {
+    "status": "pass",
+    "score": 100,
+    "issues": [],
+    "recommendations": [],
+    "manual_review_required": true,
+    "manual_review_reason": "规则评分只能发现明显失败，最终几何是否符合用户意图仍需查看预览图或截图。"
+  },
+  "summary_path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\user-integrated-source\\G11_Left_Arm_Base\\G11_Left_Arm_Base_review_summary.md"
+}

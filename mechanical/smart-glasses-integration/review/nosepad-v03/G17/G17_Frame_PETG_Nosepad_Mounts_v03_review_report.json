@@ -1,0 +1,1921 @@
+{
+  "model": {
+    "title": "G17_Frame_PETG_Nosepad_Mounts_v03",
+    "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03\\G17_Frame_PETG_Nosepad_Mounts_v03.SLDPRT",
+    "type": 1,
+    "feature_count": 143,
+    "features": [
+      {
+        "name": "Comments",
+        "type": "CommentsFolder"
+      },
+      {
+        "name": "Favorites",
+        "type": "FavoriteFolder"
+      },
+      {
+        "name": "History",
+        "type": "HistoryFolder"
+      },
+      {
+        "name": "Selection Sets",
+        "type": "SelectionSetFolder"
+      },
+      {
+        "name": "Sensors",
+        "type": "SensorFolder"
+      },
+      {
+        "name": "设计活页夹",
+        "type": "DocsFolder"
+      },
+      {
+        "name": "Annotations",
+        "type": "DetailCabinet"
+      },
+      {
+        "name": "标注",
+        "type": "InkMarkupFolder"
+      },
+      {
+        "name": "Surface Bodies",
+        "type": "SurfaceBodyFolder"
+      },
+      {
+        "name": "Solid Bodies",
+        "type": "SolidBodyFolder"
+      },
+      {
+        "name": "Lights, Cameras and Scene",
+        "type": "EnvFolder"
+      },
+      {
+        "name": "Equations",
+        "type": "EqnFolder"
+      },
+      {
+        "name": "材质 <未指定>",
+        "type": "MaterialFolder"
+      },
+      {
+        "name": "Front Plane",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Top Plane",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Right Plane",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Origin",
+        "type": "OriginProfileFeature"
+      },
+      {
+        "name": "Sketch1",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Sketch2",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Surface-Extrude1",
+        "type": "ExtruRefSurface"
+      },
+      {
+        "name": "Surface-Trim1",
+        "type": "TrimRefSurface"
+      },
+      {
+        "name": "Surface-Offset1",
+        "type": "OffsetRefSurface"
+      },
+      {
+        "name": "Surface-Trim2",
+        "type": "TrimRefSurface"
+      },
+      {
+        "name": "Thicken1",
+        "type": "Thicken"
+      },
+      {
+        "name": "Surface-Trim3",
+        "type": "TrimRefSurface"
+      },
+      {
+        "name": "Thicken2",
+        "type": "Thicken"
+      },
+      {
+        "name": "Thicken3",
+        "type": "Thicken"
+      },
+      {
+        "name": "Plane1",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Plane2",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Sketch4",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Boss-Extrude1",
+        "type": "ICE"
+      },
+      {
+        "name": "Surface-Fill1",
+        "type": "FillRefSurface"
+      },
+      {
+        "name": "Thicken4",
+        "type": "Thicken"
+      },
+      {
+        "name": "Surface-Fill2",
+        "type": "FillRefSurface"
+      },
+      {
+        "name": "Thicken5",
+        "type": "Thicken"
+      },
+      {
+        "name": "Plane3",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Mirror1",
+        "type": "MirrorPattern"
+      },
+      {
+        "name": "Sketch8",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude1",
+        "type": "ICE"
+      },
+      {
+        "name": "Mirror2",
+        "type": "MirrorPattern"
+      },
+      {
+        "name": "Plane4",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Plane5",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Sketch11",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Plane6",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Sketch12",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude2",
+        "type": "ICE"
+      },
+      {
+        "name": "Boss-Extrude2",
+        "type": "ICE"
+      },
+      {
+        "name": "Plane7",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Sketch13",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude4",
+        "type": "ICE"
+      },
+      {
+        "name": "Sketch14",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude5",
+        "type": "ICE"
+      },
+      {
+        "name": "DeleteFace1",
+        "type": "DelFace"
+      },
+      {
+        "name": "DeleteFace2",
+        "type": "DelFace"
+      },
+      {
+        "name": "Sketch15",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Sketch17",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude8",
+        "type": "ICE"
+      },
+      {
+        "name": "Fillet1",
+        "type": "Fillet"
+      },
+      {
+        "name": "Fillet2",
+        "type": "Fillet"
+      },
+      {
+        "name": "Fillet3",
+        "type": "Fillet"
+      },
+      {
+        "name": "Fillet6",
+        "type": "Fillet"
+      },
+      {
+        "name": "Fillet7",
+        "type": "Fillet"
+      },
+      {
+        "name": "Fillet10",
+        "type": "Fillet"
+      },
+      {
+        "name": "Sketch18",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Sketch19",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Sketch20",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude10",
+        "type": "ICE"
+      },
+      {
+        "name": "Mirror7",
+        "type": "MirrorPattern"
+      },
+      {
+        "name": "Surface-Fill4",
+        "type": "FillRefSurface"
+      },
+      {
+        "name": "Surface-Fill5",
+        "type": "FillRefSurface"
+      },
+      {
+        "name": "Thicken8",
+        "type": "Thicken"
+      },
+      {
+        "name": "Thicken9",
+        "type": "Thicken"
+      },
+      {
+        "name": "Plane8",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Plane9",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Sketch24",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Sketch25",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "3DSketch1",
+        "type": "3DProfileFeature"
+      },
+      {
+        "name": "Sketch29",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Boss-Extrude5",
+        "type": "ICE"
+      },
+      {
+        "name": "Fillet12",
+        "type": "Fillet"
+      },
+      {
+        "name": "Fillet13",
+        "type": "Fillet"
+      },
+      {
+        "name": "Fillet14",
+        "type": "Fillet"
+      },
+      {
+        "name": "Fillet15",
+        "type": "Fillet"
+      },
+      {
+        "name": "Sketch30",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude15",
+        "type": "ICE"
+      },
+      {
+        "name": "DeleteFace4",
+        "type": "DelFace"
+      },
+      {
+        "name": "Boss-Extrude7",
+        "type": "ICE"
+      },
+      {
+        "name": "Fillet19",
+        "type": "Fillet"
+      },
+      {
+        "name": "Fillet20",
+        "type": "Fillet"
+      },
+      {
+        "name": "Cut-Extrude16",
+        "type": "ICE"
+      },
+      {
+        "name": "Fillet22",
+        "type": "Fillet"
+      },
+      {
+        "name": "Plane10",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Sketch32",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude17",
+        "type": "ICE"
+      },
+      {
+        "name": "Boss-Extrude8",
+        "type": "ICE"
+      },
+      {
+        "name": "Sketch33",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude18",
+        "type": "ICE"
+      },
+      {
+        "name": "Sketch39",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude21",
+        "type": "ICE"
+      },
+      {
+        "name": "DeleteFace5",
+        "type": "DelFace"
+      },
+      {
+        "name": "DeleteFace6",
+        "type": "DelFace"
+      },
+      {
+        "name": "Fillet25",
+        "type": "Fillet"
+      },
+      {
+        "name": "Fillet26",
+        "type": "Fillet"
+      },
+      {
+        "name": "Mirror8",
+        "type": "MirrorPattern"
+      },
+      {
+        "name": "Sketch40",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Plane11",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Sketch45",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude24",
+        "type": "Cut"
+      },
+      {
+        "name": "Mirror9",
+        "type": "MirrorPattern"
+      },
+      {
+        "name": "Plane13",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Sketch47",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude25",
+        "type": "Cut"
+      },
+      {
+        "name": "Fillet27",
+        "type": "Fillet"
+      },
+      {
+        "name": "Fillet28",
+        "type": "Fillet"
+      },
+      {
+        "name": "Fillet29",
+        "type": "Fillet"
+      },
+      {
+        "name": "Fillet30",
+        "type": "Fillet"
+      },
+      {
+        "name": "Fillet32",
+        "type": "Fillet"
+      },
+      {
+        "name": "Fillet33",
+        "type": "Fillet"
+      },
+      {
+        "name": "DeleteFace7",
+        "type": "DelFace"
+      },
+      {
+        "name": "DeleteFace9",
+        "type": "DelFace"
+      },
+      {
+        "name": "DeleteFace10",
+        "type": "DelFace"
+      },
+      {
+        "name": "Fillet35",
+        "type": "Fillet"
+      },
+      {
+        "name": "Fillet38",
+        "type": "Fillet"
+      },
+      {
+        "name": "Fillet39",
+        "type": "Fillet"
+      },
+      {
+        "name": "Sketch49",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude27",
+        "type": "ICE"
+      },
+      {
+        "name": "Plane14",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Sketch50",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude28",
+        "type": "ICE"
+      },
+      {
+        "name": "Fillet40",
+        "type": "Fillet"
+      },
+      {
+        "name": "Sketch51",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude30",
+        "type": "ICE"
+      },
+      {
+        "name": "Surface-Fill6",
+        "type": "FillRefSurface"
+      },
+      {
+        "name": "Thicken10",
+        "type": "Thicken"
+      },
+      {
+        "name": "草图1",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "CAMERA_FRAME_CONNECTOR_BRIDGE",
+        "type": "ICE"
+      },
+      {
+        "name": "草图2",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "草图3",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "CAMERA_FRONT_PLATE",
+        "type": "ICE"
+      },
+      {
+        "name": "CAMERA_WALL_RING",
+        "type": "ICE"
+      },
+      {
+        "name": "REMOVE_TPU_NOSEPADS_FROM_PETG_FRAME",
+        "type": "DeleteBody"
+      },
+      {
+        "name": "草图4",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "PETG_NOSEPAD_ANTI_ROTATION_BLADES",
+        "type": "ICE"
+      }
+    ]
+  },
+  "cad_spec": {
+    "units": "mm",
+    "measurement_source": "SolidWorks API GetPartBox(True) + B-Rep cylindrical faces",
+    "envelope_mm": {
+      "length": 166.835794,
+      "width": 53.415253,
+      "height": 37.071866,
+      "axis_order": "model_xyz"
+    },
+    "holes": [
+      {
+        "diameter_mm": 10.688779,
+        "position_mm": [
+          -310.0,
+          -41.0,
+          -2.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axial_length_mm": 2.0,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 1.5,
+        "position_mm": [
+          -163.749188,
+          -66.232042,
+          -35.546866
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "axial_length_mm": 1.610617,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 1.5,
+        "position_mm": [
+          -163.749188,
+          -66.232042,
+          -35.546866
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "axial_length_mm": 1.487258,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 1.5,
+        "position_mm": [
+          -296.044855,
+          -26.232042,
+          -35.546866
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.610654,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 1.5,
+        "position_mm": [
+          -296.044855,
+          -26.232042,
+          -35.546866
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.487258,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      }
+    ],
+    "compound_holes": [],
+    "slot_arc_candidates": [
+      {
+        "diameter_mm": 659.16,
+        "position_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.814353,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 651.16,
+        "position_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.000889,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 651.16,
+        "position_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.013457,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 651.16,
+        "position_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.000889,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 651.16,
+        "position_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.050511,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 263.179199,
+        "position_mm": [
+          -249.749907,
+          -81.0,
+          -151.188907
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.093991,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 263.179199,
+        "position_mm": [
+          -210.044135,
+          -81.0,
+          -151.188907
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.094643,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 651.16,
+        "position_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.013453,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 651.16,
+        "position_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.050513,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 651.16,
+        "position_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.008361,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 651.16,
+        "position_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.008361,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 60.914632,
+        "position_mm": [
+          -200.475354,
+          -40.864877,
+          -54.295746
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.02227,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 60.914632,
+        "position_mm": [
+          -259.318689,
+          -40.864877,
+          -54.295746
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.02227,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 10.0,
+        "position_mm": [
+          -222.177414,
+          -0.0,
+          -9.330913
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.216958,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 10.0,
+        "position_mm": [
+          -237.616629,
+          -62.045058,
+          -9.330913
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.216959,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 659.16,
+        "position_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.814353,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      }
+    ],
+    "cylindrical_faces": [
+      {
+        "diameter_mm": 659.16,
+        "origin_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 1686.372043,
+        "axial_length_mm": 0.814353,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 9,
+        "body_index": 3,
+        "face_index": 9
+      },
+      {
+        "diameter_mm": 665.16,
+        "origin_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 1701.722887,
+        "axial_length_mm": 0.814353,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 9,
+        "body_index": 3,
+        "face_index": 10
+      },
+      {
+        "diameter_mm": 10.688779,
+        "origin_mm": [
+          -310.0,
+          -41.0,
+          -2.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "area_mm2": 67.15958,
+        "axial_length_mm": 2.0,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 5,
+        "face_index": 6
+      },
+      {
+        "diameter_mm": 651.16,
+        "origin_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 1.819588,
+        "axial_length_mm": 0.000889,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 8,
+        "face_index": 0
+      },
+      {
+        "diameter_mm": 651.16,
+        "origin_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 27.52817,
+        "axial_length_mm": 0.013457,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 6,
+        "body_index": 8,
+        "face_index": 1
+      },
+      {
+        "diameter_mm": 651.16,
+        "origin_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 1.819592,
+        "axial_length_mm": 0.000889,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 8,
+        "face_index": 2
+      },
+      {
+        "diameter_mm": 651.16,
+        "origin_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 103.328768,
+        "axial_length_mm": 0.050511,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 12,
+        "body_index": 8,
+        "face_index": 3
+      },
+      {
+        "diameter_mm": 263.179199,
+        "origin_mm": [
+          -249.749907,
+          -81.0,
+          -151.188907
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "area_mm2": 77.712103,
+        "axial_length_mm": 0.093991,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 13,
+        "body_index": 8,
+        "face_index": 9
+      },
+      {
+        "diameter_mm": 263.179199,
+        "origin_mm": [
+          -210.044135,
+          -81.0,
+          -151.188907
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "area_mm2": 78.250626,
+        "axial_length_mm": 0.094643,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 13,
+        "body_index": 8,
+        "face_index": 11
+      },
+      {
+        "diameter_mm": 651.16,
+        "origin_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 27.521543,
+        "axial_length_mm": 0.013453,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 6,
+        "body_index": 8,
+        "face_index": 12
+      },
+      {
+        "diameter_mm": 651.16,
+        "origin_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 103.332425,
+        "axial_length_mm": 0.050513,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 12,
+        "body_index": 8,
+        "face_index": 20
+      },
+      {
+        "diameter_mm": 52.057421,
+        "origin_mm": [
+          -229.897021,
+          -62.045058,
+          -38.813292
+        ],
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "area_mm2": 66.993876,
+        "axial_length_mm": 0.40964,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 10,
+        "body_index": 8,
+        "face_index": 32
+      },
+      {
+        "diameter_mm": 667.16,
+        "origin_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 245.879216,
+        "axial_length_mm": 0.117312,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 25,
+        "body_index": 8,
+        "face_index": 33
+      },
+      {
+        "diameter_mm": 651.16,
+        "origin_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 17.104781,
+        "axial_length_mm": 0.008361,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 8,
+        "face_index": 41
+      },
+      {
+        "diameter_mm": 651.16,
+        "origin_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 17.104781,
+        "axial_length_mm": 0.008361,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 8,
+        "face_index": 70
+      },
+      {
+        "diameter_mm": 667.16,
+        "origin_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 245.593422,
+        "axial_length_mm": 0.117176,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 24,
+        "body_index": 8,
+        "face_index": 71
+      },
+      {
+        "diameter_mm": 1.5,
+        "origin_mm": [
+          -163.749188,
+          -66.232042,
+          -35.546866
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "area_mm2": 7.589855,
+        "axial_length_mm": 1.610617,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 8,
+        "face_index": 94
+      },
+      {
+        "diameter_mm": 1.5,
+        "origin_mm": [
+          -163.749188,
+          -66.232042,
+          -35.546866
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "area_mm2": 7.00854,
+        "axial_length_mm": 1.487258,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 8,
+        "face_index": 95
+      },
+      {
+        "diameter_mm": 4.0,
+        "origin_mm": [
+          -160.164231,
+          0.0,
+          -23.65838
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 35.579575,
+        "axial_length_mm": 2.831333,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 6,
+        "body_index": 8,
+        "face_index": 125
+      },
+      {
+        "diameter_mm": 4.0,
+        "origin_mm": [
+          -299.629811,
+          0.0,
+          -23.65838
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 35.579575,
+        "axial_length_mm": 2.831333,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 6,
+        "body_index": 8,
+        "face_index": 127
+      },
+      {
+        "diameter_mm": 60.914632,
+        "origin_mm": [
+          -200.475354,
+          -40.864877,
+          -54.295746
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "area_mm2": 4.261855,
+        "axial_length_mm": 0.02227,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 8,
+        "face_index": 149
+      },
+      {
+        "diameter_mm": 1.5,
+        "origin_mm": [
+          -296.044855,
+          -26.232042,
+          -35.546866
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 7.590028,
+        "axial_length_mm": 1.610654,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 8,
+        "face_index": 150
+      },
+      {
+        "diameter_mm": 1.5,
+        "origin_mm": [
+          -296.044855,
+          -26.232042,
+          -35.546866
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 7.00854,
+        "axial_length_mm": 1.487258,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 8,
+        "face_index": 151
+      },
+      {
+        "diameter_mm": 2.0,
+        "origin_mm": [
+          -199.753946,
+          -35.125645,
+          -22.846703
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "area_mm2": 1.757456,
+        "axial_length_mm": 0.279708,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 8,
+        "face_index": 152
+      },
+      {
+        "diameter_mm": 2.0,
+        "origin_mm": [
+          -196.275112,
+          -40.864877,
+          -23.120103
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "area_mm2": 2.149253,
+        "axial_length_mm": 0.342064,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 8,
+        "face_index": 153
+      },
+      {
+        "diameter_mm": 60.914632,
+        "origin_mm": [
+          -259.318689,
+          -40.864877,
+          -54.295746
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "area_mm2": 4.261855,
+        "axial_length_mm": 0.02227,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 8,
+        "face_index": 159
+      },
+      {
+        "diameter_mm": 2.0,
+        "origin_mm": [
+          -260.040096,
+          -35.125645,
+          -22.846703
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.757456,
+        "axial_length_mm": 0.279708,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 8,
+        "face_index": 160
+      },
+      {
+        "diameter_mm": 2.0,
+        "origin_mm": [
+          -263.51893,
+          -40.864877,
+          -23.120103
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "area_mm2": 2.149253,
+        "axial_length_mm": 0.342064,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 8,
+        "face_index": 161
+      },
+      {
+        "diameter_mm": 4.0,
+        "origin_mm": [
+          -226.179735,
+          -62.045058,
+          -15.073858
+        ],
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "area_mm2": 12.573786,
+        "axial_length_mm": 1.00059,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 7,
+        "body_index": 8,
+        "face_index": 208
+      },
+      {
+        "diameter_mm": 10.0,
+        "origin_mm": [
+          -222.177414,
+          -0.0,
+          -9.330913
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 6.815934,
+        "axial_length_mm": 0.216958,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 8,
+        "face_index": 211
+      },
+      {
+        "diameter_mm": 4.0,
+        "origin_mm": [
+          -233.614308,
+          -62.045058,
+          -15.073858
+        ],
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "area_mm2": 12.573511,
+        "axial_length_mm": 1.000568,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 7,
+        "body_index": 8,
+        "face_index": 213
+      },
+      {
+        "diameter_mm": 10.0,
+        "origin_mm": [
+          -237.616629,
+          -62.045058,
+          -9.330913
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 6.81597,
+        "axial_length_mm": 0.216959,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 8,
+        "face_index": 216
+      },
+      {
+        "diameter_mm": 10.538325,
+        "origin_mm": [
+          -221.801039,
+          -44.835985,
+          -20.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "area_mm2": 4.020267,
+        "axial_length_mm": 0.121432,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 8,
+        "face_index": 218
+      },
+      {
+        "diameter_mm": 10.538325,
+        "origin_mm": [
+          -237.993003,
+          -44.835985,
+          -20.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "area_mm2": 4.020267,
+        "axial_length_mm": 0.121432,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 8,
+        "face_index": 220
+      },
+      {
+        "diameter_mm": 659.16,
+        "origin_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 1686.372824,
+        "axial_length_mm": 0.814353,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 9,
+        "body_index": 10,
+        "face_index": 9
+      },
+      {
+        "diameter_mm": 665.16,
+        "origin_mm": [
+          -229.897021,
+          0.0,
+          -347.822898
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 1701.722022,
+        "axial_length_mm": 0.814353,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 9,
+        "body_index": 10,
+        "face_index": 10
+      }
+    ],
+    "errors": [],
+    "hole_count": 5,
+    "hole_groups": [
+      {
+        "position_mm": [
+          -310.0,
+          -41.0,
+          -2.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          10.688779
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 10.688779,
+            "position_mm": [
+              -310.0,
+              -41.0,
+              -2.0
+            ],
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "axial_length_mm": 2.0,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          -163.749188,
+          -66.232042,
+          -35.546866
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "segment_count": 2,
+        "diameters_mm": [
+          1.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 1.5,
+            "position_mm": [
+              -163.749188,
+              -66.232042,
+              -35.546866
+            ],
+            "axis": [
+              -0.0,
+              1.0,
+              -0.0
+            ],
+            "axial_length_mm": 1.610617,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          },
+          {
+            "diameter_mm": 1.5,
+            "position_mm": [
+              -163.749188,
+              -66.232042,
+              -35.546866
+            ],
+            "axis": [
+              -0.0,
+              1.0,
+              -0.0
+            ],
+            "axial_length_mm": 1.487258,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          -296.044855,
+          -26.232042,
+          -35.546866
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 2,
+        "diameters_mm": [
+          1.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 1.5,
+            "position_mm": [
+              -296.044855,
+              -26.232042,
+              -35.546866
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.610654,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          },
+          {
+            "diameter_mm": 1.5,
+            "position_mm": [
+              -296.044855,
+              -26.232042,
+              -35.546866
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.487258,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      }
+    ]
+  },
+  "previews": [
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\nosepad-v03\\G17\\G17_Frame_PETG_Nosepad_Mounts_v03_isometric.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 11,
+      "likely_blank": false
+    },
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\nosepad-v03\\G17\\G17_Frame_PETG_Nosepad_Mounts_v03_front.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 11,
+      "likely_blank": false
+    },
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\nosepad-v03\\G17\\G17_Frame_PETG_Nosepad_Mounts_v03_top.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 11,
+      "likely_blank": false
+    },
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\nosepad-v03\\G17\\G17_Frame_PETG_Nosepad_Mounts_v03_right.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 11,
+      "likely_blank": false
+    }
+  ],
+  "expected_outputs": [
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03\\G17_Frame_PETG_Nosepad_Mounts_v03.SLDPRT",
+      "exists": true,
+      "size_bytes": 1887250
+    },
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\nosepad-v03\\G17_Frame_PETG_Nosepad_Mounts_v03.step",
+      "exists": true,
+      "size_bytes": 2358847
+    },
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\stl\\nosepad-v03\\G17_Frame_PETG_Nosepad_Mounts_v03.STL",
+      "exists": true,
+      "size_bytes": 1113784
+    },
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\nosepad-v03\\G17_cad_spec.json",
+      "exists": true,
+      "size_bytes": 3238
+    }
+  ],
+  "checks": {
+    "model_available": true,
+    "previews_created": true,
+    "previews_not_blank": true,
+    "expected_outputs_exist": true,
+    "feature_summary_available": true,
+    "geometry_measurements_available": true,
+    "geometry_measurements_error_free": true
+  },
+  "review_notes": [
+    "人工或视觉模型仍需检查预览图中的主体、比例、方向、关键部件、重叠/悬空问题。",
+    "若 previews_not_blank 为 false，优先检查视图缩放、模型是否为空、SaveBMP 是否成功。",
+    "若 expected_outputs_exist 为 false，优先检查保存/导出路径和 COM 错误码。"
+  ],
+  "evaluation": {
+    "status": "pass",
+    "score": 100,
+    "issues": [],
+    "recommendations": [],
+    "manual_review_required": true,
+    "manual_review_reason": "规则评分只能发现明显失败，最终几何是否符合用户意图仍需查看预览图或截图。"
+  },
+  "summary_path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\nosepad-v03\\G17\\G17_Frame_PETG_Nosepad_Mounts_v03_review_summary.md"
+}

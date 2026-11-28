@@ -1,0 +1,9 @@
+# YOLO 数据集定义。路径在真正采集数据后再改为实际目录。
+path: ../../data/corridor-v01
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: person
+  1: obstacle

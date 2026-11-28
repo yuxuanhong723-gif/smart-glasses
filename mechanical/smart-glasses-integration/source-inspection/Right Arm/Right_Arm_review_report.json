@@ -1,0 +1,4626 @@
+{
+  "model": {
+    "title": "Right Arm",
+    "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\Right Arm.SLDPRT",
+    "type": 1,
+    "feature_count": 51,
+    "features": [
+      {
+        "name": "Comments",
+        "type": "CommentsFolder"
+      },
+      {
+        "name": "Favorites",
+        "type": "FavoriteFolder"
+      },
+      {
+        "name": "History",
+        "type": "HistoryFolder"
+      },
+      {
+        "name": "Selection Sets",
+        "type": "SelectionSetFolder"
+      },
+      {
+        "name": "Sensors",
+        "type": "SensorFolder"
+      },
+      {
+        "name": "设计活页夹",
+        "type": "DocsFolder"
+      },
+      {
+        "name": "Annotations",
+        "type": "DetailCabinet"
+      },
+      {
+        "name": "标注",
+        "type": "InkMarkupFolder"
+      },
+      {
+        "name": "Surface Bodies",
+        "type": "SurfaceBodyFolder"
+      },
+      {
+        "name": "Solid Bodies",
+        "type": "SolidBodyFolder"
+      },
+      {
+        "name": "Lights, Cameras and Scene",
+        "type": "EnvFolder"
+      },
+      {
+        "name": "Equations",
+        "type": "EqnFolder"
+      },
+      {
+        "name": "CA",
+        "type": "MaterialFolder"
+      },
+      {
+        "name": "Front Plane",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Top Plane",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Right Plane",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Origin",
+        "type": "OriginProfileFeature"
+      },
+      {
+        "name": "Sketch1",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Surface-Extrude1",
+        "type": "ExtruRefSurface"
+      },
+      {
+        "name": "Sketch2",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Surface-Trim1",
+        "type": "TrimRefSurface"
+      },
+      {
+        "name": "Thicken1",
+        "type": "Thicken"
+      },
+      {
+        "name": "Plane1",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Sketch3",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude1",
+        "type": "ICE"
+      },
+      {
+        "name": "Plane2",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Sketch7",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Surface-Extrude2",
+        "type": "ExtruRefSurface"
+      },
+      {
+        "name": "Split1",
+        "type": "Split"
+      },
+      {
+        "name": "Fillet1",
+        "type": "Fillet"
+      },
+      {
+        "name": "Shell1",
+        "type": "Shell"
+      },
+      {
+        "name": "Sketch8",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Split Line1",
+        "type": "PLine"
+      },
+      {
+        "name": "Plane3",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Sketch12",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Split Line2",
+        "type": "PLine"
+      },
+      {
+        "name": "Plane4",
+        "type": "RefPlane"
+      },
+      {
+        "name": "Sketch14",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude3",
+        "type": "ICE"
+      },
+      {
+        "name": "Sketch15",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Split Line3",
+        "type": "PLine"
+      },
+      {
+        "name": "Sketch16",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Boss-Extrude2",
+        "type": "ICE"
+      },
+      {
+        "name": "Sketch17",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Boss-Extrude3",
+        "type": "ICE"
+      },
+      {
+        "name": "Sketch18",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Boss-Extrude4",
+        "type": "ICE"
+      },
+      {
+        "name": "Chamfer1",
+        "type": "Chamfer"
+      },
+      {
+        "name": "Fillet2",
+        "type": "Fillet"
+      },
+      {
+        "name": "Sketch19",
+        "type": "ProfileFeature"
+      },
+      {
+        "name": "Cut-Extrude4",
+        "type": "ICE"
+      }
+    ]
+  },
+  "cad_spec": {
+    "units": "mm",
+    "measurement_source": "SolidWorks API GetPartBox(True) + B-Rep cylindrical faces",
+    "envelope_mm": {
+      "length": 132.637992,
+      "width": 32.788902,
+      "height": 22.041039,
+      "axis_order": "model_xyz"
+    },
+    "holes": [
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          2.537131,
+          5.0,
+          -48.451259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.067937,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          3.657131,
+          5.0,
+          -49.421259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.057476,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          3.657131,
+          5.0,
+          -49.721259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.057325,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          3.657131,
+          5.0,
+          -51.221259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.056576,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          3.657131,
+          5.0,
+          -51.521259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.056428,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          3.657131,
+          5.0,
+          -50.621259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.056874,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          3.657131,
+          5.0,
+          -50.921259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.056725,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          2.537131,
+          5.0,
+          -49.791259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.06704,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          1.852131,
+          5.0,
+          -49.791259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.073485,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          2.537131,
+          5.0,
+          -50.461259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.066597,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          1.852131,
+          5.0,
+          -50.461259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.07297,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          1.852131,
+          5.0,
+          -48.451259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.07453,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          3.207131,
+          5.0,
+          -51.131259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.060346,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          2.537131,
+          5.0,
+          -51.131259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.066159,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          1.852131,
+          5.0,
+          -51.131259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.07246,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          3.657131,
+          5.0,
+          -50.021259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.057174,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          3.657131,
+          5.0,
+          -50.321259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.057024,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          3.207131,
+          5.0,
+          -50.461259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.06072,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          3.207131,
+          5.0,
+          -49.791259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.061097,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          3.207131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.061478,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          3.657131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.057628,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          1.852131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.074004,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          2.537131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.067486,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          1.432131,
+          5.0,
+          -50.021259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.077423,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          1.432131,
+          5.0,
+          -49.721259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.077676,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          1.432131,
+          5.0,
+          -50.621259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.076922,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          1.432131,
+          5.0,
+          -50.321259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.077172,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          1.432131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.078184,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          1.432131,
+          5.0,
+          -49.421259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.07793,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          1.012131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.082541,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          1.182131,
+          5.0,
+          -48.451259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.081368,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          2.537131,
+          5.0,
+          -51.801259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.065725,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          1.852131,
+          5.0,
+          -51.801259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.071956,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          3.657131,
+          5.0,
+          -51.821259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.05628,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          3.207131,
+          5.0,
+          -51.801259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.059976,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          1.432131,
+          5.0,
+          -51.221259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.076425,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          1.432131,
+          5.0,
+          -50.921259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.076673,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          1.432131,
+          5.0,
+          -51.821259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.075933,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.2,
+        "position_mm": [
+          1.432131,
+          5.0,
+          -51.521259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.076179,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          1.012131,
+          5.0,
+          -50.461259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.081312,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          1.012131,
+          5.0,
+          -49.791259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.081923,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          1.012131,
+          5.0,
+          -51.801259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.080109,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          4.107131,
+          5.0,
+          -50.461259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.053355,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          4.107131,
+          5.0,
+          -49.791259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.053652,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          4.107131,
+          5.0,
+          -51.801259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.052766,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          4.107131,
+          5.0,
+          -51.131259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.053059,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          1.012131,
+          5.0,
+          -51.131259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.080707,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          3.877131,
+          5.0,
+          -48.451259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.056138,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          4.107131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.053951,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          3.207131,
+          5.0,
+          -48.451259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.061861,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      },
+      {
+        "diameter_mm": 1.5,
+        "position_mm": [
+          -61.708668,
+          9.059667,
+          -52.44322
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "axial_length_mm": 1.0,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face"
+      }
+    ],
+    "compound_holes": [],
+    "slot_arc_candidates": [
+      {
+        "diameter_mm": 306.26,
+        "position_mm": [
+          0.0,
+          0.0,
+          106.68678
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.153899,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 306.26,
+        "position_mm": [
+          0.0,
+          0.0,
+          106.68678
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.476134,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 318.26,
+        "position_mm": [
+          0.0,
+          0.0,
+          106.68678
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.153943,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 308.26,
+        "position_mm": [
+          0.0,
+          20.0,
+          106.68678
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.152002,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 400.9,
+        "position_mm": [
+          -26.504253,
+          -40.0,
+          144.232085
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "axial_length_mm": 0.251705,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          2.537131,
+          5.0,
+          -52.471259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.957319,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          3.207131,
+          5.0,
+          -52.471259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.83934,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          1.852131,
+          5.0,
+          -52.471259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 2.084043,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          1.182131,
+          5.0,
+          -52.471259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 2.216374,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      },
+      {
+        "diameter_mm": 0.5,
+        "position_mm": [
+          3.877131,
+          5.0,
+          -52.471259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axial_length_mm": 1.725201,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      }
+    ],
+    "cylindrical_faces": [
+      {
+        "diameter_mm": 1.5,
+        "origin_mm": [
+          -66.408668,
+          16.061496,
+          -47.94322
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 10.838495,
+        "axial_length_mm": 2.3,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 5
+      },
+      {
+        "diameter_mm": 1.5,
+        "origin_mm": [
+          -66.408668,
+          2.061496,
+          -47.94322
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "area_mm2": 10.838495,
+        "axial_length_mm": 2.3,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 7
+      },
+      {
+        "diameter_mm": 4.0,
+        "origin_mm": [
+          -65.908668,
+          0.0,
+          -48.44322
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 23.726089,
+        "axial_length_mm": 1.888062,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 0,
+        "face_index": 11
+      },
+      {
+        "diameter_mm": 4.0,
+        "origin_mm": [
+          -65.908668,
+          0.0,
+          -47.44322
+        ],
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "area_mm2": 23.726089,
+        "axial_length_mm": 1.888062,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 0,
+        "face_index": 12
+      },
+      {
+        "diameter_mm": 306.26,
+        "origin_mm": [
+          0.0,
+          0.0,
+          106.68678
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 148.073321,
+        "axial_length_mm": 0.153899,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 19,
+        "body_index": 1,
+        "face_index": 1
+      },
+      {
+        "diameter_mm": 308.26,
+        "origin_mm": [
+          0.0,
+          20.0,
+          106.68678
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 610.14201,
+        "axial_length_mm": 0.630034,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 10,
+        "body_index": 1,
+        "face_index": 3
+      },
+      {
+        "diameter_mm": 306.26,
+        "origin_mm": [
+          0.0,
+          0.0,
+          106.68678
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 458.109672,
+        "axial_length_mm": 0.476134,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 9,
+        "body_index": 1,
+        "face_index": 16
+      },
+      {
+        "diameter_mm": 318.26,
+        "origin_mm": [
+          0.0,
+          0.0,
+          106.68678
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 153.918754,
+        "axial_length_mm": 0.153943,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 25,
+        "body_index": 2,
+        "face_index": 2
+      },
+      {
+        "diameter_mm": 308.26,
+        "origin_mm": [
+          0.0,
+          20.0,
+          106.68678
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 147.202423,
+        "axial_length_mm": 0.152002,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 19,
+        "body_index": 2,
+        "face_index": 4
+      },
+      {
+        "diameter_mm": 320.26,
+        "origin_mm": [
+          0.0,
+          0.0,
+          106.68678
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "area_mm2": 186.071281,
+        "axial_length_mm": 0.184938,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 7,
+        "body_index": 2,
+        "face_index": 14
+      },
+      {
+        "diameter_mm": 402.9,
+        "origin_mm": [
+          -26.504253,
+          -40.0,
+          144.232085
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "area_mm2": 422.986309,
+        "axial_length_mm": 0.334179,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 8,
+        "body_index": 2,
+        "face_index": 15
+      },
+      {
+        "diameter_mm": 0.4,
+        "origin_mm": [
+          -70.0,
+          15.361496,
+          -53.24322
+        ],
+        "axis": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "area_mm2": 20.370214,
+        "axial_length_mm": 16.210101,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 2,
+        "face_index": 24
+      },
+      {
+        "diameter_mm": 0.4,
+        "origin_mm": [
+          16.32403,
+          0.0,
+          -52.407943
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "area_mm2": 0.222512,
+        "axial_length_mm": 0.17707,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 2,
+        "face_index": 26
+      },
+      {
+        "diameter_mm": 0.4,
+        "origin_mm": [
+          -64.708668,
+          0.0,
+          -53.24322
+        ],
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "area_mm2": 4.038856,
+        "axial_length_mm": 3.21402,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 2,
+        "face_index": 27
+      },
+      {
+        "diameter_mm": 0.4,
+        "origin_mm": [
+          -69.947304,
+          2.854545,
+          -53.24322
+        ],
+        "axis": [
+          -0.99982965,
+          0.018457296,
+          0.0
+        ],
+        "area_mm2": 20.371687,
+        "axial_length_mm": 16.211273,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 2,
+        "face_index": 29
+      },
+      {
+        "diameter_mm": 400.9,
+        "origin_mm": [
+          -26.504253,
+          -40.0,
+          144.232085
+        ],
+        "axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "area_mm2": 317.014087,
+        "axial_length_mm": 0.251705,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 8,
+        "body_index": 2,
+        "face_index": 40
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          2.537131,
+          5.0,
+          -52.471259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 3.074549,
+        "axial_length_mm": 1.957319,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 5,
+        "body_index": 2,
+        "face_index": 44
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          3.207131,
+          5.0,
+          -52.471259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 2.889229,
+        "axial_length_mm": 1.83934,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 5,
+        "body_index": 2,
+        "face_index": 46
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          1.852131,
+          5.0,
+          -52.471259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 3.273607,
+        "axial_length_mm": 2.084043,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 5,
+        "body_index": 2,
+        "face_index": 48
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          1.182131,
+          5.0,
+          -52.471259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 3.481472,
+        "axial_length_mm": 2.216374,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 5,
+        "body_index": 2,
+        "face_index": 50
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          3.877131,
+          5.0,
+          -52.471259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 2.709939,
+        "axial_length_mm": 1.725201,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 5,
+        "body_index": 2,
+        "face_index": 52
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          2.537131,
+          5.0,
+          -48.451259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.677512,
+        "axial_length_mm": 1.067937,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 54
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          3.657131,
+          5.0,
+          -49.421259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.664432,
+        "axial_length_mm": 1.057476,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 55
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          3.657131,
+          5.0,
+          -49.721259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.664337,
+        "axial_length_mm": 1.057325,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 56
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          3.657131,
+          5.0,
+          -51.221259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.663866,
+        "axial_length_mm": 1.056576,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 57
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          3.657131,
+          5.0,
+          -51.521259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.663773,
+        "axial_length_mm": 1.056428,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 58
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          3.657131,
+          5.0,
+          -50.621259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.664053,
+        "axial_length_mm": 1.056874,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 59
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          3.657131,
+          5.0,
+          -50.921259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.66396,
+        "axial_length_mm": 1.056725,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 60
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          2.537131,
+          5.0,
+          -49.791259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.676102,
+        "axial_length_mm": 1.06704,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 61
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          1.852131,
+          5.0,
+          -49.791259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.686226,
+        "axial_length_mm": 1.073485,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 62
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          2.537131,
+          5.0,
+          -50.461259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.675407,
+        "axial_length_mm": 1.066597,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 63
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          1.852131,
+          5.0,
+          -50.461259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.685417,
+        "axial_length_mm": 1.07297,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 64
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          1.852131,
+          5.0,
+          -48.451259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.687867,
+        "axial_length_mm": 1.07453,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 65
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          3.207131,
+          5.0,
+          -51.131259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.665588,
+        "axial_length_mm": 1.060346,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 66
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          2.537131,
+          5.0,
+          -51.131259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.674719,
+        "axial_length_mm": 1.066159,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 67
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          1.852131,
+          5.0,
+          -51.131259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.684617,
+        "axial_length_mm": 1.07246,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 68
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          3.657131,
+          5.0,
+          -50.021259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.664242,
+        "axial_length_mm": 1.057174,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 69
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          3.657131,
+          5.0,
+          -50.321259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.664148,
+        "axial_length_mm": 1.057024,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 70
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          3.207131,
+          5.0,
+          -50.461259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.666175,
+        "axial_length_mm": 1.06072,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 71
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          3.207131,
+          5.0,
+          -49.791259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.666768,
+        "axial_length_mm": 1.061097,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 72
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          3.207131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.667365,
+        "axial_length_mm": 1.061478,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 73
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          3.657131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.664527,
+        "axial_length_mm": 1.057628,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 74
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          1.852131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.687042,
+        "axial_length_mm": 1.074004,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 75
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          2.537131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.676803,
+        "axial_length_mm": 1.067486,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 76
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          1.432131,
+          5.0,
+          -50.021259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.676965,
+        "axial_length_mm": 1.077423,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 77
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          1.432131,
+          5.0,
+          -49.721259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.677124,
+        "axial_length_mm": 1.077676,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 78
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          1.432131,
+          5.0,
+          -50.621259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.67665,
+        "axial_length_mm": 1.076922,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 79
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          1.432131,
+          5.0,
+          -50.321259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.676807,
+        "axial_length_mm": 1.077172,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 80
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          1.432131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.677443,
+        "axial_length_mm": 1.078184,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 81
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          1.432131,
+          5.0,
+          -49.421259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.677283,
+        "axial_length_mm": 1.07793,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 82
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          1.012131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.700452,
+        "axial_length_mm": 1.082541,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 83
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          1.182131,
+          5.0,
+          -48.451259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.698608,
+        "axial_length_mm": 1.081368,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 84
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          2.537131,
+          5.0,
+          -51.801259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.674037,
+        "axial_length_mm": 1.065725,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 85
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          1.852131,
+          5.0,
+          -51.801259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.683825,
+        "axial_length_mm": 1.071956,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 86
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          3.657131,
+          5.0,
+          -51.821259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.66368,
+        "axial_length_mm": 1.05628,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 87
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          3.207131,
+          5.0,
+          -51.801259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.665006,
+        "axial_length_mm": 1.059976,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 88
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          1.432131,
+          5.0,
+          -51.221259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.676338,
+        "axial_length_mm": 1.076425,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 89
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          1.432131,
+          5.0,
+          -50.921259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.676494,
+        "axial_length_mm": 1.076673,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 90
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          1.432131,
+          5.0,
+          -51.821259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.676029,
+        "axial_length_mm": 1.075933,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 91
+      },
+      {
+        "diameter_mm": 0.2,
+        "origin_mm": [
+          1.432131,
+          5.0,
+          -51.521259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 0.676183,
+        "axial_length_mm": 1.076179,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 92
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          1.012131,
+          5.0,
+          -50.461259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.698521,
+        "axial_length_mm": 1.081312,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 93
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          1.012131,
+          5.0,
+          -49.791259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.699481,
+        "axial_length_mm": 1.081923,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 94
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          1.012131,
+          5.0,
+          -51.801259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.696632,
+        "axial_length_mm": 1.080109,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 95
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          4.107131,
+          5.0,
+          -50.461259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.654606,
+        "axial_length_mm": 1.053355,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 96
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          4.107131,
+          5.0,
+          -49.791259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.655072,
+        "axial_length_mm": 1.053652,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 97
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          4.107131,
+          5.0,
+          -51.801259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.653681,
+        "axial_length_mm": 1.052766,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 98
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          4.107131,
+          5.0,
+          -51.131259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.654142,
+        "axial_length_mm": 1.053059,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 99
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          1.012131,
+          5.0,
+          -51.131259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.697571,
+        "axial_length_mm": 1.080707,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 100
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          3.877131,
+          5.0,
+          -48.451259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.658978,
+        "axial_length_mm": 1.056138,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 101
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          4.107131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.655543,
+        "axial_length_mm": 1.053951,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 102
+      },
+      {
+        "diameter_mm": 0.5,
+        "origin_mm": [
+          3.207131,
+          5.0,
+          -48.451259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "area_mm2": 1.667968,
+        "axial_length_mm": 1.061861,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 103
+      },
+      {
+        "diameter_mm": 1.5,
+        "origin_mm": [
+          -61.708668,
+          9.059667,
+          -52.44322
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 4.712389,
+        "axial_length_mm": 1.0,
+        "internal": true,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 2,
+        "face_index": 104
+      }
+    ],
+    "errors": [],
+    "hole_count": 51,
+    "hole_groups": [
+      {
+        "position_mm": [
+          2.537131,
+          5.0,
+          -48.451259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              2.537131,
+              5.0,
+              -48.451259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.067937,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          3.657131,
+          5.0,
+          -49.421259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              3.657131,
+              5.0,
+              -49.421259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.057476,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          3.657131,
+          5.0,
+          -49.721259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              3.657131,
+              5.0,
+              -49.721259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.057325,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          3.657131,
+          5.0,
+          -51.221259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              3.657131,
+              5.0,
+              -51.221259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.056576,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          3.657131,
+          5.0,
+          -51.521259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              3.657131,
+              5.0,
+              -51.521259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.056428,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          3.657131,
+          5.0,
+          -50.621259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              3.657131,
+              5.0,
+              -50.621259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.056874,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          3.657131,
+          5.0,
+          -50.921259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              3.657131,
+              5.0,
+              -50.921259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.056725,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          2.537131,
+          5.0,
+          -49.791259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              2.537131,
+              5.0,
+              -49.791259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.06704,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.852131,
+          5.0,
+          -49.791259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              1.852131,
+              5.0,
+              -49.791259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.073485,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          2.537131,
+          5.0,
+          -50.461259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              2.537131,
+              5.0,
+              -50.461259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.066597,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.852131,
+          5.0,
+          -50.461259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              1.852131,
+              5.0,
+              -50.461259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.07297,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.852131,
+          5.0,
+          -48.451259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              1.852131,
+              5.0,
+              -48.451259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.07453,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          3.207131,
+          5.0,
+          -51.131259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              3.207131,
+              5.0,
+              -51.131259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.060346,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          2.537131,
+          5.0,
+          -51.131259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              2.537131,
+              5.0,
+              -51.131259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.066159,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.852131,
+          5.0,
+          -51.131259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              1.852131,
+              5.0,
+              -51.131259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.07246,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          3.657131,
+          5.0,
+          -50.021259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              3.657131,
+              5.0,
+              -50.021259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.057174,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          3.657131,
+          5.0,
+          -50.321259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              3.657131,
+              5.0,
+              -50.321259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.057024,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          3.207131,
+          5.0,
+          -50.461259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              3.207131,
+              5.0,
+              -50.461259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.06072,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          3.207131,
+          5.0,
+          -49.791259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              3.207131,
+              5.0,
+              -49.791259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.061097,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          3.207131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              3.207131,
+              5.0,
+              -49.121259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.061478,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          3.657131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              3.657131,
+              5.0,
+              -49.121259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.057628,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.852131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              1.852131,
+              5.0,
+              -49.121259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.074004,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          2.537131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              2.537131,
+              5.0,
+              -49.121259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.067486,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.432131,
+          5.0,
+          -50.021259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              1.432131,
+              5.0,
+              -50.021259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.077423,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.432131,
+          5.0,
+          -49.721259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              1.432131,
+              5.0,
+              -49.721259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.077676,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.432131,
+          5.0,
+          -50.621259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              1.432131,
+              5.0,
+              -50.621259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.076922,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.432131,
+          5.0,
+          -50.321259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              1.432131,
+              5.0,
+              -50.321259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.077172,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.432131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              1.432131,
+              5.0,
+              -49.121259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.078184,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.432131,
+          5.0,
+          -49.421259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              1.432131,
+              5.0,
+              -49.421259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.07793,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.012131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              1.012131,
+              5.0,
+              -49.121259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.082541,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.182131,
+          5.0,
+          -48.451259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              1.182131,
+              5.0,
+              -48.451259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.081368,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          2.537131,
+          5.0,
+          -51.801259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              2.537131,
+              5.0,
+              -51.801259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.065725,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.852131,
+          5.0,
+          -51.801259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              1.852131,
+              5.0,
+              -51.801259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.071956,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          3.657131,
+          5.0,
+          -51.821259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              3.657131,
+              5.0,
+              -51.821259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.05628,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          3.207131,
+          5.0,
+          -51.801259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              3.207131,
+              5.0,
+              -51.801259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.059976,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.432131,
+          5.0,
+          -51.221259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              1.432131,
+              5.0,
+              -51.221259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.076425,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.432131,
+          5.0,
+          -50.921259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              1.432131,
+              5.0,
+              -50.921259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.076673,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.432131,
+          5.0,
+          -51.821259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              1.432131,
+              5.0,
+              -51.821259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.075933,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.432131,
+          5.0,
+          -51.521259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.2
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.2,
+            "position_mm": [
+              1.432131,
+              5.0,
+              -51.521259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.076179,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.012131,
+          5.0,
+          -50.461259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              1.012131,
+              5.0,
+              -50.461259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.081312,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.012131,
+          5.0,
+          -49.791259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              1.012131,
+              5.0,
+              -49.791259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.081923,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.012131,
+          5.0,
+          -51.801259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              1.012131,
+              5.0,
+              -51.801259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.080109,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          4.107131,
+          5.0,
+          -50.461259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              4.107131,
+              5.0,
+              -50.461259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.053355,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          4.107131,
+          5.0,
+          -49.791259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              4.107131,
+              5.0,
+              -49.791259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.053652,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          4.107131,
+          5.0,
+          -51.801259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              4.107131,
+              5.0,
+              -51.801259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.052766,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          4.107131,
+          5.0,
+          -51.131259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              4.107131,
+              5.0,
+              -51.131259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.053059,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          1.012131,
+          5.0,
+          -51.131259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              1.012131,
+              5.0,
+              -51.131259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.080707,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          3.877131,
+          5.0,
+          -48.451259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              3.877131,
+              5.0,
+              -48.451259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.056138,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          4.107131,
+          5.0,
+          -49.121259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              4.107131,
+              5.0,
+              -49.121259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.053951,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          3.207131,
+          5.0,
+          -48.451259
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          0.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 0.5,
+            "position_mm": [
+              3.207131,
+              5.0,
+              -48.451259
+            ],
+            "axis": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "axial_length_mm": 1.061861,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      },
+      {
+        "position_mm": [
+          -61.708668,
+          9.059667,
+          -52.44322
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "segment_count": 1,
+        "diameters_mm": [
+          1.5
+        ],
+        "feature_kind": "simple",
+        "segments": [
+          {
+            "diameter_mm": 1.5,
+            "position_mm": [
+              -61.708668,
+              9.059667,
+              -52.44322
+            ],
+            "axis": [
+              -0.0,
+              -0.0,
+              -1.0
+            ],
+            "axial_length_mm": 1.0,
+            "through_state": "unknown",
+            "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+            "measurement_source": "B-Rep internal cylindrical face"
+          }
+        ]
+      }
+    ]
+  },
+  "previews": [
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\source-inspection\\Right Arm\\Right_Arm_isometric.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 11,
+      "likely_blank": false
+    },
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\source-inspection\\Right Arm\\Right_Arm_front.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 11,
+      "likely_blank": false
+    },
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\source-inspection\\Right Arm\\Right_Arm_top.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 11,
+      "likely_blank": false
+    },
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\source-inspection\\Right Arm\\Right_Arm_right.bmp",
+      "exists": true,
+      "size_bytes": 4800054,
+      "width": 1600,
+      "height": 1000,
+      "unique_sample_values": 11,
+      "likely_blank": false
+    }
+  ],
+  "expected_outputs": [
+    {
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\Right Arm.SLDPRT",
+      "exists": true,
+      "size_bytes": 890161
+    }
+  ],
+  "checks": {
+    "model_available": true,
+    "previews_created": true,
+    "previews_not_blank": true,
+    "expected_outputs_exist": true,
+    "feature_summary_available": true,
+    "geometry_measurements_available": true,
+    "geometry_measurements_error_free": true
+  },
+  "review_notes": [
+    "人工或视觉模型仍需检查预览图中的主体、比例、方向、关键部件、重叠/悬空问题。",
+    "若 previews_not_blank 为 false，优先检查视图缩放、模型是否为空、SaveBMP 是否成功。",
+    "若 expected_outputs_exist 为 false，优先检查保存/导出路径和 COM 错误码。"
+  ],
+  "evaluation": {
+    "status": "pass",
+    "score": 100,
+    "issues": [],
+    "recommendations": [],
+    "manual_review_required": true,
+    "manual_review_reason": "规则评分只能发现明显失败，最终几何是否符合用户意图仍需查看预览图或截图。"
+  },
+  "summary_path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\source-inspection\\Right Arm\\Right_Arm_review_summary.md"
+}
