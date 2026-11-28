@@ -1,0 +1,71 @@
+{
+  "component": "E03",
+  "name": "Seeed Studio XIAO ESP32-C3",
+  "model_class": "layout_reference",
+  "confirmed_envelope_mm": [
+    21.0,
+    17.8,
+    null
+  ],
+  "solidworks_measurements": {
+    "units": "mm",
+    "measurement_source": "SolidWorks API GetPartBox(True) + B-Rep cylindrical faces",
+    "envelope_mm": {
+      "length": 21.0,
+      "width": 17.8,
+      "height": 3.3,
+      "axis_order": "model_xyz"
+    },
+    "holes": [],
+    "compound_holes": [],
+    "slot_arc_candidates": [],
+    "cylindrical_faces": [
+      {
+        "diameter_mm": 2.5,
+        "origin_mm": [
+          8.5,
+          0.0,
+          -2.4
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "area_mm2": 5.497787,
+        "axial_length_mm": 0.7,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 0,
+        "face_index": 25
+      }
+    ],
+    "errors": [],
+    "hole_count": 0,
+    "hole_groups": []
+  },
+  "assumptions": [
+    "21×17.8 mm来自Seeed官方规格与官方DXF资源入口。",
+    "公开规格未在项目记录中确认总厚，本版PCB及器件高度为布局假设。",
+    "模型不包含外置天线片和同轴线。"
+  ],
+  "appearance_verification": {
+    "ok": true,
+    "expected_rgb": [
+      0.18823529411764706,
+      0.20392156862745098,
+      0.23137254901960785
+    ],
+    "actual_rgb": [
+      0.18823529411764706,
+      0.20392156862745098,
+      0.23137254901960785
+    ],
+    "max_error": 0.0
+  },
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\E03_XIAO_ESP32_C3.SLDPRT",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\E03_XIAO_ESP32_C3.step"
+  }
+}

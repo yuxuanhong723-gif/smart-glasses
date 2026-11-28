@@ -1,0 +1,42 @@
+{
+  "source": "D:\\codex\\projects\\智能眼镜\\mechanical\\reference-models\\Gemini-Sight\\Main_Frame.stl",
+  "source_size_bytes": 59684,
+  "geometry_count": 1,
+  "total_vertices": 570,
+  "total_faces": 1192,
+  "bounds_min": [
+    -81.1,
+    -72.5283,
+    -1.1
+  ],
+  "bounds_max": [
+    81.1,
+    19.3689,
+    5.1
+  ],
+  "overall_extents_obj_units": [
+    162.2,
+    91.8972,
+    6.2
+  ],
+  "watertight_geometry_count": 0,
+  "non_watertight_geometry_count": 1,
+  "geometries": [
+    {
+      "name": "Main_Frame.stl",
+      "vertices": 570,
+      "faces": 1192,
+      "extents": [
+        162.2,
+        91.8972,
+        6.2
+      ],
+      "watertight": false,
+      "winding_consistent": true,
+      "boundary_edges": 0,
+      "non_manifold_edges": 8,
+      "euler_number": -18,
+      "volume_if_watertight": null
+    }
+  ]
+}

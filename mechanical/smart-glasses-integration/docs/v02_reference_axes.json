@@ -1,0 +1,109 @@
+{
+  "parts": [
+    {
+      "file": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\source-base\\G00_Frame_Base.SLDPRT",
+      "box_mm": {
+        "min": [
+          -301.629836,
+          -79.472418,
+          -37.071866
+        ],
+        "max": [
+          -158.164206,
+          -26.057164,
+          -9.585058
+        ],
+        "size": [
+          143.465631,
+          53.415253,
+          27.486808
+        ]
+      },
+      "solid_body_count": 8
+    },
+    {
+      "file": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\source-base\\G10_Right_Arm_Base.SLDPRT",
+      "box_mm": {
+        "min": [
+          -67.84516,
+          -15.706625,
+          -54.693433
+        ],
+        "max": [
+          64.792832,
+          17.082277,
+          -32.652393
+        ],
+        "size": [
+          132.637992,
+          32.788902,
+          22.041039
+        ]
+      },
+      "solid_body_count": 3
+    },
+    {
+      "file": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\source-base\\G11_Left_Arm_Base.SLDPRT",
+      "box_mm": {
+        "min": [
+          -72.936492,
+          -44.290698,
+          -31.5
+        ],
+        "max": [
+          59.711592,
+          -5.029347,
+          21.5
+        ],
+        "size": [
+          132.648084,
+          39.261351,
+          53.0
+        ]
+      },
+      "solid_body_count": 1
+    },
+    {
+      "file": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\source-base\\G12眼镜腿盖子.SLDPRT",
+      "box_mm": {
+        "min": [
+          -68.036915,
+          -31.029347,
+          -32.5
+        ],
+        "max": [
+          0.0,
+          -5.029347,
+          -30.5
+        ],
+        "size": [
+          68.036915,
+          26.0,
+          2.0
+        ]
+      },
+      "solid_body_count": 1
+    },
+    {
+      "file": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G01_Camera_Housing_v01.SLDPRT",
+      "box_mm": {
+        "min": [
+          -14.5,
+          -13.5,
+          0.0
+        ],
+        "max": [
+          14.5,
+          13.5,
+          12.0
+        ],
+        "size": [
+          29.0,
+          27.0,
+          12.0
+        ]
+      },
+      "solid_body_count": 1
+    }
+  ]
+}

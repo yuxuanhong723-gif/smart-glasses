@@ -1,0 +1,55 @@
+{
+  "revision": "smart-v01",
+  "units": "mm",
+  "method": "refined-v02 electronic envelope compared with nominal open-tray cavity",
+  "checks": [
+    {
+      "housing": "G01 Camera Housing",
+      "electronic": "E02 OV5647 Camera",
+      "cavity": [26.0, 24.0, 10.0],
+      "electronic_envelope": [25.0, 23.0, 9.0],
+      "nominal_clearance_total": [1.0, 1.0, 1.0],
+      "minimum_clearance_per_side": 0.5,
+      "result": "pass"
+    },
+    {
+      "housing": "G02 Left Main Compute Pod",
+      "electronic": "E04 Vision AI V2 + XIAO Stack",
+      "cavity": [42.0, 22.0, 18.0],
+      "electronic_envelope": [40.0, 20.0, 16.7],
+      "nominal_clearance_total": [2.0, 2.0, 1.3],
+      "minimum_clearance_per_side": 0.65,
+      "result": "pass"
+    },
+    {
+      "housing": "G03 Right Voice Pod",
+      "electronic": "E05 SYN6288 Voice Module",
+      "cavity": [24.0, 22.0, 10.0],
+      "electronic_envelope": [22.0, 20.0, 8.0],
+      "nominal_clearance_total": [2.0, 2.0, 2.0],
+      "minimum_clearance_per_side": 1.0,
+      "result": "pass"
+    },
+    {
+      "housing": "G04 Speaker Housing",
+      "electronic": "E06 13 mm Speaker",
+      "cavity": {
+        "diameter": 13.8,
+        "depth": 4.5
+      },
+      "electronic_envelope": {
+        "diameter": 13.0,
+        "depth": 4.0
+      },
+      "nominal_radial_clearance": 0.4,
+      "nominal_depth_clearance_total": 0.5,
+      "result": "pass"
+    }
+  ],
+  "assembly_bbox_evidence": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\a01_applied_transforms.json",
+  "limitations": [
+    "Clearance is based on CAD envelopes, not physical caliper measurements of connectors, solder joints, FFC bend radius or cable plugs.",
+    "The open trays do not yet include production covers, snap hooks, screw bosses, seals or strain relief.",
+    "Automatic SolidWorks interference count was unavailable in this COM session; assembly views and envelope containment were manually reviewed."
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "component": "A02",
+  "name": "Smart Glasses Integrated v02",
+  "revision": "smart-v02",
+  "model_class": "integrated_printable_layout_assembly",
+  "design_plan": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\design_plan_v02_integrated.json",
+  "inserted_components": [
+    {
+      "label": "HIDDEN_ANCHOR",
+      "component": "G14_Right_Arm_Cover_v02-1"
+    },
+    {
+      "label": "G15",
+      "component": "G15_Frame_Camera_Integrated_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G15_Frame_Camera_Integrated_v02.SLDPRT"
+    },
+    {
+      "label": "G13",
+      "component": "G13_Right_Arm_Voice_Speaker_Integrated_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G13_Right_Arm_Voice_Speaker_Integrated_v02.SLDPRT"
+    },
+    {
+      "label": "G11",
+      "component": "G11_Left_Arm_Integrated_User_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G11_Left_Arm_Integrated_User_v02.SLDPRT"
+    },
+    {
+      "label": "G12",
+      "component": "G12_Left_Arm_Cover_User_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G12_Left_Arm_Cover_User_v02.SLDPRT"
+    },
+    {
+      "label": "G14",
+      "component": "G14_Right_Arm_Cover_v02-2",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G14_Right_Arm_Cover_v02.SLDPRT"
+    },
+    {
+      "label": "G16",
+      "component": "G16_Camera_Cover_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G16_Camera_Cover_v02.SLDPRT"
+    },
+    {
+      "label": "E02",
+      "component": "E02_OV5647_62_Camera_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E02_OV5647_62_Camera_refined_v02.SLDPRT"
+    },
+    {
+      "label": "E04",
+      "component": "E04_Vision_AI_V2_XIAO_Stack_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E04_Vision_AI_V2_XIAO_Stack_refined_v02.SLDASM"
+    },
+    {
+      "label": "E05",
+      "component": "E05_SYN6288_Voice_Module_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E05_SYN6288_Voice_Module_refined_v02.SLDPRT"
+    },
+    {
+      "label": "E06",
+      "component": "E06_13mm_Speaker_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E06_13mm_Speaker_refined_v02.SLDPRT"
+    }
+  ],
+  "component_inventory": [
+    {
+      "name": "G14_Right_Arm_Cover_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G14_Right_Arm_Cover_v02.SLDPRT",
+      "suppressed": false,
+      "visible": 0
+    },
+    {
+      "name": "G12_Left_Arm_Cover_User_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G12_Left_Arm_Cover_User_v02.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "G14_Right_Arm_Cover_v02-2",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G14_Right_Arm_Cover_v02.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "G16_Camera_Cover_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G16_Camera_Cover_v02.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "E02_OV5647_62_Camera_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E02_OV5647_62_Camera_refined_v02.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "E04_Vision_AI_V2_XIAO_Stack_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E04_Vision_AI_V2_XIAO_Stack_refined_v02.SLDASM",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "E06_13mm_Speaker_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E06_13mm_Speaker_refined_v02.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "G11_Left_Arm_Integrated_User_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G11_Left_Arm_Integrated_User_v02.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "E05_SYN6288_Voice_Module_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E05_SYN6288_Voice_Module_refined_v02.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "G13_Right_Arm_Voice_Speaker_Integrated_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G13_Right_Arm_Voice_Speaker_Integrated_v02.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "G15_Frame_Camera_Integrated_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G15_Frame_Camera_Integrated_v02.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    }
+  ],
+  "manufacturing": {
+    "process": "FDM",
+    "prototype_material": "PETG",
+    "covers_are_separate_parts": true,
+    "battery_not_included": true
+  },
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\A02_Smart_Glasses_Integrated_v02.SLDASM",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v02\\A02_Smart_Glasses_Integrated_v02.step"
+  }
+}

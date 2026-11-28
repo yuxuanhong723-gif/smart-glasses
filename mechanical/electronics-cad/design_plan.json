@@ -1,0 +1,123 @@
+{
+  "plan_version": 1,
+  "source_brief": "依据元器件实测记录表和公开资料，在SolidWorks中生成E01至E06结构布局模型；E01、E02、E03、E05、E06为零件，E04为E01与E03叠装装配体，并导出STEP和多视图审查证据。",
+  "part_family": "assembly",
+  "parameters": {
+    "parameter_file": "electronics_parameters.json",
+    "units": "mm",
+    "native_parts": ["E01", "E02", "E03", "E05", "E06"],
+    "native_assemblies": ["E04"],
+    "delivery_formats": ["SLDPRT", "SLDASM", "STEP"]
+  },
+  "features": [
+    {
+      "name": "E01_Grove_Vision_AI_V2",
+      "type": "layout_reference_part",
+      "params": {"confirmed_envelope_mm": [40, 20, 10]},
+      "required": true,
+      "fallback": "若局部器件特征失败，保留已确认最大包络实体并在报告中标记"
+    },
+    {
+      "name": "E02_OV5647_62",
+      "type": "layout_reference_part",
+      "params": {"confirmed_envelope_mm": [25, 23, 9], "mounting_holes": "pending"},
+      "required": true,
+      "fallback": "不猜测孔径孔距，只交付相机板、镜头和CSI接口识别特征"
+    },
+    {
+      "name": "E03_XIAO_ESP32_C3",
+      "type": "layout_reference_part",
+      "params": {"confirmed_planar_mm": [21, 17.8], "thickness": "assumed"},
+      "required": true,
+      "fallback": "保留官方平面尺寸，厚度继续标记为工程假设"
+    },
+    {
+      "name": "E04_STACK",
+      "type": "assembly",
+      "params": {"components": ["E01", "E03"], "stack_height": "assumed"},
+      "required": true,
+      "fallback": "若Mate不可用，按明确坐标插入并保留装配位置假设"
+    },
+    {
+      "name": "E05_SYN6288",
+      "type": "layout_reference_part",
+      "params": {"confirmed_planar_mm": [22, 20], "thickness": "assumed"},
+      "required": true,
+      "fallback": "保留20×22 mm平面包络，接口凸出继续标记待测"
+    },
+    {
+      "name": "E06_13MM_SPEAKER",
+      "type": "layout_reference_part",
+      "params": {"confirmed_diameter_mm": 13, "modeled_thickness_mm": 4.0, "thickness": "assumed"},
+      "required": true,
+      "fallback": "保留Ø13 mm确认外径；厚度、磁体和焊盘继续标记为工程假设"
+    }
+  ],
+  "operation_sequence": [
+    "close_same_name_documents",
+    "new_part",
+    "base_plate",
+    "custom_properties",
+    "save_export_review"
+  ],
+  "assumptions": [
+    "所有未确认的PCB厚度、器件高度、孔距和插头插入空间均是结构布局假设。",
+    "模型用于眼镜架内部布置、重量分区和初步干涉检查，不可直接作为PCB制造或安装孔加工依据。",
+    "E04的XIAO叠装位置与高度需在实物插接后回写。"
+  ],
+  "risk_register": [
+    {
+      "risk": "将结构识别特征误认为供应商精确3D模型",
+      "mitigation": "模型、参数表和交付说明统一标注layout_reference，并单列确认尺寸与假设尺寸"
+    },
+    {
+      "risk": "未确认安装孔导致眼镜壳固定结构返工",
+      "mitigation": "E01和E02暂不建立加工孔，待卡尺测量孔径与孔距后更新"
+    },
+    {
+      "risk": "E04叠装总厚偏差影响镜腿厚度",
+      "mitigation": "当前只用于概念布局，实物插接后测量最大高度并重新生成"
+    }
+  ],
+  "review_plan": {
+    "expected_outputs": [
+      "5个SLDPRT",
+      "1个SLDASM",
+      "6个STEP",
+      "6组isometric/front/top/right预览",
+      "CAD规格证据JSON"
+    ],
+    "views": ["isometric", "front", "top", "right"],
+    "checks": [
+      "SolidWorks原生文件存在且可重建",
+      "STEP文件存在且非空",
+      "E01、E02已确认包络符合记录表",
+      "E03和E05平面尺寸符合记录表",
+      "E06外径为Ø13 mm，4.0 mm总厚明确标记为布局假设",
+      "E04包含E01与E03两个组件且叠装方向正确",
+      "预览不为空白且关键接口特征可辨认"
+    ]
+  },
+  "solidworks_mapping": [
+    {
+      "operation": "零件基础体与局部识别特征",
+      "preferred_api": "sw_part.sketch_rectangle/sketch_circle + extrude_boss",
+      "notes": "所有API长度使用sw_connect.mm转换为米"
+    },
+    {
+      "operation": "E04叠装",
+      "preferred_api": "sw_assembly.add_component",
+      "notes": "使用参数文件中的明确坐标；当前不创建运动Mate"
+    },
+    {
+      "operation": "外观",
+      "preferred_api": "sw_appearance.set_document_appearance",
+      "notes": "以COM回读RGB为验收依据"
+    },
+    {
+      "operation": "导出与审查",
+      "preferred_api": "SolidWorksSession.save/export + sw_review.run_review",
+      "notes": "输出STEP、四视图和结构化报告"
+    }
+  ]
+}

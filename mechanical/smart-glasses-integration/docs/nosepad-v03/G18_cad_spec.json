@@ -1,0 +1,89 @@
+{
+  "component": "G18",
+  "name": "Front-view left TPU nosepad",
+  "revision": "nosepad-v03",
+  "material": "TPU 95A",
+  "source": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G15_Frame_Camera_Integrated_v02.SLDPRT",
+  "source_body_reference": "Cut-Extrude28",
+  "original_geometry_preserved": false,
+  "geometry_strategy": "parametric elliptical TPU pad based on original envelope",
+  "pad_envelope_mm": [
+    7.0,
+    14.0,
+    5.2
+  ],
+  "connector": {
+    "type": "blind anti-rotation slot",
+    "slot_width_mm": 2.35,
+    "slot_depth_mm": 4.2,
+    "nominal_interference_with_petg_blade_mm": 0.25,
+    "slot_start_xy_mm": [
+      -236.9374,
+      -54.1703
+    ],
+    "slot_end_xy_mm": [
+      -238.773,
+      -57.7243
+    ]
+  },
+  "part_box_mm": {
+    "min": [
+      -242.326091,
+      -62.370783,
+      -5.2
+    ],
+    "max": [
+      -233.384309,
+      -49.523817,
+      0.0
+    ],
+    "size": [
+      8.941783,
+      12.846965,
+      5.2
+    ]
+  },
+  "body_box_mm": {
+    "min": [
+      -242.326091,
+      -62.370783,
+      -5.2
+    ],
+    "max": [
+      -233.384309,
+      -49.523817,
+      0.0
+    ],
+    "size": [
+      8.941783,
+      12.846965,
+      5.2
+    ]
+  },
+  "solid_body_count": 1,
+  "appearance_verification": {
+    "ok": true,
+    "expected_rgb": [
+      0.6784313725490196,
+      0.7098039215686275,
+      0.7411764705882353
+    ],
+    "actual_rgb": [
+      0.6784313725490196,
+      0.7098039215686275,
+      0.7411764705882353
+    ],
+    "max_error": 0.0
+  },
+  "manufacturing": {
+    "process": "FDM",
+    "material": "TPU 95A",
+    "recommended_orientation": "flat back face on build plate; skin-contact face upward",
+    "supports": "avoid inside the slot"
+  },
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03\\G18_Nosepad_FrontView_Left_TPU_v03.SLDPRT",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\nosepad-v03\\G18_Nosepad_FrontView_Left_TPU_v03.step",
+    "stl": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\stl\\nosepad-v03\\G18_Nosepad_FrontView_Left_TPU_v03.stl"
+  }
+}

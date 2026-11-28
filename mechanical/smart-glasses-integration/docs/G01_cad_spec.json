@@ -1,0 +1,68 @@
+{
+  "component": "G01",
+  "name": "Camera Housing",
+  "revision": "smart-v01",
+  "model_class": "removable_open_installation_tray",
+  "parameters": {
+    "name": "Camera Housing",
+    "stem": "G01_Camera_Housing_v01",
+    "shape": "rect",
+    "outer": [
+      29.0,
+      27.0,
+      12.0
+    ],
+    "cavity": [
+      26.0,
+      24.0,
+      10.0
+    ],
+    "openings": [
+      {
+        "name": "LENS_APERTURE",
+        "kind": "circle",
+        "cx": 0.0,
+        "cy": 1.0,
+        "diameter": 10.5,
+        "depth": 12.0
+      }
+    ],
+    "color": "#3C434B"
+  },
+  "solidworks_measurements": {
+    "units": "mm",
+    "measurement_source": "SolidWorks API GetPartBox(True) + B-Rep cylindrical faces",
+    "envelope_mm": {
+      "length": 29.0,
+      "width": 27.0,
+      "height": 12.0,
+      "axis_order": "model_xyz"
+    },
+    "holes": [],
+    "compound_holes": [],
+    "slot_arc_candidates": [],
+    "cylindrical_faces": [],
+    "errors": [],
+    "hole_count": 0,
+    "hole_groups": []
+  },
+  "appearance_verification": {
+    "ok": true,
+    "expected_rgb": [
+      0.23529411764705882,
+      0.2627450980392157,
+      0.29411764705882354
+    ],
+    "actual_rgb": [
+      0.23529411764705882,
+      0.2627450980392157,
+      0.29411764705882354
+    ],
+    "max_error": 0.0
+  },
+  "cover_status": "not_modeled_pending_real_connector_and_fastener_measurement",
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G01_Camera_Housing_v01.SLDPRT",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v01\\G01_Camera_Housing_v01.step"
+  }
+}

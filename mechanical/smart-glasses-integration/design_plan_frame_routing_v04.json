@@ -1,0 +1,57 @@
+{
+  "project": "smart-glasses-integration",
+  "revision": "frame-routing-v04",
+  "source": "native/nosepad-v03-fitfix/G17_Frame_PETG_Nosepad_Mounts_v03_fitfix.SLDPRT",
+  "source_policy": "Copy the user's latest saved G17 and never overwrite it.",
+  "side_definition": "Left and right in this plan refer to the displayed front view of the frame.",
+  "layout": {
+    "left": "Vision AI module",
+    "right": "Voice playback module and relocated camera pocket",
+    "camera": "Front-view right side",
+    "routing_direction": "Right camera/voice side to left vision side through the upper brow"
+  },
+  "camera_relocation": {
+    "frame_symmetry_center_x_mm": -229.897021,
+    "old_camera_center_xy_mm": [-310.0, -41.0],
+    "new_camera_center_xy_mm": [-149.794042, -41.0],
+    "outer_mm": [30.0, 28.0, 12.0],
+    "clear_cavity_mm": [26.0, 24.0, 10.0],
+    "lens_aperture_diameter_mm": 10.5,
+    "bridge_depth_mm": 32.0
+  },
+  "brow_channel": {
+    "feature": "Circular-profile swept cut",
+    "diameter_mm": 3.2,
+    "right_camera_entry_port_diameter_mm": 4.0,
+    "left_vision_exit": "The 3.2 mm swept channel extends through the left temple end face, avoiding an extra hole on the visible front surface.",
+    "path_z_mm": -25.5,
+    "minimum_nominal_wall_mm": 1.2,
+    "path_points_xy_mm": [
+      [-160.0, -41.0],
+      [-168.0, -41.0],
+      [-180.0, -37.0],
+      [-195.0, -33.0],
+      [-215.0, -31.0],
+      [-229.897021, -30.5],
+      [-245.0, -31.0],
+      [-265.0, -33.0],
+      [-280.0, -37.0],
+      [-291.0, -41.0],
+      [-303.0, -41.0]
+    ]
+  },
+  "manufacturing": {
+    "material": "PETG",
+    "process": "FDM",
+    "channel_intent": "Serviceable wiring passage for a small harness. The final implementation uses a 3.2 mm circular sweep because the installed SolidWorks version rejected the 3D D-profile sweep.",
+    "port_edge_note": "Deburr and radius the printed entry edges before wiring.",
+    "critical_hardware_note": "The standard OV5647 15-pin CSI ribbon is wider than this internal channel. This revision provides the requested mechanical path, but the stock CSI ribbon requires either an external covered ribbon route, a camera-side Vision AI module, or a validated narrow adapter harness."
+  },
+  "deliverables": [
+    "G20 native SolidWorks frame",
+    "G20 STEP",
+    "G20 STL",
+    "G20 CAD evidence JSON",
+    "Four-view SolidWorks review"
+  ]
+}

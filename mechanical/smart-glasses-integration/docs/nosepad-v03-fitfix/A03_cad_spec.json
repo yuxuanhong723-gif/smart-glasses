@@ -1,0 +1,52 @@
+{
+  "component": "A03",
+  "name": "PETG frame + two TPU nosepads subassembly",
+  "revision": "nosepad-v03-fitfix",
+  "coordinate_strategy": "source coordinates retained; identity insertion",
+  "components": [
+    {
+      "label": "G17",
+      "component": "G17_Frame_PETG_Nosepad_Mounts_v03_fitfix-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03-fitfix\\G17_Frame_PETG_Nosepad_Mounts_v03_fitfix.SLDPRT"
+    },
+    {
+      "label": "G18",
+      "component": "G18_Nosepad_FrontView_Left_TPU_v03_fitfix-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03-fitfix\\G18_Nosepad_FrontView_Left_TPU_v03_fitfix.SLDPRT"
+    },
+    {
+      "label": "G19",
+      "component": "G19_Nosepad_FrontView_Right_TPU_v03_fitfix-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03-fitfix\\G19_Nosepad_FrontView_Right_TPU_v03_fitfix.SLDPRT"
+    }
+  ],
+  "component_inventory": [
+    {
+      "name": "G19_Nosepad_FrontView_Right_TPU_v03_fitfix-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03-fitfix\\G19_Nosepad_FrontView_Right_TPU_v03_fitfix.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "G17_Frame_PETG_Nosepad_Mounts_v03_fitfix-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03-fitfix\\G17_Frame_PETG_Nosepad_Mounts_v03_fitfix.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "G18_Nosepad_FrontView_Left_TPU_v03_fitfix-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03-fitfix\\G18_Nosepad_FrontView_Left_TPU_v03_fitfix.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    }
+  ],
+  "materials": {
+    "G17": "PETG",
+    "G18": "TPU 95A",
+    "G19": "TPU 95A"
+  },
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03-fitfix\\A03_Frame_Nosepads_v03_fitfix.SLDASM",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\nosepad-v03-fitfix\\A03_Frame_Nosepads_v03_fitfix.step"
+  }
+}

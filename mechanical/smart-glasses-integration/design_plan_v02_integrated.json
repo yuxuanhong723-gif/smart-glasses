@@ -1,0 +1,84 @@
+{
+  "plan_version": 2,
+  "project": "智能眼镜电子元器件一体化结构",
+  "revision": "smart-v02",
+  "design_intent": "沿用用户 G11/G12 的镜腿与安装盒一体化思路，在另一侧镜腿集成语音模块与扬声器，并在镜框外侧设置摄像头安装盒。",
+  "units": "mm",
+  "electronics_parameters_unchanged": true,
+  "manufacturing": {
+    "process": "FDM 3D printing",
+    "prototype_material": "PETG",
+    "nozzle_diameter": 0.4,
+    "layer_height": 0.2,
+    "minimum_wall": 2.0,
+    "minimum_floor": 2.0,
+    "cover_thickness": 2.0,
+    "cover_xy_clearance_per_side": 0.25,
+    "minimum_edge_radius_for_next_revision": 1.5,
+    "preferred_max_overhang_deg": 45
+  },
+  "parts": {
+    "G11": {
+      "name": "左镜腿与视觉模块安装盒一体件",
+      "action": "冻结用户修改版本，不覆盖源文件"
+    },
+    "G12": {
+      "name": "左镜腿盖板",
+      "action": "冻结用户修改版本，不覆盖源文件"
+    },
+    "G13": {
+      "name": "右镜腿语音与扬声器一体件",
+      "outer_enclosure": [52.0, 26.0, 12.0],
+      "voice_clear_compartment": [28.0, 22.0, 10.0],
+      "speaker_clear_compartment": [18.0, 22.0, 10.0],
+      "divider_thickness": 2.0,
+      "wire_passage_height": 3.0
+    },
+    "G14": {
+      "name": "右镜腿盖板",
+      "outer": [51.5, 25.5, 2.0],
+      "speaker_grille": "3 个开放槽，2 根 1.2 mm 防护条"
+    },
+    "G15": {
+      "name": "镜框与摄像头安装盒一体件",
+      "camera_outer": [30.0, 28.0, 12.0],
+      "camera_cavity": [26.0, 24.0, 10.0],
+      "camera_center_local": [-310.0, -41.0],
+      "lens_aperture_diameter": 10.5,
+      "connector_bridge": [10.0, 12.0, 32.0],
+      "solidworks_strategy": "同一零件内使用相互重叠的打印实体，导出 STL 后由切片软件并集"
+    },
+    "G16": {
+      "name": "摄像头后盖",
+      "outer": [29.5, 27.5, 2.0],
+      "ffc_slot": [8.0, 3.0]
+    },
+    "A02": {
+      "name": "智能眼镜一体化总装配",
+      "electronics": ["E02", "E04", "E05", "E06"],
+      "covers": ["G12", "G14", "G16"]
+    }
+  },
+  "review_checks": [
+    "原始 G11/G12 保持不变",
+    "语音模块与扬声器包络位于 G13 分舱内",
+    "摄像头包络位于 G15 腔体内",
+    "镜头孔不被原镜框遮挡",
+    "盖板作为独立打印件",
+    "SLDPRT、SLDASM、STEP、STL 与多视图文件均存在"
+  ],
+  "known_risks": [
+    {
+      "risk": "用户 G11 当前总包络厚度约 53 mm，佩戴体积和重量偏大",
+      "next_action": "实物确认 E04 与排线后，将下一版目标总厚度控制在约 21 至 23 mm"
+    },
+    {
+      "risk": "G15 为多实体重叠打印件",
+      "next_action": "切片前执行合并重叠体；若切片软件报警，则在 SolidWorks 中使用组合-添加或网格修复"
+    },
+    {
+      "risk": "电池、开关、充电板和完整走线尚未冻结",
+      "next_action": "首轮样机仅验证佩戴、空间和装配，后续再加入电源系统"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "units": "mm",
+  "model_purpose": "智能眼镜结构布局、干涉检查和外壳预留；不是PCB生产或安装孔加工依据",
+  "source_record": "D:/codex/projects/智能眼镜/mechanical/元器件实测记录表.md",
+  "parts": {
+    "E01": {
+      "name": "Grove Vision AI Module V2",
+      "file_stem": "E01_Grove_Vision_AI_V2",
+      "confirmed_envelope": [40.0, 20.0, 10.0],
+      "pcb": {"length": 40.0, "width": 20.0, "thickness": 1.6},
+      "features": [
+        {"name": "AI_PROCESSOR", "kind": "rect_boss", "cx": -5.0, "cy": 0.0, "length": 12.0, "width": 9.0, "height": 3.2},
+        {"name": "XIAO_SOCKET_A", "kind": "rect_boss", "cx": 8.5, "cy": 7.5, "length": 21.0, "width": 2.5, "height": 10.0},
+        {"name": "XIAO_SOCKET_B", "kind": "rect_boss", "cx": 8.5, "cy": -7.5, "length": 21.0, "width": 2.5, "height": 10.0},
+        {"name": "USB_C", "kind": "rect_boss", "cx": -16.0, "cy": 0.0, "length": 8.0, "width": 8.5, "height": 3.4},
+        {"name": "CSI_CONNECTOR", "kind": "rect_boss", "cx": -3.0, "cy": -8.0, "length": 15.0, "width": 3.5, "height": 3.0},
+        {"name": "GROVE_CONNECTOR", "kind": "rect_boss", "cx": -11.0, "cy": 7.2, "length": 7.0, "width": 5.0, "height": 4.5},
+        {"name": "MICRO_SD_SLOT", "kind": "rect_boss", "cx": 10.0, "cy": 0.0, "length": 16.0, "width": 12.0, "height": 2.4}
+      ],
+      "appearance": "#2456A6",
+      "assumptions": [
+        "40×20×10 mm按项目记录表作为已确认最大包络。",
+        "PCB厚度1.6 mm及各接口局部尺寸为结构识别用工程假设。",
+        "安装孔孔径和孔距未确认，本版不建立安装孔。"
+      ]
+    },
+    "E02": {
+      "name": "OV5647-62 Camera Module",
+      "file_stem": "E02_OV5647_62_Camera",
+      "confirmed_envelope": [25.0, 23.0, 9.0],
+      "pcb": {"length": 25.0, "width": 23.0, "thickness": 1.0},
+      "features": [
+        {"name": "SENSOR_BASE", "kind": "rect_boss", "cx": 0.0, "cy": 1.0, "length": 11.0, "width": 11.0, "height": 3.0},
+        {"name": "LENS_BARREL", "kind": "circle_boss", "cx": 0.0, "cy": 1.0, "diameter": 8.0, "height": 9.0},
+        {"name": "CSI_CONNECTOR", "kind": "rect_boss", "cx": 0.0, "cy": -9.5, "length": 15.0, "width": 3.0, "height": 2.2}
+      ],
+      "appearance": "#2E8B57",
+      "assumptions": [
+        "25×23×9 mm、500万像素、62°视场角来自项目记录与产品公开页面。",
+        "PCB厚度、传感器座和镜头筒局部尺寸为结构识别用工程假设。",
+        "公开页面仅确认有4个螺钉孔，未给出可靠孔径和孔距，本版不建立孔。"
+      ]
+    },
+    "E03": {
+      "name": "Seeed Studio XIAO ESP32-C3",
+      "file_stem": "E03_XIAO_ESP32_C3",
+      "confirmed_envelope": [21.0, 17.8, null],
+      "pcb": {"length": 21.0, "width": 17.8, "thickness": 1.0},
+      "features": [
+        {"name": "ESP32_C3_SHIELD", "kind": "rect_boss", "cx": 2.5, "cy": 0.0, "length": 12.0, "width": 10.5, "height": 2.6},
+        {"name": "USB_C", "kind": "rect_boss", "cx": -8.4, "cy": 0.0, "length": 4.2, "width": 8.8, "height": 3.3},
+        {"name": "BOOT_BUTTON", "kind": "rect_boss", "cx": 6.8, "cy": 6.8, "length": 2.5, "width": 2.5, "height": 2.0},
+        {"name": "RESET_BUTTON", "kind": "rect_boss", "cx": 6.8, "cy": -6.8, "length": 2.5, "width": 2.5, "height": 2.0},
+        {"name": "UFL_ANTENNA", "kind": "circle_boss", "cx": 8.5, "cy": 0.0, "diameter": 2.5, "height": 2.4}
+      ],
+      "appearance": "#30343B",
+      "assumptions": [
+        "21×17.8 mm来自Seeed官方规格与官方DXF资源入口。",
+        "公开规格未在项目记录中确认总厚，本版PCB及器件高度为布局假设。",
+        "模型不包含外置天线片和同轴线。"
+      ]
+    },
+    "E04": {
+      "name": "Vision AI V2 + XIAO ESP32-C3 Stacked Assembly",
+      "file_stem": "E04_Vision_AI_V2_XIAO_Stack",
+      "assembly_components": [
+        {"part": "E01", "translation": [0.0, 0.0, 0.0]},
+        {"part": "E03", "translation": [8.5, 0.0, 8.5]}
+      ],
+      "assumptions": [
+        "XIAO沿E01长度方向偏置8.5 mm放在板端双排插座区域。",
+        "XIAO底面Z=8.5 mm为叠装高度假设；总厚必须在实物叠装后复测。",
+        "45×25×18 mm仅是眼镜外壳初步预留包络，不作为该装配体几何尺寸。"
+      ]
+    },
+    "E05": {
+      "name": "SYN6288 Speech Synthesis Module",
+      "file_stem": "E05_SYN6288_Voice_Module",
+      "confirmed_envelope": [22.0, 20.0, null],
+      "pcb": {"length": 22.0, "width": 20.0, "thickness": 1.6},
+      "features": [
+        {"name": "SYN6288_IC", "kind": "rect_boss", "cx": 2.0, "cy": 0.0, "length": 12.0, "width": 7.5, "height": 2.8},
+        {"name": "AUDIO_JACK_3P5", "kind": "rect_boss", "cx": -5.0, "cy": 3.5, "length": 10.0, "width": 12.0, "height": 7.0},
+        {"name": "CRYSTAL", "kind": "rect_boss", "cx": 3.0, "cy": -6.5, "length": 10.0, "width": 4.0, "height": 3.5},
+        {"name": "HEADER_ENVELOPE", "kind": "rect_boss", "cx": 0.0, "cy": -8.5, "length": 18.0, "width": 2.5, "height": 8.0}
+      ],
+      "appearance": "#2874A6",
+      "assumptions": [
+        "20×22 mm平面尺寸按用户确认值建模。",
+        "PCB厚度、器件高度及排针包络为结构布局假设。",
+        "3.5 mm插头插入后的外部空间、排针实际向下长度和模块总厚待实测。"
+      ]
+    },
+    "E06": {
+      "name": "13 mm Round Micro Speaker",
+      "file_stem": "E06_13mm_Speaker",
+      "confirmed_envelope": [13.0, 13.0, null],
+      "model_envelope": [13.0, 13.0, 4.0],
+      "features": [
+        {"name": "OUTER_FRAME", "kind": "circle_boss", "cx": 0.0, "cy": 0.0, "diameter": 13.0, "height": 1.0},
+        {"name": "DIAPHRAGM_REFERENCE", "kind": "circle_boss", "cx": 0.0, "cy": 0.0, "diameter": 11.0, "height": 1.4},
+        {"name": "BACK_MAGNET", "kind": "circle_boss", "cx": 0.0, "cy": 0.0, "diameter": 8.5, "height": 4.0},
+        {"name": "TERMINAL_PAD_A", "kind": "rect_boss", "cx": -2.0, "cy": -4.8, "length": 2.4, "width": 1.0, "height": 1.2},
+        {"name": "TERMINAL_PAD_B", "kind": "rect_boss", "cx": 2.0, "cy": -4.8, "length": 2.4, "width": 1.0, "height": 1.2}
+      ],
+      "appearance": "#555B63",
+      "assumptions": [
+        "外径Ø13 mm按用户已确认值建模。",
+        "总厚4.0 mm、背部磁体Ø8.5 mm、振膜参考面Ø11 mm及焊盘位置均为结构布局假设，不是实测或供应商加工尺寸。",
+        "阻抗、额定功率、导线出口方向和固定方式待实物型号确认后回写。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "component": "E05",
+  "name": "SYN6288 Speech Synthesis Module Refined",
+  "revision": "refined-v02",
+  "model_class": "layout_reference",
+  "confirmed_envelope_mm": [
+    22.0,
+    20.0,
+    null
+  ],
+  "modeled_envelope_mm": null,
+  "solidworks_measurements": {
+    "units": "mm",
+    "measurement_source": "SolidWorks API GetPartBox(True) + B-Rep cylindrical faces",
+    "envelope_mm": {
+      "length": 22.0,
+      "width": 20.0,
+      "height": 8.0,
+      "axis_order": "model_xyz"
+    },
+    "holes": [],
+    "compound_holes": [],
+    "slot_arc_candidates": [],
+    "cylindrical_faces": [
+      {
+        "diameter_mm": 4.5,
+        "origin_mm": [
+          -5.0,
+          3.5,
+          7.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 7.068583,
+        "axial_length_mm": 0.5,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 23
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          -7.5,
+          -8.5,
+          8.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 3.769911,
+        "axial_length_mm": 1.0,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 31
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          -4.5,
+          -8.5,
+          8.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 3.769911,
+        "axial_length_mm": 1.0,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 33
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          -1.5,
+          -8.5,
+          8.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 3.769911,
+        "axial_length_mm": 1.0,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 35
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          1.5,
+          -8.5,
+          8.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 3.769911,
+        "axial_length_mm": 1.0,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 37
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          4.5,
+          -8.5,
+          8.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 3.769911,
+        "axial_length_mm": 1.0,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 39
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          7.5,
+          -8.5,
+          8.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 3.769911,
+        "axial_length_mm": 1.0,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 41
+      },
+      {
+        "diameter_mm": 2.4,
+        "origin_mm": [
+          -8.0,
+          -4.0,
+          3.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 10.555751,
+        "axial_length_mm": 1.4,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 43
+      }
+    ],
+    "errors": [],
+    "hole_count": 0,
+    "hole_groups": []
+  },
+  "feature_count_requested": 15,
+  "feature_appearance_audit": [
+    {
+      "feature": "PCB",
+      "color": "#1F6A9A",
+      "ok": false,
+      "expected_rgb": [
+        0.12156862745098039,
+        0.41568627450980394,
+        0.6039215686274509
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "SYN6288_IC",
+      "color": "#20252A",
+      "ok": false,
+      "expected_rgb": [
+        0.12549019607843137,
+        0.1450980392156863,
+        0.16470588235294117
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "SYN6288_MARK",
+      "color": "#A7AFB7",
+      "ok": false,
+      "expected_rgb": [
+        0.6549019607843137,
+        0.6862745098039216,
+        0.7176470588235294
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "AUDIO_JACK_BODY",
+      "color": "#1D2227",
+      "ok": false,
+      "expected_rgb": [
+        0.11372549019607843,
+        0.13333333333333333,
+        0.15294117647058825
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "AUDIO_JACK_RING",
+      "color": "#555D65",
+      "ok": false,
+      "expected_rgb": [
+        0.3333333333333333,
+        0.36470588235294116,
+        0.396078431372549
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CRYSTAL",
+      "color": "#BFC7CE",
+      "ok": false,
+      "expected_rgb": [
+        0.7490196078431373,
+        0.7803921568627451,
+        0.807843137254902
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "HEADER_ENVELOPE",
+      "color": "#252A30",
+      "ok": false,
+      "expected_rgb": [
+        0.1450980392156863,
+        0.16470588235294117,
+        0.18823529411764706
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "HEADER_PIN_1",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "HEADER_PIN_2",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "HEADER_PIN_3",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "HEADER_PIN_4",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "HEADER_PIN_5",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "HEADER_PIN_6",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CAPACITOR",
+      "color": "#B9A24B",
+      "ok": false,
+      "expected_rgb": [
+        0.7254901960784313,
+        0.6352941176470588,
+        0.29411764705882354
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "REGULATOR",
+      "color": "#24292F",
+      "ok": false,
+      "expected_rgb": [
+        0.1411764705882353,
+        0.1607843137254902,
+        0.1843137254901961
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    }
+  ],
+  "document_appearance_verification": {
+    "ok": true,
+    "expected_rgb": [
+      0.12156862745098039,
+      0.41568627450980394,
+      0.6039215686274509
+    ],
+    "actual_rgb": [
+      0.12156862745098039,
+      0.4156862745098039,
+      0.6039215686274509
+    ],
+    "max_error": 5.551115123125783e-17
+  },
+  "assumptions": [
+    "22×20 mm平面尺寸保持为用户确认值。",
+    "3.5 mm音频座仅作识别性简化，实际插头方向和插入空间待实测。",
+    "排针、晶振和小器件位置不作为电气生产资料。"
+  ],
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E05_SYN6288_Voice_Module_refined_v02.SLDPRT",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\refined-v02\\E05_SYN6288_Voice_Module_refined_v02.step"
+  }
+}

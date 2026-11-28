@@ -1,0 +1,32 @@
+# ---- added by publish script: junk / build outputs ----
+__pycache__/
+*.pyc
+.vs/
+node_modules/
+build/
+cmake-build-*/
+_ProjectScratch/
+*.backup/
+~$*
+*.tmp
+*.temp
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+logs/
+.env
+.env.*
+# ---- added by publish script: oversized / excluded items ----
+*.mp4
+*.mov
+*.avi
+*.mkv
+/mechanical/reference-models/AIGlasses_for_navigation/3dmodel_original.obj
+/mechanical/reference-models/solidworks-compatible-mature-frames/OpenSourceSmartGlasses.zip
+/mechanical/smart-glasses-integration/review/**/*.bmp
+/mechanical/electronics-cad/review/**/*.bmp
+/mechanical/reference-models/aesthetic-editable-frames/PrintableGlasses-parametric/
+/source/结项交接材料/智能眼镜视觉辅助系统交接材料/1、电子代码/智能眼镜视觉辅助系统/
+.pytest_cache/
+managed_components/

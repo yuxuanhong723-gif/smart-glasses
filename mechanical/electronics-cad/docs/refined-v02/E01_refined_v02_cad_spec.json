@@ -1,0 +1,720 @@
+{
+  "component": "E01",
+  "name": "Grove Vision AI Module V2 Refined",
+  "revision": "refined-v02",
+  "model_class": "layout_reference",
+  "confirmed_envelope_mm": [
+    40.0,
+    20.0,
+    10.0
+  ],
+  "modeled_envelope_mm": null,
+  "solidworks_measurements": {
+    "units": "mm",
+    "measurement_source": "SolidWorks API GetPartBox(True) + B-Rep cylindrical faces",
+    "envelope_mm": {
+      "length": 40.0,
+      "width": 20.0,
+      "height": 10.0,
+      "axis_order": "model_xyz"
+    },
+    "holes": [],
+    "compound_holes": [],
+    "slot_arc_candidates": [],
+    "cylindrical_faces": [
+      {
+        "diameter_mm": 2.2,
+        "origin_mm": [
+          -12.0,
+          -5.5,
+          2.2
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 4.146902,
+        "axial_length_mm": 0.6,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 49
+      },
+      {
+        "diameter_mm": 1.4,
+        "origin_mm": [
+          -15.0,
+          6.3,
+          2.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 1.325184,
+        "axial_length_mm": 0.301299,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 0,
+        "face_index": 51
+      },
+      {
+        "diameter_mm": 1.4,
+        "origin_mm": [
+          -17.0,
+          6.3,
+          2.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 1.759292,
+        "axial_length_mm": 0.4,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 53
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          0.0,
+          7.5,
+          10.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 5.654867,
+        "axial_length_mm": 1.5,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 55
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          3.0,
+          7.5,
+          10.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 5.654867,
+        "axial_length_mm": 1.5,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 57
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          6.0,
+          7.5,
+          10.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 5.654867,
+        "axial_length_mm": 1.5,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 59
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          9.0,
+          7.5,
+          10.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 5.654867,
+        "axial_length_mm": 1.5,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 61
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          12.0,
+          7.5,
+          10.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 5.654867,
+        "axial_length_mm": 1.5,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 63
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          15.0,
+          7.5,
+          10.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 5.654867,
+        "axial_length_mm": 1.5,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 65
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          18.0,
+          7.5,
+          10.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 5.654867,
+        "axial_length_mm": 1.5,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 67
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          0.0,
+          -7.5,
+          10.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 5.654867,
+        "axial_length_mm": 1.5,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 69
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          3.0,
+          -7.5,
+          10.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 5.654867,
+        "axial_length_mm": 1.5,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 71
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          6.0,
+          -7.5,
+          10.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 5.654867,
+        "axial_length_mm": 1.5,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 73
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          9.0,
+          -7.5,
+          10.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 5.654867,
+        "axial_length_mm": 1.5,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 75
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          12.0,
+          -7.5,
+          10.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 5.654867,
+        "axial_length_mm": 1.5,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 77
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          15.0,
+          -7.5,
+          10.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 5.654867,
+        "axial_length_mm": 1.5,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 79
+      },
+      {
+        "diameter_mm": 1.2,
+        "origin_mm": [
+          18.0,
+          -7.5,
+          10.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 5.654867,
+        "axial_length_mm": 1.5,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 81
+      }
+    ],
+    "errors": [],
+    "hole_count": 0,
+    "hole_groups": []
+  },
+  "feature_count_requested": 27,
+  "feature_appearance_audit": [
+    {
+      "feature": "PCB",
+      "color": "#205C3B",
+      "ok": false,
+      "expected_rgb": [
+        0.12549019607843137,
+        0.3607843137254902,
+        0.23137254901960785
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "AI_PROCESSOR",
+      "color": "#22272D",
+      "ok": false,
+      "expected_rgb": [
+        0.13333333333333333,
+        0.15294117647058825,
+        0.17647058823529413
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "AI_PROCESSOR_MARK",
+      "color": "#AEB7C0",
+      "ok": false,
+      "expected_rgb": [
+        0.6823529411764706,
+        0.7176470588235294,
+        0.7529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "XIAO_SOCKET_A",
+      "color": "#252A30",
+      "ok": false,
+      "expected_rgb": [
+        0.1450980392156863,
+        0.16470588235294117,
+        0.18823529411764706
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "XIAO_SOCKET_B",
+      "color": "#252A30",
+      "ok": false,
+      "expected_rgb": [
+        0.1450980392156863,
+        0.16470588235294117,
+        0.18823529411764706
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "USB_C",
+      "color": "#B7C0C8",
+      "ok": false,
+      "expected_rgb": [
+        0.7176470588235294,
+        0.7529411764705882,
+        0.7843137254901961
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CSI_CONNECTOR",
+      "color": "#D9C9A5",
+      "ok": false,
+      "expected_rgb": [
+        0.8509803921568627,
+        0.788235294117647,
+        0.6470588235294118
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "GROVE_CONNECTOR",
+      "color": "#F2F3F4",
+      "ok": false,
+      "expected_rgb": [
+        0.9490196078431372,
+        0.9529411764705882,
+        0.9568627450980393
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "MICRO_SD_SLOT",
+      "color": "#AEB7C0",
+      "ok": false,
+      "expected_rgb": [
+        0.6823529411764706,
+        0.7176470588235294,
+        0.7529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "MICRO_SD_DECK",
+      "color": "#747C84",
+      "ok": false,
+      "expected_rgb": [
+        0.4549019607843137,
+        0.48627450980392156,
+        0.5176470588235295
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "PDM_MIC",
+      "color": "#20252A",
+      "ok": false,
+      "expected_rgb": [
+        0.12549019607843137,
+        0.1450980392156863,
+        0.16470588235294117
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "STATUS_LED_A",
+      "color": "#48D597",
+      "ok": false,
+      "expected_rgb": [
+        0.2823529411764706,
+        0.8352941176470589,
+        0.592156862745098
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "STATUS_LED_B",
+      "color": "#4A90E2",
+      "ok": false,
+      "expected_rgb": [
+        0.2901960784313726,
+        0.5647058823529412,
+        0.8862745098039215
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "XIAO_PIN_A1",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "XIAO_PIN_A2",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "XIAO_PIN_A3",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "XIAO_PIN_A4",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "XIAO_PIN_A5",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "XIAO_PIN_A6",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "XIAO_PIN_A7",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "XIAO_PIN_B1",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "XIAO_PIN_B2",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "XIAO_PIN_B3",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "XIAO_PIN_B4",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "XIAO_PIN_B5",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "XIAO_PIN_B6",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "XIAO_PIN_B7",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    }
+  ],
+  "document_appearance_verification": {
+    "ok": true,
+    "expected_rgb": [
+      0.12549019607843137,
+      0.3607843137254902,
+      0.23137254901960785
+    ],
+    "actual_rgb": [
+      0.12549019607843137,
+      0.3607843137254902,
+      0.23137254901960785
+    ],
+    "max_error": 0.0
+  },
+  "assumptions": [
+    "40×20×10 mm保持为已确认最大包络。",
+    "新增针脚、LED、麦克风和芯片标记仅用于结构识别与视觉复核。",
+    "安装孔孔径和孔距未确认，本版仍不建立安装孔。"
+  ],
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E01_Grove_Vision_AI_V2_refined_v02.SLDPRT",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\refined-v02\\E01_Grove_Vision_AI_V2_refined_v02.step"
+  }
+}

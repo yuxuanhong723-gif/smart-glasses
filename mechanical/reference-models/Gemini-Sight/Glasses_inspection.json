@@ -1,0 +1,42 @@
+{
+  "source": "D:\\codex\\projects\\智能眼镜\\mechanical\\reference-models\\Gemini-Sight\\Glasses.stl",
+  "source_size_bytes": 97084,
+  "geometry_count": 1,
+  "total_vertices": 942,
+  "total_faces": 1940,
+  "bounds_min": [
+    -81.8493,
+    -194.7999,
+    -1.1
+  ],
+  "bounds_max": [
+    81.1,
+    144.3689,
+    15.0
+  ],
+  "overall_extents_obj_units": [
+    162.9493,
+    339.1689,
+    16.1
+  ],
+  "watertight_geometry_count": 0,
+  "non_watertight_geometry_count": 1,
+  "geometries": [
+    {
+      "name": "Glasses.stl",
+      "vertices": 942,
+      "faces": 1940,
+      "extents": [
+        162.9493,
+        339.1689,
+        16.1
+      ],
+      "watertight": false,
+      "winding_consistent": true,
+      "boundary_edges": 0,
+      "non_manifold_edges": 8,
+      "euler_number": -20,
+      "volume_if_watertight": null
+    }
+  ]
+}

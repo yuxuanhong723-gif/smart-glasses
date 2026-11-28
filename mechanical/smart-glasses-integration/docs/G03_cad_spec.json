@@ -1,0 +1,68 @@
+{
+  "component": "G03",
+  "name": "Right Voice Pod",
+  "revision": "smart-v01",
+  "model_class": "removable_open_installation_tray",
+  "parameters": {
+    "name": "Right Voice Pod",
+    "stem": "G03_Right_Voice_Pod_v01",
+    "shape": "rect",
+    "outer": [
+      28.0,
+      26.0,
+      12.0
+    ],
+    "cavity": [
+      24.0,
+      22.0,
+      10.0
+    ],
+    "openings": [
+      {
+        "name": "AUDIO_ACCESS",
+        "kind": "circle",
+        "cx": -5.0,
+        "cy": 3.5,
+        "diameter": 6.0,
+        "depth": 12.0
+      }
+    ],
+    "color": "#343B43"
+  },
+  "solidworks_measurements": {
+    "units": "mm",
+    "measurement_source": "SolidWorks API GetPartBox(True) + B-Rep cylindrical faces",
+    "envelope_mm": {
+      "length": 28.0,
+      "width": 26.0,
+      "height": 12.0,
+      "axis_order": "model_xyz"
+    },
+    "holes": [],
+    "compound_holes": [],
+    "slot_arc_candidates": [],
+    "cylindrical_faces": [],
+    "errors": [],
+    "hole_count": 0,
+    "hole_groups": []
+  },
+  "appearance_verification": {
+    "ok": true,
+    "expected_rgb": [
+      0.20392156862745098,
+      0.23137254901960785,
+      0.2627450980392157
+    ],
+    "actual_rgb": [
+      0.20392156862745098,
+      0.23137254901960785,
+      0.2627450980392157
+    ],
+    "max_error": 0.0
+  },
+  "cover_status": "not_modeled_pending_real_connector_and_fastener_measurement",
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G03_Right_Voice_Pod_v01.SLDPRT",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v01\\G03_Right_Voice_Pod_v01.step"
+  }
+}

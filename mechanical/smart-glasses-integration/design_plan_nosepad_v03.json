@@ -1,0 +1,173 @@
+{
+  "plan_version": 3,
+  "source_brief": "在现有 G15 镜框基础上，将镜框与两个鼻托拆分为三个可分别打印的零件；镜框采用 PETG，鼻托采用 TPU；镜框保留可靠的鼻托连接结构。",
+  "part_family": "assembly",
+  "parameters": {
+    "units": "mm",
+    "source_frame": "native/smart-v02/G15_Frame_Camera_Integrated_v02.SLDPRT",
+    "frame_material": "PETG",
+    "nosepad_material": "TPU 95A",
+    "printing_process": "FDM",
+    "nozzle_diameter": 0.4,
+    "layer_height": 0.2,
+    "original_nosepad_envelopes": {
+      "front_view_left": [6.389, 13.059, 6.427],
+      "front_view_right": [6.367, 13.051, 6.555]
+    },
+    "connector": {
+      "type": "rectangular anti-rotation blade in TPU blind slot",
+      "petg_blade_width": 2.6,
+      "tpu_slot_width": 2.35,
+      "nominal_width_interference": 0.25,
+      "blade_end_z": -23.3,
+      "slot_depth": 4.2,
+      "minimum_tpu_back_wall": 1.0,
+      "root_fillet_for_next_iteration": 1.0
+    }
+  },
+  "features": [
+    {
+      "name": "G17_PETG_frame_without_nosepads",
+      "type": "derived_multibody_part",
+      "params": {
+        "remove_body_names": ["Fillet40", "Cut-Extrude28"],
+        "preserve_camera_enclosure": true,
+        "preserve_other_frame_geometry": true
+      },
+      "required": true,
+      "fallback": "若删除实体特征失败，保留镜框副本并对两个鼻托实体执行隐藏与单独STL导出，禁止覆盖源文件。"
+    },
+    {
+      "name": "G17_integrated_connector_blades",
+      "type": "boss_extrude_from_existing_bridge_face",
+      "params": {
+        "blade_width": 2.6,
+        "direction": "toward wearer",
+        "connection_count": 2
+      },
+      "required": true,
+      "fallback": "若合并失败，在同一零件内保留相互重叠的打印实体，切片时合并重叠体。"
+    },
+    {
+      "name": "G18_front_view_left_TPU_nosepad",
+      "type": "parametric_elliptical_TPU_pad_with_blind_slot",
+      "params": {
+        "source_body_envelope_reference": "Cut-Extrude28",
+        "pad_envelope": [7.0, 14.0, 5.2],
+        "slot_width": 2.35,
+        "slot_depth": 4.2
+      },
+      "required": true,
+      "fallback": "若盲槽切除失败，先交付保留原曲面的独立TPU鼻托，并输出需人工开槽的定位参数。"
+    },
+    {
+      "name": "G19_front_view_right_TPU_nosepad",
+      "type": "parametric_elliptical_TPU_pad_with_blind_slot",
+      "params": {
+        "source_body_envelope_reference": "Fillet40",
+        "pad_envelope": [7.0, 14.0, 5.2],
+        "slot_width": 2.35,
+        "slot_depth": 4.2
+      },
+      "required": true,
+      "fallback": "若盲槽切除失败，先交付保留原曲面的独立TPU鼻托，并输出需人工开槽的定位参数。"
+    },
+    {
+      "name": "A03_frame_nosepad_subassembly",
+      "type": "fixed_layout_assembly",
+      "params": {
+        "components": ["G17", "G18", "G19"],
+        "coordinate_strategy": "retain source coordinates and insert at identity transform"
+      },
+      "required": true,
+      "fallback": "若自动配合失败，使用固定坐标定位装配，不建立不可靠的自动Mate。"
+    }
+  ],
+  "operation_sequence": [
+    "preflight",
+    "inspect_source_multibody_frame",
+    "identify_original_nosepad_bodies",
+    "copy_source_frame_to_G17",
+    "copy_nosepad_bodies_to_G18_G19",
+    "cut_TPU_blind_anti_rotation_slots",
+    "delete_nosepad_bodies_from_G17",
+    "boss_PETG_connector_blades_from_existing_bridge_face",
+    "save_SLDPRT",
+    "export_STEP_and_STL",
+    "create_A03_fixed_layout_subassembly",
+    "generate_multiview_review",
+    "manual_visual_and_printability_review"
+  ],
+  "assumptions": [
+    "TPU 首轮材料按 95A 硬度考虑。",
+    "PETG 与 TPU 由 0.4 mm 喷嘴、0.2 mm 层高打印。",
+    "原镜框中两个鼻托已经是独立实体，可保留其原始曲面外形。",
+    "连接舌与盲槽采用 0.25 mm 名义宽度过盈；实际应通过0.10、0.20、0.30 mm过盈试条校准。",
+    "本版采用可拆卸压入式结构，不使用胶水作为唯一固定方式。",
+    "零件命名中的左右以镜框正视图为准，避免与佩戴者左右方向混淆。"
+  ],
+  "risk_register": [
+    {
+      "risk": "TPU孔槽打印后可能缩小，导致装配力过大。",
+      "mitigation": "首打前制作三档过盈试条；必要时把槽宽从2.35 mm调整到2.45或2.55 mm。"
+    },
+    {
+      "risk": "PETG连接舌根部在反复拆装时疲劳断裂。",
+      "mitigation": "连接舌从原鼻梁实体连续拉伸，保持2.6 mm宽；实物验证后增加R1.0以上根部圆角。"
+    },
+    {
+      "risk": "原镜框为多实体零件，新增连接舌可能无法自动布尔合并。",
+      "mitigation": "允许同一SLDPRT内保留重叠实体；STL切片前启用合并重叠体并检查非流形错误。"
+    },
+    {
+      "risk": "左右定义容易因正视图与佩戴视角相反而混淆。",
+      "mitigation": "文件名明确使用FrontView_Left和FrontView_Right，并在装配预览中复核。"
+    }
+  ],
+  "review_plan": {
+    "expected_outputs": [
+      "G17 SLDPRT/STEP/STL",
+      "G18 SLDPRT/STEP/STL",
+      "G19 SLDPRT/STEP/STL",
+      "A03 SLDASM/STEP",
+      "parameters JSON",
+      "review report JSON",
+      "isometric/front/top/right previews"
+    ],
+    "views": ["isometric", "front", "top", "right"],
+    "checks": [
+      "expected_outputs_exist",
+      "previews_created",
+      "previews_not_blank",
+      "source_G15_unchanged",
+      "G17_has_no_TPU_nosepad_bodies",
+      "G17_has_two_connector_blades",
+      "G18_and_G19_each_have_one_solid_body",
+      "blind_slots_leave_back_wall",
+      "A03_components_share_source_coordinates",
+      "manual_print_orientation_review"
+    ]
+  },
+  "solidworks_mapping": [
+    {
+      "operation": "copy original nosepad body",
+      "preferred_api": "IBody2.Copy2 + IPartDoc.CreateFeatureFromBody3",
+      "notes": "保留原鼻托曲面并创建独立可编辑零件。"
+    },
+    {
+      "operation": "remove nosepad bodies from frame",
+      "preferred_api": "IBody2.Select2 + IFeatureManager.InsertDeleteBody2(false)",
+      "notes": "只在G17副本中删除，G15源文件保持不变。"
+    },
+    {
+      "operation": "connector and slot features",
+      "preferred_api": "face sketch + FeatureExtrusion3 / front-plane sketch + FeatureCut4",
+      "notes": "优先使用技能中已验证的草图和拉伸封装。"
+    },
+    {
+      "operation": "review",
+      "preferred_api": "sw_review.run_review",
+      "notes": "每个零件和装配体生成多视图与JSON审查报告。"
+    }
+  ]
+}

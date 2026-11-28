@@ -1,0 +1,50 @@
+{
+  "component": "E05",
+  "name": "SYN6288 Speech Synthesis Module",
+  "model_class": "layout_reference",
+  "confirmed_envelope_mm": [
+    22.0,
+    20.0,
+    null
+  ],
+  "solidworks_measurements": {
+    "units": "mm",
+    "measurement_source": "SolidWorks API GetPartBox(True) + B-Rep cylindrical faces",
+    "envelope_mm": {
+      "length": 22.0,
+      "width": 20.0,
+      "height": 8.0,
+      "axis_order": "model_xyz"
+    },
+    "holes": [],
+    "compound_holes": [],
+    "slot_arc_candidates": [],
+    "cylindrical_faces": [],
+    "errors": [],
+    "hole_count": 0,
+    "hole_groups": []
+  },
+  "assumptions": [
+    "20×22 mm平面尺寸按用户确认值建模。",
+    "PCB厚度、器件高度及排针包络为结构布局假设。",
+    "3.5 mm插头插入后的外部空间、排针实际向下长度和模块总厚待实测。"
+  ],
+  "appearance_verification": {
+    "ok": true,
+    "expected_rgb": [
+      0.1568627450980392,
+      0.4549019607843137,
+      0.6509803921568628
+    ],
+    "actual_rgb": [
+      0.1568627450980392,
+      0.4549019607843137,
+      0.6509803921568628
+    ],
+    "max_error": 0.0
+  },
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\E05_SYN6288_Voice_Module.SLDPRT",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\E05_SYN6288_Voice_Module.step"
+  }
+}

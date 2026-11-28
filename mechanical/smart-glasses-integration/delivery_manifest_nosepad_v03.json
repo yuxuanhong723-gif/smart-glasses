@@ -1,0 +1,188 @@
+{
+  "status": "generated",
+  "revision": "nosepad-v03",
+  "source_preserved": true,
+  "design_plan": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\design_plan_nosepad_v03.json",
+  "materials": {
+    "G17": "PETG",
+    "G18": "TPU 95A",
+    "G19": "TPU 95A"
+  },
+  "results": [
+    {
+      "code": "G17",
+      "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03\\G17_Frame_PETG_Nosepad_Mounts_v03.SLDPRT",
+      "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\nosepad-v03\\G17_Frame_PETG_Nosepad_Mounts_v03.step",
+      "stl": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\stl\\nosepad-v03\\G17_Frame_PETG_Nosepad_Mounts_v03.stl",
+      "evidence": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\nosepad-v03\\G17_cad_spec.json",
+      "review_report": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\nosepad-v03\\G17\\G17_Frame_PETG_Nosepad_Mounts_v03_review_report.json",
+      "review_status": "pass",
+      "review_score": 100
+    },
+    {
+      "code": "G18",
+      "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03\\G18_Nosepad_FrontView_Left_TPU_v03.SLDPRT",
+      "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\nosepad-v03\\G18_Nosepad_FrontView_Left_TPU_v03.step",
+      "stl": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\stl\\nosepad-v03\\G18_Nosepad_FrontView_Left_TPU_v03.stl",
+      "evidence": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\nosepad-v03\\G18_cad_spec.json",
+      "review_report": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\nosepad-v03\\G18\\G18_Nosepad_FrontView_Left_TPU_v03_review_report.json",
+      "review_status": "pass",
+      "review_score": 100
+    },
+    {
+      "code": "G19",
+      "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03\\G19_Nosepad_FrontView_Right_TPU_v03.SLDPRT",
+      "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\nosepad-v03\\G19_Nosepad_FrontView_Right_TPU_v03.step",
+      "stl": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\stl\\nosepad-v03\\G19_Nosepad_FrontView_Right_TPU_v03.stl",
+      "evidence": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\nosepad-v03\\G19_cad_spec.json",
+      "review_report": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\nosepad-v03\\G19\\G19_Nosepad_FrontView_Right_TPU_v03_review_report.json",
+      "review_status": "pass",
+      "review_score": 100
+    },
+    {
+      "code": "A03",
+      "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03\\A03_Frame_Nosepads_v03.SLDASM",
+      "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\nosepad-v03\\A03_Frame_Nosepads_v03.step",
+      "evidence": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\nosepad-v03\\A03_cad_spec.json",
+      "review_report": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\nosepad-v03\\A03\\A03_Frame_Nosepads_v03_review_report.json",
+      "review_status": "pass",
+      "review_score": 100,
+      "component_count": 3
+    }
+  ],
+  "artifacts": [
+    {
+      "component": "G17",
+      "kind": "native",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03\\G17_Frame_PETG_Nosepad_Mounts_v03.SLDPRT",
+      "size_bytes": 1887250,
+      "sha256": "2d263b5c1d2a68745d109e5a96d2a50704a7baf09fd015b4adbb0567ad652388"
+    },
+    {
+      "component": "G17",
+      "kind": "step",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\nosepad-v03\\G17_Frame_PETG_Nosepad_Mounts_v03.step",
+      "size_bytes": 2358847,
+      "sha256": "796178823dcfa3fb3018fb0a4dfbcbc127c15a6a3f6f1434a41a280e884e85fe"
+    },
+    {
+      "component": "G17",
+      "kind": "stl",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\stl\\nosepad-v03\\G17_Frame_PETG_Nosepad_Mounts_v03.stl",
+      "size_bytes": 1113784,
+      "sha256": "3111e6418b4167e7b9ae90e3f357e5d850774dfb64f2cf3d70095d3a9054e555"
+    },
+    {
+      "component": "G17",
+      "kind": "evidence",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\nosepad-v03\\G17_cad_spec.json",
+      "size_bytes": 3238,
+      "sha256": "1a7588ed1e770c5639893106cbc24946f30ff494199ded5809e0daab932fc26a"
+    },
+    {
+      "component": "G17",
+      "kind": "review_report",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\nosepad-v03\\G17\\G17_Frame_PETG_Nosepad_Mounts_v03_review_report.json",
+      "size_bytes": 46056,
+      "sha256": "2b523b614431fe4e66b86897e27c3657300315c360339e9c198c019e46f23c14"
+    },
+    {
+      "component": "G18",
+      "kind": "native",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03\\G18_Nosepad_FrontView_Left_TPU_v03.SLDPRT",
+      "size_bytes": 84495,
+      "sha256": "670ade7ae1c02567baa4f28a2282fdfdd9fcc9ac3a7b936a9f645a155324effb"
+    },
+    {
+      "component": "G18",
+      "kind": "step",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\nosepad-v03\\G18_Nosepad_FrontView_Left_TPU_v03.step",
+      "size_bytes": 25642,
+      "sha256": "c4a434ac30a71ba0bb32258c678837520ce454e684d82ab434261d4bf5882df5"
+    },
+    {
+      "component": "G18",
+      "kind": "stl",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\stl\\nosepad-v03\\G18_Nosepad_FrontView_Left_TPU_v03.stl",
+      "size_bytes": 14084,
+      "sha256": "bbb990cb01a5419b16991f78eec899d00abc8f90351d74ddcd9b2599564b825c"
+    },
+    {
+      "component": "G18",
+      "kind": "evidence",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\nosepad-v03\\G18_cad_spec.json",
+      "size_bytes": 2293,
+      "sha256": "98daa6ebe82eff843e7f99c35cd4657b68a0d5993d4b1b8da2c0eef4c9446054"
+    },
+    {
+      "component": "G18",
+      "kind": "review_report",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\nosepad-v03\\G18\\G18_Nosepad_FrontView_Left_TPU_v03_review_report.json",
+      "size_bytes": 5955,
+      "sha256": "1fa9181c498e5e127f476844da2ffc67e855d1ad68767c2757316497591ffeab"
+    },
+    {
+      "component": "G19",
+      "kind": "native",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03\\G19_Nosepad_FrontView_Right_TPU_v03.SLDPRT",
+      "size_bytes": 88819,
+      "sha256": "2a6ba5c8008384f4aa1b8bb47630247f85016e422c0c9653d1dd0c8c4810546c"
+    },
+    {
+      "component": "G19",
+      "kind": "step",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\nosepad-v03\\G19_Nosepad_FrontView_Right_TPU_v03.step",
+      "size_bytes": 25644,
+      "sha256": "c1e5f29279d4926a5b613618bfc7989e0cdd0f47f71b07cbe5c61c2966047335"
+    },
+    {
+      "component": "G19",
+      "kind": "stl",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\stl\\nosepad-v03\\G19_Nosepad_FrontView_Right_TPU_v03.stl",
+      "size_bytes": 14084,
+      "sha256": "0c0ed517724784c785532ef153654df7e2f1afb7051e42f26eec3fa3650e40f3"
+    },
+    {
+      "component": "G19",
+      "kind": "evidence",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\nosepad-v03\\G19_cad_spec.json",
+      "size_bytes": 2310,
+      "sha256": "aee52c4f3d2544414de3cac8e369141aa53fbbf361b4356e5dcbeec657252f78"
+    },
+    {
+      "component": "G19",
+      "kind": "review_report",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\nosepad-v03\\G19\\G19_Nosepad_FrontView_Right_TPU_v03_review_report.json",
+      "size_bytes": 5965,
+      "sha256": "50d2bb46c9437f4629ffe6d756e90526209bb7183abc3cef2861cbd80ac8c2d2"
+    },
+    {
+      "component": "A03",
+      "kind": "native",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03\\A03_Frame_Nosepads_v03.SLDASM",
+      "size_bytes": 655373,
+      "sha256": "2bbcee6136a5cfcc2a4465132125e3e01be76ebe398d7d2537a8ee3732a286af"
+    },
+    {
+      "component": "A03",
+      "kind": "step",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\nosepad-v03\\A03_Frame_Nosepads_v03.step",
+      "size_bytes": 2425130,
+      "sha256": "726524e66e5abea0feb786be2f42b6bf2f9cec64f1738c519437c62c785f8ff5"
+    },
+    {
+      "component": "A03",
+      "kind": "evidence",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\nosepad-v03\\A03_cad_spec.json",
+      "size_bytes": 2211,
+      "sha256": "2efaeeb55b70f908051c6142d09fa084fbfdc364ec7832686bd5417f671b863e"
+    },
+    {
+      "component": "A03",
+      "kind": "review_report",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\nosepad-v03\\A03\\A03_Frame_Nosepads_v03_review_report.json",
+      "size_bytes": 5335,
+      "sha256": "41d3fd55a0424af6b855cac20faca2b39ac9bdc5dfbfef0095c70829c82905b9"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "component": "E04",
+  "name": "Vision AI V2 + XIAO ESP32-C3 Refined Stack",
+  "revision": "refined-v02",
+  "model_class": "layout_reference_assembly",
+  "inserted_components": [
+    {
+      "code": "E01",
+      "name": "E01_Grove_Vision_AI_V2_refined_v02-1",
+      "translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "code": "E03",
+      "name": "E03_XIAO_ESP32_C3_refined_v02-1",
+      "translation_mm": [
+        8.5,
+        0.0,
+        -10.0
+      ]
+    }
+  ],
+  "component_inventory": [
+    {
+      "name": "E03_XIAO_ESP32_C3_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E03_XIAO_ESP32_C3_refined_v02.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "E01_Grove_Vision_AI_V2_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E01_Grove_Vision_AI_V2_refined_v02.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    }
+  ],
+  "assumptions": [
+    "XIAO沿E01长度方向偏置8.5 mm。",
+    "XIAO基准面Z=-10.0 mm为叠装示意位置，需在实物插接后复测。",
+    "当前装配体用于占位和结构方向审查，不包含可运动Mate。"
+  ],
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E04_Vision_AI_V2_XIAO_Stack_refined_v02.SLDASM",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\refined-v02\\E04_Vision_AI_V2_XIAO_Stack_refined_v02.step"
+  }
+}

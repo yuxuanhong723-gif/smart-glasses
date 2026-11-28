@@ -1,0 +1,61 @@
+{
+  "component": "G14",
+  "name": "Right Arm Printable Cover",
+  "revision": "smart-v02",
+  "model_class": "removable_printed_cover",
+  "parameters": {
+    "outer_mm": [
+      51.5,
+      25.5,
+      2.0
+    ],
+    "nominal_xy_clearance_per_side_mm": 0.25,
+    "speaker_grille": {
+      "type": "three_open_slots",
+      "protective_bar_count": 2,
+      "bar_width_mm": 1.2
+    }
+  },
+  "manufacturing": {
+    "process": "FDM",
+    "minimum_feature_mm": 1.2,
+    "recommended_print_orientation": "outer cosmetic face on bed"
+  },
+  "part_box_mm": {
+    "min": [
+      -25.75,
+      -12.75,
+      0.0
+    ],
+    "max": [
+      25.75,
+      12.75,
+      2.0
+    ],
+    "size": [
+      51.5,
+      25.5,
+      2.0
+    ]
+  },
+  "solid_body_count": 1,
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G14_Right_Arm_Cover_v02.SLDPRT",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v02\\G14_Right_Arm_Cover_v02.step",
+    "stl": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\stl\\smart-v02\\G14_Right_Arm_Cover_v02.stl"
+  },
+  "appearance_verification": {
+    "ok": true,
+    "expected_rgb": [
+      0.20392156862745098,
+      0.22745098039215686,
+      0.25098039215686274
+    ],
+    "actual_rgb": [
+      0.20392156862745098,
+      0.22745098039215686,
+      0.25098039215686274
+    ],
+    "max_error": 0.0
+  }
+}

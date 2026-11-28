@@ -1,0 +1,48 @@
+{
+  "component": "E04",
+  "name": "Vision AI V2 + XIAO ESP32-C3 Stacked Assembly",
+  "model_class": "layout_reference_assembly",
+  "inserted_components": [
+    {
+      "code": "E01",
+      "name": "E01_Grove_Vision_AI_V2-1",
+      "translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "code": "E03",
+      "name": "E03_XIAO_ESP32_C3-1",
+      "translation_mm": [
+        8.5,
+        0.0,
+        8.5
+      ]
+    }
+  ],
+  "component_inventory": [
+    {
+      "name": "E01_Grove_Vision_AI_V2-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\E01_Grove_Vision_AI_V2.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "E03_XIAO_ESP32_C3-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\E03_XIAO_ESP32_C3.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    }
+  ],
+  "assumptions": [
+    "XIAO沿E01长度方向偏置8.5 mm放在板端双排插座区域。",
+    "XIAO底面Z=8.5 mm为叠装高度假设；总厚必须在实物叠装后复测。",
+    "45×25×18 mm仅是眼镜外壳初步预留包络，不作为该装配体几何尺寸。"
+  ],
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\E04_Vision_AI_V2_XIAO_Stack.SLDASM",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\E04_Vision_AI_V2_XIAO_Stack.step"
+  }
+}

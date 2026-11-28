@@ -1,0 +1,40 @@
+{
+  "project": "smart-glasses-integration",
+  "revision": "nosepad-v03-fitfix",
+  "issue": {
+    "description": "The PETG frame tongue and TPU nosepad slot did not share a matched footprint.",
+    "previous_tongue_width_mm": 2.6,
+    "previous_slot_width_mm": 2.35,
+    "previous_slot_centerline_length_mm": 4.0,
+    "failure_mode": "The slot was shorter and narrower than the tongue projection, producing unintended interference and incomplete engagement."
+  },
+  "corrected_interface": {
+    "tongue_width_mm": 2.6,
+    "slot_width_mm": 2.8,
+    "clearance_per_side_mm": 0.1,
+    "slot_centerline_length_mm": 7.7,
+    "slot_start_offset_from_pad_center_mm": -7.2,
+    "slot_end_offset_from_pad_center_mm": 0.5,
+    "tongue_depth_mm": 9.5,
+    "slot_depth_mm": 4.2,
+    "slot_type": "blind anti-rotation slot",
+    "centerline_rule": "The slot uses the exact same anchor-to-end unit vector as the PETG tongue."
+  },
+  "manufacturing": {
+    "frame_material": "PETG",
+    "nosepad_material": "TPU 95A",
+    "process": "FDM",
+    "fit_intent": "sliding assembly fit with elastic TPU retention",
+    "minimum_slot_wall_rule_mm": 1.0,
+    "print_note": "Keep supports out of the blind slot and remove elephant-foot from the entry edge before assembly."
+  },
+  "deliverables": [
+    "G17 corrected-revision frame part",
+    "G18 left TPU nosepad part",
+    "G19 right TPU nosepad part",
+    "A03 corrected three-part assembly",
+    "STEP/STL exports",
+    "review images and evidence JSON"
+  ],
+  "preservation": "The original nosepad-v03 files are retained and are not overwritten."
+}

@@ -1,0 +1,226 @@
+{
+  "plan_version": 1,
+  "source_brief": "以用户提供的镜框和镜腿模型为基础，结合E01-E06电子元器件包络，建立可拆卸电子舱、摄像头座、扬声器声腔和智能眼镜总装；保留源文件，不直接破坏原曲面和铰链结构。",
+  "part_family": "assembly",
+  "parameters": {
+    "units": "mm",
+    "source_parts": {
+      "frame": "D:/codex/projects/智能眼镜/mechanical/frame.SLDPRT",
+      "right_arm": "D:/codex/projects/智能眼镜/mechanical/Right Arm.SLDPRT",
+      "left_arm_reference": "D:/codex/projects/智能眼镜/mechanical/ar-glass-smart-glass SW/Part1.SLDPRT",
+      "reference_assembly": "D:/codex/projects/智能眼镜/mechanical/ar-glass-smart-glass SW/Final ARM ass.SLDASM"
+    },
+    "source_findings": [
+      "Right assm.SLDASM不是左镜腿零件，而是右镜腿与扬声器腔装配体。",
+      "根目录Right assm.SLDASM引用C:/Way to submission/Speaker chamber.SLDPRT，引用已失效。",
+      "同项目完整参考装配体中的Part1.SLDPRT是实际左镜腿，并提供了可靠装配位姿。"
+    ],
+    "electronics_allocation": {
+      "left_temple_main_compute": {
+        "component": "E04",
+        "contains": ["E01", "E03"],
+        "confirmed_base_envelope_mm": [40.0, 20.0, 10.0],
+        "stack_height_assumed": true
+      },
+      "right_temple_voice": {
+        "component": "E05",
+        "confirmed_planar_mm": [22.0, 20.0],
+        "modeled_height_mm": 8.0,
+        "height_assumed": true
+      },
+      "right_temple_speaker": {
+        "component": "E06",
+        "confirmed_diameter_mm": 13.0,
+        "modeled_height_mm": 4.0,
+        "height_assumed": true
+      },
+      "front_right_camera": {
+        "component": "E02",
+        "confirmed_envelope_mm": [25.0, 23.0, 9.0]
+      }
+    },
+    "manufacturing_defaults": {
+      "process": "FDM prototype",
+      "nominal_wall_mm": 2.0,
+      "side_clearance_per_side_mm": 1.0,
+      "back_wall_mm": 2.0,
+      "minimum_external_edge_radius_mm": 1.5,
+      "mounting_strategy": "removable open tray with back plate and perimeter wall; independent covers pending real connector and fastener measurements"
+    },
+    "housings": {
+      "G01_camera_housing": {
+        "outer_mm": [29.0, 27.0, 12.0],
+        "cavity_mm": [26.0, 24.0, 10.0],
+        "lens_aperture_diameter_mm": 10.5
+      },
+      "G02_left_main_pod": {
+        "outer_mm": [46.0, 26.0, 20.0],
+        "cavity_mm": [42.0, 22.0, 18.0]
+      },
+      "G03_right_voice_pod": {
+        "outer_mm": [28.0, 26.0, 12.0],
+        "cavity_mm": [24.0, 22.0, 10.0],
+        "audio_access_diameter_mm": 6.0
+      },
+      "G04_speaker_housing": {
+        "outer_diameter_mm": 16.0,
+        "depth_mm": 6.0,
+        "cavity_diameter_mm": 13.8,
+        "cavity_depth_mm": 4.5,
+        "acoustic_aperture_diameter_mm": 10.0
+      }
+    },
+    "assembly_placements_global_mm": {
+      "E04_left_main": {"translation": [-78.0, 10.0, 36.0], "rotation_x_deg": 180.0},
+      "G02_left_main_pod": {"translation": [-78.0, 10.0, 48.0], "rotation_x_deg": 180.0},
+      "E05_right_voice": {"translation": [-70.0, 10.0, -129.0], "rotation_x_deg": 0.0},
+      "G03_right_voice_pod": {"translation": [-70.0, 10.0, -130.0], "rotation_x_deg": 0.0},
+      "E06_right_speaker": {"translation": [-46.5, 12.0, -123.5], "rotation_x_deg": 0.0},
+      "G04_speaker_housing": {"translation": [-46.5, 12.0, -124.0], "rotation_x_deg": 0.0},
+      "E02_camera": {"translation": [-133.0, 10.0, -110.0], "rotation_y_deg": 90.0},
+      "G01_camera_housing": {"translation": [-131.0, 10.0, -110.0], "rotation_y_deg": 90.0}
+    }
+  },
+  "features": [
+    {
+      "name": "source_base_copies",
+      "type": "preserved_native_parts",
+      "params": {"parts": ["frame", "left_arm", "right_arm"]},
+      "required": true,
+      "fallback": "若源文件SaveAs失败，最终装配继续引用只读源文件，并在清单中保留路径"
+    },
+    {
+      "name": "G01_camera_housing",
+      "type": "removable_open_tray",
+      "params": {"outer_mm": [29.0, 27.0, 12.0], "lens_aperture_mm": 10.5},
+      "required": true,
+      "fallback": "保留相机包络和前向镜头开口，安装耳后续按实物补建"
+    },
+    {
+      "name": "G02_left_main_pod",
+      "type": "removable_open_tray",
+      "params": {"outer_mm": [46.0, 26.0, 20.0], "cavity_mm": [42.0, 22.0, 18.0]},
+      "required": true,
+      "fallback": "若抽壳失败，使用外壳实体和半透明占位区分，避免错误宣称存在可安装内腔"
+    },
+    {
+      "name": "G03_right_voice_pod",
+      "type": "removable_open_tray",
+      "params": {"outer_mm": [28.0, 26.0, 12.0], "audio_access_mm": 6.0},
+      "required": true,
+      "fallback": "保留E05包络及2 mm壁厚，音频孔方向待实物确认"
+    },
+    {
+      "name": "G04_speaker_housing",
+      "type": "open_acoustic_tray",
+      "params": {"outer_diameter_mm": 16.0, "depth_mm": 6.0, "aperture_mm": 10.0},
+      "required": true,
+      "fallback": "保留Ø16×6 mm声腔包络，声学泄漏和网罩结构后续实测优化"
+    },
+    {
+      "name": "smart_glasses_assembly",
+      "type": "assembly",
+      "params": {
+        "base_components": ["frame", "left_arm", "right_arm"],
+        "housing_components": ["G01", "G02", "G03", "G04"],
+        "electronic_components": ["E02", "E04", "E05", "E06"]
+      },
+      "required": true,
+      "fallback": "如果Mate自动化不稳定，使用参考装配体Transform2位姿和明确坐标生成固定布局装配体"
+    }
+  ],
+  "operation_sequence": [
+    "close_same_name_documents",
+    "copy_source_parts",
+    "new_part",
+    "base_enclosure",
+    "pockets",
+    "interface_openings",
+    "save_export_review",
+    "new_assembly",
+    "insert_reference_parts",
+    "apply_reference_transforms",
+    "insert_housings_and_electronics",
+    "apply_layout_transforms",
+    "interference_review",
+    "save_export_review"
+  ],
+  "assumptions": [
+    "采用同项目完整装配体中的Part1.SLDPRT作为左镜腿，因为用户根目录没有独立左镜腿零件。",
+    "第一版采用外置可拆卸电子舱，避免在未知最小壁厚的原曲面镜腿上直接挖腔。",
+    "本版安装舱为背板加周壁的开口托盘；独立盖板需在实测接口方向和紧固件后补建。",
+    "E04叠装高度、E05总厚和E06总厚仍是布局假设；相应舱体均保留至少1 mm侧向余量。",
+    "E02安装在右前框角并朝前；实际视场遮挡需在佩戴样机上复核。",
+    "电池和电源保护模块尺寸未确定，本版不建立最终电池固定腔。",
+    "安装螺钉、热熔铜螺母和卡扣细节必须在确认打印材料与紧固件后再定型。"
+  ],
+  "risk_register": [
+    {
+      "risk": "主视觉模块40×20×10 mm及叠装高度使左镜腿明显增厚",
+      "mitigation": "采用46×26×17 mm可拆卸原型舱；后续若要商品化必须重做定制PCB或拆分主板"
+    },
+    {
+      "risk": "源Right assm引用丢失导致装配不完整",
+      "mitigation": "不依赖失效装配；从完整参考装配体提取frame、Part1和Right Arm的Transform2位姿"
+    },
+    {
+      "risk": "摄像头25×23 mm可能遮挡右上视野或与镜框干涉",
+      "mitigation": "放在右外框角，模型中保留完整包络并通过正视/俯视预览检查"
+    },
+    {
+      "risk": "铰链处CSI排线反复弯折",
+      "mitigation": "第一版只标记走线方向；实物阶段增加柔性回环、限弯槽和开合寿命测试"
+    },
+    {
+      "risk": "FDM舱体与曲面镜腿贴合不良",
+      "mitigation": "当前使用平面法兰原型；打印后通过0.5-1.0 mm软垫或扫描曲面二次拟合"
+    },
+    {
+      "risk": "未选择电池导致重量和平衡无法最终验证",
+      "mitigation": "装配报告明确标记电池缺失；待E09尺寸确认后再做左右配重和重心复核"
+    }
+  ],
+  "review_plan": {
+    "expected_outputs": [
+      "3个保留源几何的基础SLDPRT",
+      "4个安装舱SLDPRT",
+      "1个智能眼镜SLDASM",
+      "5个STEP",
+      "各安装舱及总装的isometric/front/top/right预览",
+      "设计参数、执行摘要、CAD证据和交付清单"
+    ],
+    "views": ["isometric", "front", "top", "right"],
+    "checks": [
+      "所有源文件保持不变且基础副本可打开",
+      "E02、E04、E05、E06均位于对应安装舱内",
+      "相机镜头朝前且镜头开口无遮挡",
+      "左右镜腿电子舱未覆盖铰链旋转轴区域",
+      "扬声器靠近耳侧且声学开口未被封死",
+      "所有SolidWorks原生文件和STEP存在且非空",
+      "预览图非空白并目视检查没有明显悬空或错误方向",
+      "电池缺失和所有假设尺寸在文档中明确标注"
+    ]
+  },
+  "solidworks_mapping": [
+    {
+      "operation": "安装舱基础体和内腔",
+      "preferred_api": "sw_part.sketch_rectangle/sketch_circle + extrude_boss/extrude_cut",
+      "notes": "API长度统一经sw_connect.mm转换为米"
+    },
+    {
+      "operation": "源镜框和镜腿装配定位",
+      "preferred_api": "sw_assembly.add_component + IComponent2.Transform2",
+      "notes": "位姿来自只读参考装配体，不按截图猜测"
+    },
+    {
+      "operation": "电子元器件姿态",
+      "preferred_api": "sw_assembly.add_component + SetTransformAndSolve2",
+      "notes": "绕X/Y轴旋转矩阵使用已验证MathTransform.ArrayData格式"
+    },
+    {
+      "operation": "导出和审查",
+      "preferred_api": "SolidWorksSession.save/export + sw_review.run_review",
+      "notes": "每个安装舱和总装均输出STEP与四视图"
+    }
+  ]
+}

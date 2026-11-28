@@ -1,0 +1,245 @@
+{
+  "status": "generated",
+  "revision": "smart-v01",
+  "model_purpose": "wearable_layout_reference",
+  "source_files_preserved": true,
+  "design_plan": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\design_plan.json",
+  "solidworks_write_mode": "serial_com",
+  "results": [
+    {
+      "code": "G01",
+      "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G01_Camera_Housing_v01.SLDPRT",
+      "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v01\\G01_Camera_Housing_v01.step",
+      "evidence": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\G01_cad_spec.json",
+      "review_report": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\smart-v01\\G01\\G01_Camera_Housing_v01_review_report.json",
+      "review_status": "pass",
+      "review_score": 100,
+      "measured_envelope_mm": {
+        "length": 29.0,
+        "width": 27.0,
+        "height": 12.0,
+        "axis_order": "model_xyz"
+      }
+    },
+    {
+      "code": "G02",
+      "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G02_Left_Main_Compute_Pod_v01.SLDPRT",
+      "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v01\\G02_Left_Main_Compute_Pod_v01.step",
+      "evidence": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\G02_cad_spec.json",
+      "review_report": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\smart-v01\\G02\\G02_Left_Main_Compute_Pod_v01_review_report.json",
+      "review_status": "pass",
+      "review_score": 100,
+      "measured_envelope_mm": {
+        "length": 46.0,
+        "width": 26.0,
+        "height": 20.0,
+        "axis_order": "model_xyz"
+      }
+    },
+    {
+      "code": "G03",
+      "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G03_Right_Voice_Pod_v01.SLDPRT",
+      "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v01\\G03_Right_Voice_Pod_v01.step",
+      "evidence": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\G03_cad_spec.json",
+      "review_report": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\smart-v01\\G03\\G03_Right_Voice_Pod_v01_review_report.json",
+      "review_status": "pass",
+      "review_score": 100,
+      "measured_envelope_mm": {
+        "length": 28.0,
+        "width": 26.0,
+        "height": 12.0,
+        "axis_order": "model_xyz"
+      }
+    },
+    {
+      "code": "G04",
+      "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G04_Speaker_Housing_v01.SLDPRT",
+      "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v01\\G04_Speaker_Housing_v01.step",
+      "evidence": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\G04_cad_spec.json",
+      "review_report": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\smart-v01\\G04\\G04_Speaker_Housing_v01_review_report.json",
+      "review_status": "pass",
+      "review_score": 100,
+      "measured_envelope_mm": {
+        "length": 16.0,
+        "width": 16.0,
+        "height": 6.0,
+        "axis_order": "model_xyz"
+      }
+    },
+    {
+      "code": "A01",
+      "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\A01_Smart_Glasses_Integration_v01.SLDASM",
+      "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v01\\A01_Smart_Glasses_Integration_v01.step",
+      "evidence": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\A01_cad_spec.json",
+      "review_report": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\smart-v01\\A01\\A01_Smart_Glasses_Integration_v01_review_report.json",
+      "review_status": "pass",
+      "review_score": 100,
+      "top_level_component_count": 12,
+      "interference_count": null,
+      "interference_error": "<unknown>.InterferenceDetection"
+    }
+  ],
+  "artifacts": [
+    {
+      "component": "G01",
+      "kind": "native",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G01_Camera_Housing_v01.SLDPRT",
+      "size_bytes": 84852,
+      "sha256": "6cc8fb5dd54c589d15677b95c2f117230010825e0289afb888a84ab1b07c6758"
+    },
+    {
+      "component": "G01",
+      "kind": "step",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v01\\G01_Camera_Housing_v01.step",
+      "size_bytes": 25592,
+      "sha256": "18772f0ae9de7e9853ece627fcd4eabafbc2c2c26f3c07fa69b3f5f63433f8ca"
+    },
+    {
+      "component": "G01",
+      "kind": "evidence",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\G01_cad_spec.json",
+      "size_bytes": 1727,
+      "sha256": "172ff3a718f6b0a910206bef0e261af8e0d2de66c111807f3cb9ff6273ee9e56"
+    },
+    {
+      "component": "G01",
+      "kind": "review_report",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\smart-v01\\G01\\G01_Camera_Housing_v01_review_report.json",
+      "size_bytes": 6344,
+      "sha256": "759c6c14328511c9f4cf027f3a1d194b78c168a533874566a30916703e96b8df"
+    },
+    {
+      "component": "G02",
+      "kind": "native",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G02_Left_Main_Compute_Pod_v01.SLDPRT",
+      "size_bytes": 87520,
+      "sha256": "654a47e89030e57cd131a0bed2d0f9c88c233eef0cde66bc59524baab5a1fc9a"
+    },
+    {
+      "component": "G02",
+      "kind": "step",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v01\\G02_Left_Main_Compute_Pod_v01.step",
+      "size_bytes": 25633,
+      "sha256": "76467ee3b9f572fb2d7244e83ed2bb799625f92498ee1261fbe838c8da665627"
+    },
+    {
+      "component": "G02",
+      "kind": "evidence",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\G02_cad_spec.json",
+      "size_bytes": 1587,
+      "sha256": "a769657541ad41125f61fd4c6e144e127455bfa49d35b46299022e1c5ca12243"
+    },
+    {
+      "component": "G02",
+      "kind": "review_report",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\smart-v01\\G02\\G02_Left_Main_Compute_Pod_v01_review_report.json",
+      "size_bytes": 6414,
+      "sha256": "0089b450508352a6aa2aa6e1dcd721e17318fef1ff11fdde8aced523d8b22360"
+    },
+    {
+      "component": "G03",
+      "kind": "native",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G03_Right_Voice_Pod_v01.SLDPRT",
+      "size_bytes": 84380,
+      "sha256": "346be4f709d787e48c7129055747922b7f3cfa8f91d6a5115958b268a478d787"
+    },
+    {
+      "component": "G03",
+      "kind": "step",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v01\\G03_Right_Voice_Pod_v01.step",
+      "size_bytes": 25594,
+      "sha256": "e25ebfed0a3b64bc8a91e8912d6ade3642c2321f420c7dd04a7d664acda4c12b"
+    },
+    {
+      "component": "G03",
+      "kind": "evidence",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\G03_cad_spec.json",
+      "size_bytes": 1731,
+      "sha256": "860d742696b9def91e703abaa0c06e82a5394b07883ffb767d590d051521fc1f"
+    },
+    {
+      "component": "G03",
+      "kind": "review_report",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\smart-v01\\G03\\G03_Right_Voice_Pod_v01_review_report.json",
+      "size_bytes": 6354,
+      "sha256": "d18240ca340853caaca92af05c2b06c8d00399a9176fd83b4eb7a48b1b8ac4b4"
+    },
+    {
+      "component": "G04",
+      "kind": "native",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G04_Speaker_Housing_v01.SLDPRT",
+      "size_bytes": 91963,
+      "sha256": "45cb1e8a72f408c04873923db8fb206c90d8a8d4f8103652e7f3ea5d7a9c2411"
+    },
+    {
+      "component": "G04",
+      "kind": "step",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v01\\G04_Speaker_Housing_v01.step",
+      "size_bytes": 17592,
+      "sha256": "d9f7b891f9b741db278e58789294d818796b98a025d098bfd270bd9711ff8592"
+    },
+    {
+      "component": "G04",
+      "kind": "evidence",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\G04_cad_spec.json",
+      "size_bytes": 3839,
+      "sha256": "05b8969a336691792eba66d2903d2a9cf0a462f9313f3c3860f6697dfe40c359"
+    },
+    {
+      "component": "G04",
+      "kind": "review_report",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\smart-v01\\G04\\G04_Speaker_Housing_v01_review_report.json",
+      "size_bytes": 8027,
+      "sha256": "763ff3acf024a940d5eaa2cd26933b4ee6904254ccab8478033083a0bbba02ad"
+    },
+    {
+      "component": "A01",
+      "kind": "native",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\A01_Smart_Glasses_Integration_v01.SLDASM",
+      "size_bytes": 1497646,
+      "sha256": "9d8fd5032f9afe8ec37e2cc7870e12c06d8c66171196a5f547a1e77a60be3459"
+    },
+    {
+      "component": "A01",
+      "kind": "step",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v01\\A01_Smart_Glasses_Integration_v01.step",
+      "size_bytes": 5933350,
+      "sha256": "ae3d205108cb6e82b5fe26d3b70ae09577573f7a3c7ba13c07f907cb1f279dca"
+    },
+    {
+      "component": "A01",
+      "kind": "evidence",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\A01_cad_spec.json",
+      "size_bytes": 7416,
+      "sha256": "ff613a06b6f460b584e24cd6e8407a72fcd76b5cbb8d97781224d0fe4d8224a8"
+    },
+    {
+      "component": "A01",
+      "kind": "review_report",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\smart-v01\\A01\\A01_Smart_Glasses_Integration_v01_review_report.json",
+      "size_bytes": 6246,
+      "sha256": "c669708112e3136690421861b358d4e6ab8df7b19ad4d29a908dd2eaf67d559b"
+    },
+    {
+      "component": "FRAME",
+      "kind": "source_base_copy",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\source-base\\G00_Frame_Base.SLDPRT",
+      "size_bytes": 2237290,
+      "sha256": "4d536da8df8f45e38ca316e8d7febca246b5109a6a5da2b8f2e3c665e0bf057b"
+    },
+    {
+      "component": "RIGHT_ARM",
+      "kind": "source_base_copy",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\source-base\\G10_Right_Arm_Base.SLDPRT",
+      "size_bytes": 890161,
+      "sha256": "5f3d6c22943a397f3db65db0be5814b2ff340774d6615c0f5fe637e8a66302ce"
+    },
+    {
+      "component": "LEFT_ARM",
+      "kind": "source_base_copy",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\source-base\\G11_Left_Arm_Base.SLDPRT",
+      "size_bytes": 779446,
+      "sha256": "8aa2672927990f379bebeda3fdc0db21bf0c3e202e80a9dfbbd4903bee7d7cbc"
+    }
+  ]
+}

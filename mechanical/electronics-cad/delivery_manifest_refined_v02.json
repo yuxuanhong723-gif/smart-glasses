@@ -1,0 +1,281 @@
+{
+  "status": "generated",
+  "revision": "refined-v02",
+  "model_purpose": "layout_reference",
+  "original_files_preserved": true,
+  "solidworks_write_mode": "serial_com",
+  "parameter_file": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\electronics_parameters_refined_v02.json",
+  "results": [
+    {
+      "code": "E01",
+      "revision": "refined-v02",
+      "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E01_Grove_Vision_AI_V2_refined_v02.SLDPRT",
+      "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\refined-v02\\E01_Grove_Vision_AI_V2_refined_v02.step",
+      "evidence": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\docs\\refined-v02\\E01_refined_v02_cad_spec.json",
+      "review_report": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\review\\refined-v02\\E01\\E01_Grove_Vision_AI_V2_refined_v02_review_report.json",
+      "review_status": "pass",
+      "review_score": 100,
+      "measured_envelope_mm": {
+        "length": 40.0,
+        "width": 20.0,
+        "height": 10.0,
+        "axis_order": "model_xyz"
+      },
+      "feature_color_pass_count": 0,
+      "feature_color_total": 27
+    },
+    {
+      "code": "E02",
+      "revision": "refined-v02",
+      "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E02_OV5647_62_Camera_refined_v02.SLDPRT",
+      "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\refined-v02\\E02_OV5647_62_Camera_refined_v02.step",
+      "evidence": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\docs\\refined-v02\\E02_refined_v02_cad_spec.json",
+      "review_report": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\review\\refined-v02\\E02\\E02_OV5647_62_Camera_refined_v02_review_report.json",
+      "review_status": "pass",
+      "review_score": 100,
+      "measured_envelope_mm": {
+        "length": 25.0,
+        "width": 23.0,
+        "height": 9.0,
+        "axis_order": "model_xyz"
+      },
+      "feature_color_pass_count": 0,
+      "feature_color_total": 9
+    },
+    {
+      "code": "E03",
+      "revision": "refined-v02",
+      "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E03_XIAO_ESP32_C3_refined_v02.SLDPRT",
+      "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\refined-v02\\E03_XIAO_ESP32_C3_refined_v02.step",
+      "evidence": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\docs\\refined-v02\\E03_refined_v02_cad_spec.json",
+      "review_report": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\review\\refined-v02\\E03\\E03_XIAO_ESP32_C3_refined_v02_review_report.json",
+      "review_status": "pass",
+      "review_score": 100,
+      "measured_envelope_mm": {
+        "length": 21.0,
+        "width": 17.8,
+        "height": 3.3,
+        "axis_order": "model_xyz"
+      },
+      "feature_color_pass_count": 0,
+      "feature_color_total": 22
+    },
+    {
+      "code": "E04",
+      "revision": "refined-v02",
+      "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E04_Vision_AI_V2_XIAO_Stack_refined_v02.SLDASM",
+      "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\refined-v02\\E04_Vision_AI_V2_XIAO_Stack_refined_v02.step",
+      "evidence": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\docs\\refined-v02\\E04_refined_v02_cad_spec.json",
+      "review_report": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\review\\refined-v02\\E04\\E04_Vision_AI_V2_XIAO_Stack_refined_v02_review_report.json",
+      "review_status": "pass",
+      "review_score": 100,
+      "component_count": 2
+    },
+    {
+      "code": "E05",
+      "revision": "refined-v02",
+      "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E05_SYN6288_Voice_Module_refined_v02.SLDPRT",
+      "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\refined-v02\\E05_SYN6288_Voice_Module_refined_v02.step",
+      "evidence": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\docs\\refined-v02\\E05_refined_v02_cad_spec.json",
+      "review_report": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\review\\refined-v02\\E05\\E05_SYN6288_Voice_Module_refined_v02_review_report.json",
+      "review_status": "pass",
+      "review_score": 100,
+      "measured_envelope_mm": {
+        "length": 22.0,
+        "width": 20.0,
+        "height": 8.0,
+        "axis_order": "model_xyz"
+      },
+      "feature_color_pass_count": 0,
+      "feature_color_total": 15
+    },
+    {
+      "code": "E06",
+      "revision": "refined-v02",
+      "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E06_13mm_Speaker_refined_v02.SLDPRT",
+      "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\refined-v02\\E06_13mm_Speaker_refined_v02.step",
+      "evidence": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\docs\\refined-v02\\E06_refined_v02_cad_spec.json",
+      "review_report": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\review\\refined-v02\\E06\\E06_13mm_Speaker_refined_v02_review_report.json",
+      "review_status": "pass",
+      "review_score": 100,
+      "measured_envelope_mm": {
+        "length": 13.0,
+        "width": 13.0,
+        "height": 4.0,
+        "axis_order": "model_xyz"
+      },
+      "feature_color_pass_count": 0,
+      "feature_color_total": 7
+    }
+  ],
+  "artifacts": [
+    {
+      "component": "E01",
+      "kind": "native",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E01_Grove_Vision_AI_V2_refined_v02.SLDPRT",
+      "size_bytes": 194466,
+      "sha256": "cc0058e7e58a508d6dab8ff0572b193083f1163a7e5c0c98c4253e672b7ceb2d"
+    },
+    {
+      "component": "E01",
+      "kind": "step",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\refined-v02\\E01_Grove_Vision_AI_V2_refined_v02.step",
+      "size_bytes": 206407,
+      "sha256": "06a0b1ead4de26fdbb737bc30d750fdee296600811849a202955a20cd0933210"
+    },
+    {
+      "component": "E01",
+      "kind": "evidence",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\docs\\refined-v02\\E01_refined_v02_cad_spec.json",
+      "size_bytes": 15870,
+      "sha256": "153f05e30a76195d4a7c7a5d0ca4599eb0bc83335b60f163a053582ab9c7f0fc"
+    },
+    {
+      "component": "E01",
+      "kind": "review_report",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\review\\refined-v02\\E01\\E01_Grove_Vision_AI_V2_refined_v02_review_report.json",
+      "size_bytes": 16501,
+      "sha256": "6e73d9eba48d9d878e06a30c866427465136e8a681580b770f5a84f8d7035942"
+    },
+    {
+      "component": "E02",
+      "kind": "native",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E02_OV5647_62_Camera_refined_v02.SLDPRT",
+      "size_bytes": 120307,
+      "sha256": "100df2b59fe7c7d4b9dcb9a0ad8d62de10dc975128ae005c1645efa9620e779f"
+    },
+    {
+      "component": "E02",
+      "kind": "step",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\refined-v02\\E02_OV5647_62_Camera_refined_v02.step",
+      "size_bytes": 82398,
+      "sha256": "667948e28669d6749736129332a0e3ea7448535b61a533878f085779102a81bc"
+    },
+    {
+      "component": "E02",
+      "kind": "evidence",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\docs\\refined-v02\\E02_refined_v02_cad_spec.json",
+      "size_bytes": 5295,
+      "sha256": "6e2f68c92be0c9f57d85902fb677699b10f4b9fb44f24fc8404b16f515740155"
+    },
+    {
+      "component": "E02",
+      "kind": "review_report",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\review\\refined-v02\\E02\\E02_OV5647_62_Camera_refined_v02_review_report.json",
+      "size_bytes": 7925,
+      "sha256": "1308588f4ab37e9c1e2e5e8c6889178541c4554a9bd81e9d9e39162ad76e5ad8"
+    },
+    {
+      "component": "E03",
+      "kind": "native",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E03_XIAO_ESP32_C3_refined_v02.SLDPRT",
+      "size_bytes": 186226,
+      "sha256": "8842839c99f7f8e9311bc053835899e6581c0b7fc37c0cb59ab80c69c0848302"
+    },
+    {
+      "component": "E03",
+      "kind": "step",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\refined-v02\\E03_XIAO_ESP32_C3_refined_v02.step",
+      "size_bytes": 206778,
+      "sha256": "220e494ba2bada7d0f4aaa612137dded179ce55bc3a86d20cfbc622e3ed9a16a"
+    },
+    {
+      "component": "E03",
+      "kind": "evidence",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\docs\\refined-v02\\E03_refined_v02_cad_spec.json",
+      "size_bytes": 7979,
+      "sha256": "6cf89d34eb1c2af7e40215ccd6b0eebbeb708f95a8bacf3756c1f67314ebb59c"
+    },
+    {
+      "component": "E03",
+      "kind": "review_report",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\review\\refined-v02\\E03\\E03_XIAO_ESP32_C3_refined_v02_review_report.json",
+      "size_bytes": 9148,
+      "sha256": "af99ba73f727eeea5c03be9c0364b0980e9d38c155c2cfcbb69b434480453ea5"
+    },
+    {
+      "component": "E04",
+      "kind": "native",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E04_Vision_AI_V2_XIAO_Stack_refined_v02.SLDASM",
+      "size_bytes": 133821,
+      "sha256": "fc37b0231458b7bda931878d92c985e9096e970563d60daeb19a007d4f34c45b"
+    },
+    {
+      "component": "E04",
+      "kind": "step",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\refined-v02\\E04_Vision_AI_V2_XIAO_Stack_refined_v02.step",
+      "size_bytes": 425464,
+      "sha256": "a1cc2e9b8691e90a91954dcd0f521b2eb0ee6c5e924d267ec0b7712fc64e38b7"
+    },
+    {
+      "component": "E04",
+      "kind": "evidence",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\docs\\refined-v02\\E04_refined_v02_cad_spec.json",
+      "size_bytes": 1634,
+      "sha256": "acd2236a554f15a54e97c7d2cd127fb608876a5a47335261e7bc943433b91334"
+    },
+    {
+      "component": "E04",
+      "kind": "review_report",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\review\\refined-v02\\E04\\E04_Vision_AI_V2_XIAO_Stack_refined_v02_review_report.json",
+      "size_bytes": 5299,
+      "sha256": "6ea3d5e1e275b06ff5b93f495bfd3cb1b30bc6c3e475dbcc6ce090b060510a1b"
+    },
+    {
+      "component": "E05",
+      "kind": "native",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E05_SYN6288_Voice_Module_refined_v02.SLDPRT",
+      "size_bytes": 149631,
+      "sha256": "f9e060089f85f323c011244f01b68a84c81ae8e587861d18c636a4811a9cbd95"
+    },
+    {
+      "component": "E05",
+      "kind": "step",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\refined-v02\\E05_SYN6288_Voice_Module_refined_v02.step",
+      "size_bytes": 124401,
+      "sha256": "91c144abb598985c9804ca3a3bc0d1ee19a9fef0caeac4046a0c89d1566c4737"
+    },
+    {
+      "component": "E05",
+      "kind": "evidence",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\docs\\refined-v02\\E05_refined_v02_cad_spec.json",
+      "size_bytes": 8969,
+      "sha256": "57b3f575d7fce190e98c4ef9723e8d948c651c98dc88cfd4d65f101a2e8af0b2"
+    },
+    {
+      "component": "E05",
+      "kind": "review_report",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\review\\refined-v02\\E05\\E05_SYN6288_Voice_Module_refined_v02_review_report.json",
+      "size_bytes": 10944,
+      "sha256": "593e5357d1127d53bbcf07d1abb32d2c1316a9fb21065f431b29eb2b60efcab9"
+    },
+    {
+      "component": "E06",
+      "kind": "native",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E06_13mm_Speaker_refined_v02.SLDPRT",
+      "size_bytes": 113582,
+      "sha256": "1578989a9d1e1089a9fa1cfca05806cd5274f0fe7213180d37b46d67d96786a1"
+    },
+    {
+      "component": "E06",
+      "kind": "step",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\refined-v02\\E06_13mm_Speaker_refined_v02.step",
+      "size_bytes": 41944,
+      "sha256": "3ec099f04d1cfcbef811254e968de5ff4a182e98a81ad8b4dde90fee1461995b"
+    },
+    {
+      "component": "E06",
+      "kind": "evidence",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\docs\\refined-v02\\E06_refined_v02_cad_spec.json",
+      "size_bytes": 6019,
+      "sha256": "42e5ecad2ffe3cf64c0bf1ea896c187388f9e818c1f7ab1b12d759c24d4ddc38"
+    },
+    {
+      "component": "E06",
+      "kind": "review_report",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\review\\refined-v02\\E06\\E06_13mm_Speaker_refined_v02_review_report.json",
+      "size_bytes": 8828,
+      "sha256": "d0106a1f568f2d116958fed7b9835657f424cb3301b69af822c70fcf0721fc13"
+    }
+  ]
+}

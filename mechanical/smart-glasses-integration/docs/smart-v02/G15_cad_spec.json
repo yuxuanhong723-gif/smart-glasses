@@ -1,0 +1,92 @@
+{
+  "component": "G15",
+  "name": "Frame + Camera Pocket Integrated",
+  "revision": "smart-v02",
+  "model_class": "integrated_printable_camera_frame",
+  "source": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\source-base\\G00_Frame_Base.SLDPRT",
+  "source_preserved": true,
+  "parameters": {
+    "camera_outer_mm": [
+      30.0,
+      28.0,
+      12.0
+    ],
+    "camera_cavity_mm": [
+      26.0,
+      24.0,
+      10.0
+    ],
+    "lens_aperture_diameter_mm": 10.5,
+    "connector_bridge_mm": [
+      10.0,
+      12.0,
+      32.0
+    ],
+    "camera_center_local_mm": [
+      -310.0,
+      -41.0
+    ]
+  },
+  "manufacturing": {
+    "process": "FDM",
+    "front_wall_mm": 2.0,
+    "minimum_bridge_overlap_mm": 7.0,
+    "recommended_orientation": "lens front face upward or 45 degree support strategy"
+  },
+  "before_box_mm": {
+    "min": [
+      -301.629836,
+      -79.472418,
+      -37.071866
+    ],
+    "max": [
+      -158.164206,
+      -26.057164,
+      -9.585058
+    ],
+    "size": [
+      143.465631,
+      53.415253,
+      27.486808
+    ]
+  },
+  "after_box_mm": {
+    "min": [
+      -325.0,
+      -79.472418,
+      -37.071866
+    ],
+    "max": [
+      -158.164206,
+      -26.057164,
+      0.0
+    ],
+    "size": [
+      166.835794,
+      53.415253,
+      37.071866
+    ]
+  },
+  "before_solid_body_count": 8,
+  "after_solid_body_count": 11,
+  "continuity_check": "manual review required: body count increased",
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G15_Frame_Camera_Integrated_v02.SLDPRT",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v02\\G15_Frame_Camera_Integrated_v02.step",
+    "stl": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\stl\\smart-v02\\G15_Frame_Camera_Integrated_v02.stl"
+  },
+  "appearance_verification": {
+    "ok": true,
+    "expected_rgb": [
+      0.3333333333333333,
+      0.3568627450980392,
+      0.3843137254901961
+    ],
+    "actual_rgb": [
+      0.3333333333333333,
+      0.3568627450980392,
+      0.38431372549019605
+    ],
+    "max_error": 5.551115123125783e-17
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "component": "E02",
+  "name": "OV5647-62 Camera Module Refined",
+  "revision": "refined-v02",
+  "model_class": "layout_reference",
+  "confirmed_envelope_mm": [
+    25.0,
+    23.0,
+    9.0
+  ],
+  "modeled_envelope_mm": null,
+  "solidworks_measurements": {
+    "units": "mm",
+    "measurement_source": "SolidWorks API GetPartBox(True) + B-Rep cylindrical faces",
+    "envelope_mm": {
+      "length": 25.0,
+      "width": 23.0,
+      "height": 9.0,
+      "axis_order": "model_xyz"
+    },
+    "holes": [],
+    "compound_holes": [],
+    "slot_arc_candidates": [],
+    "cylindrical_faces": [
+      {
+        "diameter_mm": 10.0,
+        "origin_mm": [
+          0.0,
+          1.0,
+          5.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 62.831853,
+        "axial_length_mm": 2.0,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 12
+      },
+      {
+        "diameter_mm": 8.0,
+        "origin_mm": [
+          0.0,
+          1.0,
+          8.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 75.398224,
+        "axial_length_mm": 3.0,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 14
+      },
+      {
+        "diameter_mm": 5.2,
+        "origin_mm": [
+          0.0,
+          1.0,
+          9.0
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 16.336282,
+        "axial_length_mm": 1.0,
+        "internal": false,
+        "loop_count": 2,
+        "edge_count": 2,
+        "body_index": 0,
+        "face_index": 16
+      }
+    ],
+    "errors": [],
+    "hole_count": 0,
+    "hole_groups": []
+  },
+  "feature_count_requested": 9,
+  "feature_appearance_audit": [
+    {
+      "feature": "PCB",
+      "color": "#24683F",
+      "ok": false,
+      "expected_rgb": [
+        0.1411764705882353,
+        0.40784313725490196,
+        0.24705882352941178
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "SENSOR_BASE",
+      "color": "#22272D",
+      "ok": false,
+      "expected_rgb": [
+        0.13333333333333333,
+        0.15294117647058825,
+        0.17647058823529413
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "LENS_HOUSING",
+      "color": "#252A30",
+      "ok": false,
+      "expected_rgb": [
+        0.1450980392156863,
+        0.16470588235294117,
+        0.18823529411764706
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "LENS_BARREL",
+      "color": "#15191D",
+      "ok": false,
+      "expected_rgb": [
+        0.08235294117647059,
+        0.09803921568627451,
+        0.11372549019607843
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "OPTICAL_GLASS_REFERENCE",
+      "color": "#235F88",
+      "ok": false,
+      "expected_rgb": [
+        0.13725490196078433,
+        0.37254901960784315,
+        0.5333333333333333
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CSI_CONNECTOR",
+      "color": "#E0CF9B",
+      "ok": false,
+      "expected_rgb": [
+        0.8784313725490196,
+        0.8117647058823529,
+        0.6078431372549019
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CSI_LATCH",
+      "color": "#6E7378",
+      "ok": false,
+      "expected_rgb": [
+        0.43137254901960786,
+        0.45098039215686275,
+        0.47058823529411764
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CAMERA_IC_A",
+      "color": "#24292F",
+      "ok": false,
+      "expected_rgb": [
+        0.1411764705882353,
+        0.1607843137254902,
+        0.1843137254901961
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CAMERA_IC_B",
+      "color": "#24292F",
+      "ok": false,
+      "expected_rgb": [
+        0.1411764705882353,
+        0.1607843137254902,
+        0.1843137254901961
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    }
+  ],
+  "document_appearance_verification": {
+    "ok": true,
+    "expected_rgb": [
+      0.1411764705882353,
+      0.40784313725490196,
+      0.24705882352941178
+    ],
+    "actual_rgb": [
+      0.1411764705882353,
+      0.40784313725490196,
+      0.24705882352941178
+    ],
+    "max_error": 0.0
+  },
+  "assumptions": [
+    "25×23×9 mm保持为已确认包络。",
+    "镜头分层用于表达镜座、镜筒和光学窗口，不代表供应商精密光学结构。",
+    "四个安装孔的可靠孔径与孔距仍未确认，本版不建立孔。"
+  ],
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E02_OV5647_62_Camera_refined_v02.SLDPRT",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\refined-v02\\E02_OV5647_62_Camera_refined_v02.step"
+  }
+}

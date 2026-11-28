@@ -1,0 +1,202 @@
+{
+  "source": "D:\\codex\\projects\\智能眼镜\\mechanical\\reference-models\\AIGlasses_for_navigation\\3dmodel_original.obj",
+  "source_size_bytes": 126133344,
+  "geometry_count": 11,
+  "total_vertices": 503371,
+  "total_faces": 890308,
+  "bounds_min": [
+    -3794.9045,
+    4.2341,
+    576.4877
+  ],
+  "bounds_max": [
+    -3316.1252,
+    51.4264,
+    793.2027
+  ],
+  "overall_extents_obj_units": [
+    478.7793,
+    47.1923,
+    216.715
+  ],
+  "watertight_geometry_count": 0,
+  "non_watertight_geometry_count": 11,
+  "geometries": [
+    {
+      "name": "3dmodel_original.obj",
+      "vertices": 52,
+      "faces": 40,
+      "extents": [
+        11.6262,
+        15.3819,
+        18.2369
+      ],
+      "watertight": false,
+      "winding_consistent": true,
+      "boundary_edges": 52,
+      "non_manifold_edges": 0,
+      "euler_number": 6,
+      "volume_if_watertight": null
+    },
+    {
+      "name": "3dmodel_original.obj_1",
+      "vertices": 140,
+      "faces": 168,
+      "extents": [
+        1.8743,
+        16.3461,
+        21.9617
+      ],
+      "watertight": false,
+      "winding_consistent": true,
+      "boundary_edges": 100,
+      "non_manifold_edges": 0,
+      "euler_number": 6,
+      "volume_if_watertight": null
+    },
+    {
+      "name": "3dmodel_original.obj_2",
+      "vertices": 456,
+      "faces": 440,
+      "extents": [
+        3.2324,
+        18.6917,
+        15.9213
+      ],
+      "watertight": false,
+      "winding_consistent": true,
+      "boundary_edges": 456,
+      "non_manifold_edges": 0,
+      "euler_number": 8,
+      "volume_if_watertight": null
+    },
+    {
+      "name": "3dmodel_original.obj_3",
+      "vertices": 619,
+      "faces": 959,
+      "extents": [
+        1.8743,
+        19.0852,
+        21.9037
+      ],
+      "watertight": false,
+      "winding_consistent": true,
+      "boundary_edges": 277,
+      "non_manifold_edges": 0,
+      "euler_number": 1,
+      "volume_if_watertight": null
+    },
+    {
+      "name": "3dmodel_original.obj_4",
+      "vertices": 227,
+      "faces": 380,
+      "extents": [
+        0.875,
+        19.0819,
+        21.8616
+      ],
+      "watertight": false,
+      "winding_consistent": true,
+      "boundary_edges": 72,
+      "non_manifold_edges": 0,
+      "euler_number": 1,
+      "volume_if_watertight": null
+    },
+    {
+      "name": "3dmodel_original.obj_5",
+      "vertices": 24,
+      "faces": 12,
+      "extents": [
+        1.7908,
+        19.2087,
+        20.1644
+      ],
+      "watertight": false,
+      "winding_consistent": true,
+      "boundary_edges": 24,
+      "non_manifold_edges": 0,
+      "euler_number": 6,
+      "volume_if_watertight": null
+    },
+    {
+      "name": "3dmodel_original.obj_6",
+      "vertices": 6367,
+      "faces": 11578,
+      "extents": [
+        25.4419,
+        26.7786,
+        131.8665
+      ],
+      "watertight": false,
+      "winding_consistent": true,
+      "boundary_edges": 1078,
+      "non_manifold_edges": 0,
+      "euler_number": 39,
+      "volume_if_watertight": null
+    },
+    {
+      "name": "3dmodel_original.obj_7",
+      "vertices": 33626,
+      "faces": 57618,
+      "extents": [
+        158.7251,
+        25.6622,
+        139.8822
+      ],
+      "watertight": false,
+      "winding_consistent": true,
+      "boundary_edges": 9396,
+      "non_manifold_edges": 0,
+      "euler_number": 119,
+      "volume_if_watertight": null
+    },
+    {
+      "name": "3dmodel_original.obj_8",
+      "vertices": 51865,
+      "faces": 86654,
+      "extents": [
+        176.7195,
+        29.2816,
+        161.1657
+      ],
+      "watertight": false,
+      "winding_consistent": true,
+      "boundary_edges": 16904,
+      "non_manifold_edges": 0,
+      "euler_number": 86,
+      "volume_if_watertight": null
+    },
+    {
+      "name": "3dmodel_original.obj_9",
+      "vertices": 3473,
+      "faces": 6120,
+      "extents": [
+        7.5999,
+        7.6,
+        4.0
+      ],
+      "watertight": false,
+      "winding_consistent": true,
+      "boundary_edges": 820,
+      "non_manifold_edges": 0,
+      "euler_number": 3,
+      "volume_if_watertight": null
+    },
+    {
+      "name": "3dmodel_original.obj_10",
+      "vertices": 406522,
+      "faces": 726339,
+      "extents": [
+        478.2791,
+        47.1923,
+        216.715
+      ],
+      "watertight": false,
+      "winding_consistent": false,
+      "boundary_edges": 88089,
+      "non_manifold_edges": 1204,
+      "euler_number": 2008,
+      "volume_if_watertight": null
+    }
+  ]
+}

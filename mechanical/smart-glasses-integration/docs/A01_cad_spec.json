@@ -1,0 +1,166 @@
+{
+  "component": "A01",
+  "name": "Smart Glasses Electronics Integration v01",
+  "revision": "smart-v01",
+  "model_class": "layout_reference_assembly",
+  "design_plan": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\design_plan.json",
+  "inserted_components": [
+    {
+      "label": "G99_HIDDEN_COORDINATE_ANCHOR",
+      "component": "G01_Camera_Housing_v01-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G01_Camera_Housing_v01.SLDPRT"
+    },
+    {
+      "label": "FRAME",
+      "component": "G00_Frame_Base-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\source-base\\G00_Frame_Base.SLDPRT"
+    },
+    {
+      "label": "RIGHT_ARM",
+      "component": "G10_Right_Arm_Base-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\source-base\\G10_Right_Arm_Base.SLDPRT"
+    },
+    {
+      "label": "LEFT_ARM",
+      "component": "G11_Left_Arm_Base-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\source-base\\G11_Left_Arm_Base.SLDPRT"
+    },
+    {
+      "label": "G01",
+      "component": "G01_Camera_Housing_v01-2",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G01_Camera_Housing_v01.SLDPRT"
+    },
+    {
+      "label": "G02",
+      "component": "G02_Left_Main_Compute_Pod_v01-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G02_Left_Main_Compute_Pod_v01.SLDPRT"
+    },
+    {
+      "label": "G03",
+      "component": "G03_Right_Voice_Pod_v01-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G03_Right_Voice_Pod_v01.SLDPRT"
+    },
+    {
+      "label": "G04",
+      "component": "G04_Speaker_Housing_v01-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G04_Speaker_Housing_v01.SLDPRT"
+    },
+    {
+      "label": "E02",
+      "component": "E02_OV5647_62_Camera_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E02_OV5647_62_Camera_refined_v02.SLDPRT"
+    },
+    {
+      "label": "E04",
+      "component": "E04_Vision_AI_V2_XIAO_Stack_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E04_Vision_AI_V2_XIAO_Stack_refined_v02.SLDASM"
+    },
+    {
+      "label": "E05",
+      "component": "E05_SYN6288_Voice_Module_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E05_SYN6288_Voice_Module_refined_v02.SLDPRT"
+    },
+    {
+      "label": "E06",
+      "component": "E06_13mm_Speaker_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E06_13mm_Speaker_refined_v02.SLDPRT"
+    }
+  ],
+  "component_inventory": [
+    {
+      "name": "G00_Frame_Base-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\source-base\\G00_Frame_Base.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "G02_Left_Main_Compute_Pod_v01-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G02_Left_Main_Compute_Pod_v01.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "G11_Left_Arm_Base-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\source-base\\G11_Left_Arm_Base.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "G01_Camera_Housing_v01-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G01_Camera_Housing_v01.SLDPRT",
+      "suppressed": false,
+      "visible": 0
+    },
+    {
+      "name": "G04_Speaker_Housing_v01-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G04_Speaker_Housing_v01.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "G10_Right_Arm_Base-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\source-base\\G10_Right_Arm_Base.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "E04_Vision_AI_V2_XIAO_Stack_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E04_Vision_AI_V2_XIAO_Stack_refined_v02.SLDASM",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "E04_Vision_AI_V2_XIAO_Stack_refined_v02-1/E01_Grove_Vision_AI_V2_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E01_Grove_Vision_AI_V2_refined_v02.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "E04_Vision_AI_V2_XIAO_Stack_refined_v02-1/E03_XIAO_ESP32_C3_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E03_XIAO_ESP32_C3_refined_v02.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "G01_Camera_Housing_v01-2",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G01_Camera_Housing_v01.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "G03_Right_Voice_Pod_v01-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\G03_Right_Voice_Pod_v01.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "E02_OV5647_62_Camera_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E02_OV5647_62_Camera_refined_v02.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "E05_SYN6288_Voice_Module_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E05_SYN6288_Voice_Module_refined_v02.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    },
+    {
+      "name": "E06_13mm_Speaker_refined_v02-1",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E06_13mm_Speaker_refined_v02.SLDPRT",
+      "suppressed": false,
+      "visible": 1
+    }
+  ],
+  "interference_count": null,
+  "interference_error": "<unknown>.InterferenceDetection",
+  "assumptions": [
+    "电子舱采用平面法兰与源曲面镜腿接触，实物打印后需软垫或曲面拟合。",
+    "安装腔按 refined-v02 布局模型包络设计；实物到货后仍需复测连接器、排线和焊点突出量。",
+    "电池和电源保护模块尚未加入装配。"
+  ],
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v01\\A01_Smart_Glasses_Integration_v01.SLDASM",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v01\\A01_Smart_Glasses_Integration_v01.step"
+  }
+}

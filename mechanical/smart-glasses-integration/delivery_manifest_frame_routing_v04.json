@@ -1,0 +1,42 @@
+{
+  "status": "generated",
+  "revision": "frame-routing-v04",
+  "source_preserved": true,
+  "source": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03-fitfix\\G17_Frame_PETG_Nosepad_Mounts_v03_fitfix.SLDPRT",
+  "source_sha256": "f3d2d15235b1dbd5a51510c52a1ed532a5c3fd55cf6ced5176dbd118ea3d4da7",
+  "design_plan": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\design_plan_frame_routing_v04.json",
+  "review_status": "pass",
+  "review_report": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\frame-routing-v04\\G20\\G20_Frame_RightCamera_BrowRouting_v04_review_report.json",
+  "artifacts": [
+    {
+      "kind": "native",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\frame-routing-v04\\G20_Frame_RightCamera_BrowRouting_v04.SLDPRT",
+      "size_bytes": 2160501,
+      "sha256": "e9c14006d1add1900ec762137fb264d9cb6aa35c0ceced6d2286633d4f22ab01"
+    },
+    {
+      "kind": "step",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\frame-routing-v04\\G20_Frame_RightCamera_BrowRouting_v04.step",
+      "size_bytes": 2233338,
+      "sha256": "d95a3aea91a772051b6ea44703893ff458197fe038622a883ab05943b644b9df"
+    },
+    {
+      "kind": "stl",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\stl\\frame-routing-v04\\G20_Frame_RightCamera_BrowRouting_v04.stl",
+      "size_bytes": 1153184,
+      "sha256": "d19e209767afee30ac7f3eeae1b95e4cc9fab92e3eea56fbed19bcb4b2618502"
+    },
+    {
+      "kind": "evidence",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\docs\\frame-routing-v04\\G20_cad_spec.json",
+      "size_bytes": 6668,
+      "sha256": "f17071ed7c9a33a61601f9f0138c81989b56227b43b3c60b3f2d10c3f2b9dc34"
+    },
+    {
+      "kind": "review_report",
+      "path": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\review\\frame-routing-v04\\G20\\G20_Frame_RightCamera_BrowRouting_v04_review_report.json",
+      "size_bytes": 64813,
+      "sha256": "e8a893532c3da93b63b62be40cbb3669cf7668ead2664938507c064941095d22"
+    }
+  ]
+}

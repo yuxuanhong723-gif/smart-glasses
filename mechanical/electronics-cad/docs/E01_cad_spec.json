@@ -1,0 +1,50 @@
+{
+  "component": "E01",
+  "name": "Grove Vision AI Module V2",
+  "model_class": "layout_reference",
+  "confirmed_envelope_mm": [
+    40.0,
+    20.0,
+    10.0
+  ],
+  "solidworks_measurements": {
+    "units": "mm",
+    "measurement_source": "SolidWorks API GetPartBox(True) + B-Rep cylindrical faces",
+    "envelope_mm": {
+      "length": 40.0,
+      "width": 20.0,
+      "height": 10.0,
+      "axis_order": "model_xyz"
+    },
+    "holes": [],
+    "compound_holes": [],
+    "slot_arc_candidates": [],
+    "cylindrical_faces": [],
+    "errors": [],
+    "hole_count": 0,
+    "hole_groups": []
+  },
+  "assumptions": [
+    "40×20×10 mm按项目记录表作为已确认最大包络。",
+    "PCB厚度1.6 mm及各接口局部尺寸为结构识别用工程假设。",
+    "安装孔孔径和孔距未确认，本版不建立安装孔。"
+  ],
+  "appearance_verification": {
+    "ok": true,
+    "expected_rgb": [
+      0.1411764705882353,
+      0.33725490196078434,
+      0.6509803921568628
+    ],
+    "actual_rgb": [
+      0.1411764705882353,
+      0.33725490196078434,
+      0.6509803921568628
+    ],
+    "max_error": 0.0
+  },
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\E01_Grove_Vision_AI_V2.SLDPRT",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\E01_Grove_Vision_AI_V2.step"
+  }
+}

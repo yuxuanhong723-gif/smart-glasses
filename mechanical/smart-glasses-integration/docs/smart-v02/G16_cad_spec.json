@@ -1,0 +1,59 @@
+{
+  "component": "G16",
+  "name": "Camera Rear Printable Cover",
+  "revision": "smart-v02",
+  "model_class": "removable_printed_cover",
+  "parameters": {
+    "outer_mm": [
+      29.5,
+      27.5,
+      2.0
+    ],
+    "nominal_xy_clearance_per_side_mm": 0.25,
+    "ffc_slot_mm": [
+      8.0,
+      3.0
+    ]
+  },
+  "manufacturing": {
+    "process": "FDM",
+    "recommended_print_orientation": "flat on outer cosmetic face"
+  },
+  "part_box_mm": {
+    "min": [
+      -14.75,
+      -13.75,
+      0.0
+    ],
+    "max": [
+      14.75,
+      13.75,
+      2.0
+    ],
+    "size": [
+      29.5,
+      27.5,
+      2.0
+    ]
+  },
+  "solid_body_count": 1,
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G16_Camera_Cover_v02.SLDPRT",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v02\\G16_Camera_Cover_v02.step",
+    "stl": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\stl\\smart-v02\\G16_Camera_Cover_v02.stl"
+  },
+  "appearance_verification": {
+    "ok": true,
+    "expected_rgb": [
+      0.20392156862745098,
+      0.22745098039215686,
+      0.25098039215686274
+    ],
+    "actual_rgb": [
+      0.20392156862745098,
+      0.22745098039215686,
+      0.25098039215686274
+    ],
+    "max_error": 0.0
+  }
+}

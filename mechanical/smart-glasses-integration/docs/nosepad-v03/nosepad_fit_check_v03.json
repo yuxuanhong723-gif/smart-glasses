@@ -1,0 +1,39 @@
+{
+  "revision": "nosepad-v03",
+  "units": "mm",
+  "materials": {
+    "frame": "PETG",
+    "nosepads": "TPU 95A"
+  },
+  "connector": {
+    "petg_blade_width": 2.6,
+    "petg_blade_start_z": -13.781287,
+    "petg_blade_end_z": -23.281287,
+    "tpu_pad_assembly_front_z": -19.2,
+    "tpu_pad_assembly_back_z": -24.4,
+    "tpu_slot_depth": 4.2,
+    "tpu_slot_end_z": -23.4,
+    "effective_insertion_depth": 4.081287,
+    "closed_end_clearance": 0.118713,
+    "tpu_back_wall": 1.0,
+    "status": "pass_for_first_fit_prototype"
+  },
+  "width_fit": {
+    "blade_width": 2.6,
+    "slot_width": 2.35,
+    "nominal_total_interference": 0.25,
+    "recommended_calibration_slot_widths": [2.35, 2.45, 2.55],
+    "note": "根据打印机流量、XY补偿和TPU硬度选择最终槽宽。"
+  },
+  "solid_body_checks": {
+    "G17_body_count": 11,
+    "G18_body_count": 1,
+    "G19_body_count": 1,
+    "original_nosepad_bodies_removed_from_G17": true,
+    "two_petg_connector_blades_detected": true
+  },
+  "source_protection": {
+    "source": "native/smart-v02/G15_Frame_Camera_Integrated_v02.SLDPRT",
+    "source_overwritten": false
+  }
+}

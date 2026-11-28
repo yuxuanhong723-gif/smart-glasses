@@ -1,0 +1,124 @@
+{
+  "component": "G12",
+  "revision": "smart-v02",
+  "model_class": "preserved_user_integrated_source",
+  "source": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\source-base\\G12眼镜腿盖子.SLDPRT",
+  "source_preserved": true,
+  "solidworks_measurements": {
+    "units": "mm",
+    "measurement_source": "SolidWorks API GetPartBox(True) + B-Rep cylindrical faces",
+    "envelope_mm": {
+      "length": 68.036915,
+      "width": 26.0,
+      "height": 2.0,
+      "axis_order": "model_xyz"
+    },
+    "holes": [],
+    "compound_holes": [],
+    "slot_arc_candidates": [
+      {
+        "diameter_mm": 92.201462,
+        "position_mm": [
+          13.696818,
+          -69.368407,
+          -32.5
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "axial_length_mm": 0.036903,
+        "through_state": "unknown",
+        "through_evidence": "B-Rep cylinder boundaries cannot distinguish blind from through",
+        "measurement_source": "B-Rep internal cylindrical face",
+        "classification_reason": "internal cylinder has more than two boundary edges"
+      }
+    ],
+    "cylindrical_faces": [
+      {
+        "diameter_mm": 92.201462,
+        "origin_mm": [
+          13.696818,
+          -69.368407,
+          -32.5
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "area_mm2": 10.689431,
+        "axial_length_mm": 0.036903,
+        "internal": true,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 0,
+        "face_index": 8
+      },
+      {
+        "diameter_mm": 92.814386,
+        "origin_mm": [
+          13.609585,
+          -68.669035,
+          -30.5
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "area_mm2": 0.297509,
+        "axial_length_mm": 0.00102,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 0,
+        "face_index": 15
+      },
+      {
+        "diameter_mm": 94.201462,
+        "origin_mm": [
+          13.696818,
+          -69.368407,
+          -30.5
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "area_mm2": 5.236601,
+        "axial_length_mm": 0.017695,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 0,
+        "face_index": 17
+      }
+    ],
+    "errors": [],
+    "hole_count": 0,
+    "hole_groups": []
+  },
+  "solid_body_count": 1,
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G12_Left_Arm_Cover_User_v02.SLDPRT",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\smart-v02\\G12_Left_Arm_Cover_User_v02.step",
+    "stl": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\stl\\smart-v02\\G12_Left_Arm_Cover_User_v02.stl"
+  },
+  "appearance_verification": {
+    "ok": true,
+    "expected_rgb": [
+      0.33725490196078434,
+      0.3568627450980392,
+      0.3803921568627451
+    ],
+    "actual_rgb": [
+      0.33725490196078434,
+      0.3568627450980392,
+      0.3803921568627451
+    ],
+    "max_error": 0.0
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "component": "E03",
+  "name": "Seeed Studio XIAO ESP32-C3 Refined",
+  "revision": "refined-v02",
+  "model_class": "layout_reference",
+  "confirmed_envelope_mm": [
+    21.0,
+    17.8,
+    null
+  ],
+  "modeled_envelope_mm": null,
+  "solidworks_measurements": {
+    "units": "mm",
+    "measurement_source": "SolidWorks API GetPartBox(True) + B-Rep cylindrical faces",
+    "envelope_mm": {
+      "length": 21.0,
+      "width": 17.8,
+      "height": 3.3,
+      "axis_order": "model_xyz"
+    },
+    "holes": [],
+    "compound_holes": [],
+    "slot_arc_candidates": [],
+    "cylindrical_faces": [
+      {
+        "diameter_mm": 2.5,
+        "origin_mm": [
+          8.5,
+          -0.0,
+          2.4
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "area_mm2": 5.497787,
+        "axial_length_mm": 0.7,
+        "internal": false,
+        "loop_count": 1,
+        "edge_count": 4,
+        "body_index": 0,
+        "face_index": 25
+      }
+    ],
+    "errors": [],
+    "hole_count": 0,
+    "hole_groups": []
+  },
+  "feature_count_requested": 22,
+  "feature_appearance_audit": [
+    {
+      "feature": "PCB",
+      "color": "#202C35",
+      "ok": false,
+      "expected_rgb": [
+        0.12549019607843137,
+        0.17254901960784313,
+        0.20784313725490197
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "ESP32_C3_SHIELD",
+      "color": "#B5BDC4",
+      "ok": false,
+      "expected_rgb": [
+        0.7098039215686275,
+        0.7411764705882353,
+        0.7686274509803922
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "USB_C",
+      "color": "#BBC4CC",
+      "ok": false,
+      "expected_rgb": [
+        0.7333333333333333,
+        0.7686274509803922,
+        0.8
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "BOOT_BUTTON",
+      "color": "#1D2227",
+      "ok": false,
+      "expected_rgb": [
+        0.11372549019607843,
+        0.13333333333333333,
+        0.15294117647058825
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "RESET_BUTTON",
+      "color": "#1D2227",
+      "ok": false,
+      "expected_rgb": [
+        0.11372549019607843,
+        0.13333333333333333,
+        0.15294117647058825
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "UFL_ANTENNA",
+      "color": "#D6B24B",
+      "ok": false,
+      "expected_rgb": [
+        0.8392156862745098,
+        0.6980392156862745,
+        0.29411764705882354
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "RF_MATCH_A",
+      "color": "#D8D8D8",
+      "ok": false,
+      "expected_rgb": [
+        0.8470588235294118,
+        0.8470588235294118,
+        0.8470588235294118
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "RF_MATCH_B",
+      "color": "#D8D8D8",
+      "ok": false,
+      "expected_rgb": [
+        0.8470588235294118,
+        0.8470588235294118,
+        0.8470588235294118
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CASTELLATION_A1",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CASTELLATION_A2",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CASTELLATION_A3",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CASTELLATION_A4",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CASTELLATION_A5",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CASTELLATION_A6",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CASTELLATION_A7",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CASTELLATION_B1",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CASTELLATION_B2",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CASTELLATION_B3",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CASTELLATION_B4",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CASTELLATION_B5",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CASTELLATION_B6",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    },
+    {
+      "feature": "CASTELLATION_B7",
+      "color": "#C89B3C",
+      "ok": false,
+      "expected_rgb": [
+        0.7843137254901961,
+        0.6078431372549019,
+        0.23529411764705882
+      ],
+      "actual_rgb": null,
+      "max_error": null
+    }
+  ],
+  "document_appearance_verification": {
+    "ok": true,
+    "expected_rgb": [
+      0.12549019607843137,
+      0.17254901960784313,
+      0.20784313725490197
+    ],
+    "actual_rgb": [
+      0.12549019607843137,
+      0.17254901960784313,
+      0.20784313725490194
+    ],
+    "max_error": 2.7755575615628914e-17
+  },
+  "assumptions": [
+    "21×17.8 mm保持为官方平面尺寸。",
+    "屏蔽罩、USB-C、按键和焊盘高度是布局识别假设。",
+    "侧边焊盘仅表达排布位置，不作为PCB焊盘制造数据。"
+  ],
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\native\\refined-v02\\E03_XIAO_ESP32_C3_refined_v02.SLDPRT",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\electronics-cad\\step\\refined-v02\\E03_XIAO_ESP32_C3_refined_v02.step"
+  }
+}

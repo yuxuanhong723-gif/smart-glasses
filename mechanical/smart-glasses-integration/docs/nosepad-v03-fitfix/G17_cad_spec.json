@@ -1,0 +1,138 @@
+{
+  "component": "G17",
+  "name": "PETG frame without nosepads + integrated mounts",
+  "revision": "nosepad-v03-fitfix",
+  "material": "PETG",
+  "source": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G15_Frame_Camera_Integrated_v02.SLDPRT",
+  "source_preserved": true,
+  "before_solid_body_count": 11,
+  "after_solid_body_count": 11,
+  "removed_nosepad_bodies": {
+    "Fillet40": {
+      "min": [
+        -225.111736,
+        -62.469864,
+        -25.676924
+      ],
+      "max": [
+        -218.744335,
+        -49.419232,
+        -19.121442
+      ],
+      "size": [
+        6.367401,
+        13.050631,
+        6.555482
+      ]
+    },
+    "Cut-Extrude28": {
+      "min": [
+        -241.049731,
+        -62.476588,
+        -25.676949
+      ],
+      "max": [
+        -234.660598,
+        -49.417956,
+        -19.24976
+      ],
+      "size": [
+        6.389133,
+        13.058632,
+        6.427189
+      ]
+    }
+  },
+  "connector": {
+    "type": "two rectangular anti-rotation blades",
+    "blade_width_mm": 2.6,
+    "extrusion_depth_mm": 9.5,
+    "sketch_face_box_mm": [
+      -234.957704,
+      -49.934057,
+      -13.781287,
+      -224.836338,
+      -39.934057,
+      -13.781287
+    ],
+    "sketch_face_z_mm": -13.781287,
+    "candidate_body_boxes_mm": [
+      {
+        "min": [
+          -238.482638,
+          -56.649043,
+          -23.281287
+        ],
+        "max": [
+          -231.887798,
+          -46.403441,
+          -13.781287
+        ],
+        "size": [
+          6.59484,
+          10.245602,
+          9.5
+        ]
+      },
+      {
+        "min": [
+          -227.944612,
+          -56.649043,
+          -23.281287
+        ],
+        "max": [
+          -220.852272,
+          -47.197178,
+          -13.781287
+        ],
+        "size": [
+          7.092341,
+          9.451865,
+          9.5
+        ]
+      }
+    ]
+  },
+  "part_box_mm": {
+    "min": [
+      -325.0,
+      -79.472418,
+      -37.071866
+    ],
+    "max": [
+      -158.164206,
+      -26.057164,
+      0.0
+    ],
+    "size": [
+      166.835794,
+      53.415253,
+      37.071866
+    ]
+  },
+  "appearance_verification": {
+    "ok": true,
+    "expected_rgb": [
+      0.28627450980392155,
+      0.3137254901960784,
+      0.3411764705882353
+    ],
+    "actual_rgb": [
+      0.28627450980392155,
+      0.3137254901960784,
+      0.3411764705882353
+    ],
+    "max_error": 0.0
+  },
+  "manufacturing": {
+    "process": "FDM",
+    "material": "PETG",
+    "recommended_orientation": "frame front plane near vertical or 35-45 degree tilt",
+    "slicer_note": "merge overlapping volumes if connector bodies remain separate"
+  },
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03-fitfix\\G17_Frame_PETG_Nosepad_Mounts_v03_fitfix.SLDPRT",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\nosepad-v03-fitfix\\G17_Frame_PETG_Nosepad_Mounts_v03_fitfix.step",
+    "stl": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\stl\\nosepad-v03-fitfix\\G17_Frame_PETG_Nosepad_Mounts_v03_fitfix.stl"
+  }
+}

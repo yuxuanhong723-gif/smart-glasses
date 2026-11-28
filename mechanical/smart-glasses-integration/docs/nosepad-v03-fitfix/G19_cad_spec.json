@@ -1,0 +1,92 @@
+{
+  "component": "G19",
+  "name": "Front-view right TPU nosepad",
+  "revision": "nosepad-v03-fitfix",
+  "material": "TPU 95A",
+  "source": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\smart-v02\\G15_Frame_Camera_Integrated_v02.SLDPRT",
+  "source_body_reference": "Fillet40",
+  "original_geometry_preserved": false,
+  "geometry_strategy": "parametric elliptical TPU pad based on original envelope",
+  "pad_envelope_mm": [
+    7.0,
+    14.0,
+    5.2
+  ],
+  "connector": {
+    "type": "blind anti-rotation slot",
+    "slot_width_mm": 2.8,
+    "slot_depth_mm": 4.2,
+    "nominal_interference_with_petg_blade_mm": -0.2,
+    "total_width_clearance_mm": 0.2,
+    "per_side_width_clearance_mm": 0.1,
+    "slot_centerline_length_mm": 7.7,
+    "slot_start_xy_mm": [
+      -225.3415,
+      -49.6051
+    ],
+    "slot_end_xy_mm": [
+      -221.691,
+      -56.3847
+    ]
+  },
+  "part_box_mm": {
+    "min": [
+      -226.456832,
+      -62.327264,
+      -5.2
+    ],
+    "max": [
+      -217.399168,
+      -49.561736,
+      0.0
+    ],
+    "size": [
+      9.057664,
+      12.765528,
+      5.2
+    ]
+  },
+  "body_box_mm": {
+    "min": [
+      -226.456832,
+      -62.327264,
+      -5.2
+    ],
+    "max": [
+      -217.399168,
+      -49.561736,
+      0.0
+    ],
+    "size": [
+      9.057664,
+      12.765528,
+      5.2
+    ]
+  },
+  "solid_body_count": 1,
+  "appearance_verification": {
+    "ok": true,
+    "expected_rgb": [
+      0.807843137254902,
+      0.8313725490196079,
+      0.8549019607843137
+    ],
+    "actual_rgb": [
+      0.807843137254902,
+      0.8313725490196078,
+      0.8549019607843137
+    ],
+    "max_error": 1.1102230246251565e-16
+  },
+  "manufacturing": {
+    "process": "FDM",
+    "material": "TPU 95A",
+    "recommended_orientation": "flat back face on build plate; skin-contact face upward",
+    "supports": "avoid inside the slot"
+  },
+  "outputs": {
+    "native": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\native\\nosepad-v03-fitfix\\G19_Nosepad_FrontView_Right_TPU_v03_fitfix.SLDPRT",
+    "step": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\step\\nosepad-v03-fitfix\\G19_Nosepad_FrontView_Right_TPU_v03_fitfix.step",
+    "stl": "D:\\codex\\projects\\智能眼镜\\mechanical\\smart-glasses-integration\\stl\\nosepad-v03-fitfix\\G19_Nosepad_FrontView_Right_TPU_v03_fitfix.stl"
+  }
+}

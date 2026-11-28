@@ -1,0 +1,46 @@
+{
+  "revision": "smart-v02",
+  "units": "mm",
+  "method": "按装配局部坐标比较电子元器件包络与打印腔体净空；结果用于首轮结构验证，不替代实物复测。",
+  "checks": [
+    {
+      "part": "G13",
+      "electronic": "E05_SYN6288",
+      "electronic_envelope": [22.0, 20.0, 8.0],
+      "available_compartment": [28.0, 22.0, 10.0],
+      "nominal_total_clearance": [6.0, 2.0, 2.0],
+      "status": "pass"
+    },
+    {
+      "part": "G13",
+      "electronic": "E06_13mm_speaker",
+      "electronic_envelope": [13.0, 13.0, 4.0],
+      "available_compartment": [18.0, 22.0, 10.0],
+      "nominal_total_clearance": [5.0, 9.0, 6.0],
+      "status": "pass"
+    },
+    {
+      "part": "G15",
+      "electronic": "E02_OV5647_62_camera",
+      "electronic_envelope": [25.0, 23.0, 9.0],
+      "available_cavity": [26.0, 24.0, 10.0],
+      "nominal_total_clearance": [1.0, 1.0, 1.0],
+      "lens_aperture_diameter": 10.5,
+      "visual_line_of_sight": "pass after 22 mm outward shift",
+      "status": "pass_for_layout_prototype"
+    },
+    {
+      "part": "G11",
+      "electronic": "E04_Vision_AI_V2_XIAO_stack",
+      "status": "retained_from_user_integrated_design",
+      "note": "本轮不修改用户 G11 腔体；装配中沿用既有 E04 定位，实物打印前仍需用游标卡尺复测板件最大高度、USB 插头和排线弯曲空间。"
+    }
+  ],
+  "printing_allowance": {
+    "cover_xy_clearance_per_side": 0.25,
+    "recommended_trial_range": [0.2, 0.35],
+    "minimum_wall": 2.0,
+    "minimum_floor": 2.0
+  },
+  "overall_status": "pass_for_first_layout_and_printability_prototype"
+}

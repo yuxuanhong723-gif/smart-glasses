@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "solidworks_detected": true,
+  "missing_com_dependencies": [],
+  "type_libraries": {
+    "solidworks_core": {
+      "present": false,
+      "path": null,
+      "type_count": 0
+    },
+    "motion_study": {
+      "present": false,
+      "path": null,
+      "type_count": 0
+    },
+    "routing": {
+      "present": false,
+      "path": null,
+      "type_count": 0
+    },
+    "simulation_motion": {
+      "present": false,
+      "path": null,
+      "type_count": 0
+    }
+  },
+  "capabilities": {
+    "part_and_features": {
+      "interfaces_found": [],
+      "interface_coverage": 0.0,
+      "implementation_status": "verified",
+      "ready_for_unattended_use": false
+    },
+    "assembly_and_mates": {
+      "interfaces_found": [],
+      "interface_coverage": 0.0,
+      "implementation_status": "verified",
+      "ready_for_unattended_use": false
+    },
+    "configurations": {
+      "interfaces_found": [],
+      "interface_coverage": 0.0,
+      "implementation_status": "reference_only",
+      "ready_for_unattended_use": false
+    },
+    "drawings": {
+      "interfaces_found": [],
+      "interface_coverage": 0.0,
+      "implementation_status": "pilot",
+      "ready_for_unattended_use": false
+    },
+    "sheet_metal": {
+      "interfaces_found": [],
+      "interface_coverage": 0.0,
+      "implementation_status": "reference_only",
+      "ready_for_unattended_use": false
+    },
+    "weldments": {
+      "interfaces_found": [],
+      "interface_coverage": 0.0,
+      "implementation_status": "reference_only",
+      "ready_for_unattended_use": false
+    },
+    "surface_modeling": {
+      "interfaces_found": [],
+      "interface_coverage": 0.0,
+      "implementation_status": "reference_only",
+      "ready_for_unattended_use": false
+    },
+    "mold_tools": {
+      "interfaces_found": [],
+      "interface_coverage": 0.0,
+      "implementation_status": "not_implemented",
+      "ready_for_unattended_use": false
+    },
+    "motion_study": {
+      "interfaces_found": [],
+      "interface_coverage": 0.0,
+      "implementation_status": "verified_rotary_motor_and_audit",
+      "ready_for_unattended_use": false
+    },
+    "routing": {
+      "interfaces_found": [],
+      "interface_coverage": 0.0,
+      "implementation_status": "not_implemented",
+      "ready_for_unattended_use": false
+    }
+  },
+  "notes": [
+    "type_library_present 只证明本机安装包含接口定义，不证明许可证、当前文档或自动化实现已验证。",
+    "implementation_status=reference_only/not_implemented 的能力禁止自动宣称完成。"
+  ]
+}
